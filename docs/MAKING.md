@@ -37,8 +37,11 @@ are the standard every later lesson is held to:
 - Large characters in plain strokes, nothing ornate.
 - One lesson per topic: numbers and introductions are not merged.
 - Navigation made for tens or hundreds of lessons: a drop-down menu behind one
-  button, never a long list on the main screen.
-- The page remembers where the learner stopped and opens there again.
+  button, never a long list on the main screen. Changed by the owner on
+  2026-12-18: the course opens on a path of units and lessons, as the most
+  rated apps do.
+- The page remembers where the learner stopped: since 2026-12-18 the first
+  card of the course home leads back there.
 - The plan follows the HSK: level, then itinerary, then unit, with the European
   level in brackets. The plan of the levels is being read again at its source
   and will live in `knowledge/zh-es/SYLLABUS.md`.

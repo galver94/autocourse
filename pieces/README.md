@@ -12,10 +12,13 @@ it.
 
 | Piece | What the learner gets | Where in `engine.js` |
 | --- | --- | --- |
-| Lessons menu | A drop-down in the top bar, one fold per unit, with the best round of each lesson | `renderMenu`, `menu` |
+| Course home | The course opens on its path: lessons done, the week's days practised, one card to go on where the learner stopped, then every unit and lesson down the screen with its best round | `renderHome`, `resume`, `isDone` |
+| Top bar | Back to the path (from the path, back to the list of courses); in a round, a cross to leave and the progress | `setView`, ids `back`, `quit`, `rprog` |
+| Round | Fills the screen; the answer comes up as a sheet fixed at the bottom, green or red, with the right form and one button | `renderQ`, `answer`, styles `#fb .fb` |
+| Result | The score in a ring and the actions one under the other, the one to take first | `renderEnd` |
 | Learn and Practise | Two tabs per lesson | `setView`, `renderHero` |
 | Key card | The concept's `key`, large, in a square; tap to hear it | `renderHero`, styles `.sq`, `#card` |
-| Remembered place | The page reopens at the last lesson and section | `savePos`, `route` |
+| Remembered place | The home's first card leads back to the last lesson and section | `savePos`, `resume` |
 | Links | `#<concept id>`, `#<concept id>/practica`, `#repaso`, `#repaso/<unit id>` | `viewHash`, `parseHash` |
 | Light and dark | Colours follow the device | CSS `light-dark()` |
 
@@ -76,9 +79,9 @@ their own texts are in Spanish only.
 ## Script (`set.json` `"script"`)
 
 - `cjk`: the big slots (`.hz`) use Noto Sans SC, the key card has a ruled
-  practice square, and the menu shows each concept's key word.
+  practice square, and the path shows each concept's key word.
 - `latin`: the big slots use Noto Sans in bold, the key card takes its size from
-  the length of the text, and the menu shows the lesson number. The class names
+  the length of the text, and the path shows the lesson number. The class names
   `.hz` (text learnt) and `.es` (meaning) are the same in both.
 
 ## Interface language
@@ -90,11 +93,33 @@ with every key the others have.
 
 ## Saved progress
 
-Kept in the learner's browser under three keys that start with the course's
-`"store"`: `<store>-pos` (last place), `<store>-best` (best round per lesson and
-per review), `<store>-slow`. Nothing is sent anywhere.
+Kept in the learner's browser (`localStorage`, no cookies) under four keys that
+start with the course's `"store"`: `<store>-pos` (last place), `<store>-best`
+(best round per lesson and per review), `<store>-days` (the days a round was
+finished, the last 400), `<store>-slow`. Nothing is sent anywhere, so progress
+stays on that device and browser, and each address the site is served from
+keeps its own. A lesson counts as done when its best round reaches three
+quarters.
+
+Safari deletes this storage after seven days of Safari use without the learner
+touching the site; a page added to the Home Screen has its own counter
+(https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/).
 
 ## Changes (newest first)
+
+### 2026-12-18: the course home, the round in focus, the answer sheet
+
+- Taken from the six most rated language apps, read part by part: the course
+  opens on a path of units and lessons instead of on a lesson, and the lessons
+  drop-down is gone. `renderHome`.
+- A round hides everything but the question; the top bar carries the cross and
+  the progress. The answer is a sheet fixed at the bottom, so no scrolling is
+  needed to see it or to go on.
+- The result screen stacks its actions: at 393 px the four buttons in a row
+  spilled out of their boxes.
+- New key `<store>-days` for the week strip and the run of days.
+- Tried at 320 px, in both courses: every lesson opened and a round of each
+  finished, 252 questions, no page error, nothing wider than the screen.
 
 ### 2026-12-18: one engine for every course
 
