@@ -3,5 +3,6 @@
 "explained_in": "es",
 "script": "cjk",
 "reading": "pinyin",
+"record": {"a": "zh-CN-YunxiNeural", "b": "zh-CN-XiaoxiaoNeural", "rate": "+0%"},
 "sound_note": "Toca cualquier palabra o frase para oírla. Audio en mandarín estándar con voces neuronales: Yunxi (narración y persona A) y Xiaoxiao (persona B)."
 }

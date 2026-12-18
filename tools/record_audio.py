@@ -1,12 +1,17 @@
 """Record the sound of a knowledge set: one bundle per concept, knowledge/<set>/audio/<concept id>.json.
 
-  python tools/record_audio.py <set> <voice A> <voice B> [concept id ...]
+  python tools/record_audio.py <set> [concept id ...] [--again]
 
-Example:  python tools/record_audio.py es-zh es-ES-AlvaroNeural es-ES-ElviraNeural
+Example:  python tools/record_audio.py es-zh
 
-Needs the package edge-tts (pip install edge-tts). Voice A reads everything; voice B reads the lines of
-speaker B in dialogues. A bundle maps the exact text the page plays to a base64 MP3. Texts already in a
-bundle are kept, so a second run only records what is new; texts no longer used are dropped.
+Needs the package edge-tts (pip install edge-tts) and ffmpeg on the PATH.
+
+The voices come from "record" in the set's set.json: voice "a" reads everything, voice "b" reads the
+lines of speaker B in dialogues, "rate" is the speed. Every clip is trimmed to 0.08 s of silence before
+the voice and 0.14 s after, so a tap sounds at once and a dialogue has no gaps.
+
+A bundle maps the exact text the page plays to a base64 MP3. Texts already in a bundle are kept, so a
+run only records what is new; --again records everything anew. Texts no longer used are dropped.
 A concept may say how a text is read aloud:  "say": {"-s / -es": "ese, e ese"}.
 Without it, a slash, a middle dot and an arrow are read as a pause."""
 import asyncio
@@ -14,11 +19,15 @@ import base64
 import json
 import pathlib
 import re
+import subprocess
 import sys
+import tempfile
 
 import edge_tts
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+TRIM = ("silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.08,areverse,"
+        "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.14,areverse")
 
 
 def texts(concept):
@@ -63,46 +72,57 @@ def spoken(key, say):
     return say.get(text) or re.sub(r"\s*[/·→]\s*", ", ", text)
 
 
-async def record(text, voice):
-    data = b""
-    async for chunk in edge_tts.Communicate(text, voice).stream():
-        if chunk["type"] == "audio":
-            data += chunk["data"]
+async def record(text, voice, rate, work):
+    raw, out = work / "raw.mp3", work / "out.mp3"
+    for attempt in range(4):
+        try:
+            await edge_tts.Communicate(text, voice, rate=rate).save(str(raw))
+            break
+        except Exception as error:  # a network hiccup: try again
+            if attempt == 3:
+                raise RuntimeError(f"no sound for {text!r}: {error}")
+            await asyncio.sleep(1 + attempt)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-af", TRIM,
+                    "-ac", "1", "-ar", "24000", "-b:a", "48k", str(out)], check=True)
+    data = out.read_bytes()
     if len(data) < 800:
         raise RuntimeError(f"no sound for {text!r}")
     return base64.b64encode(data).decode()
 
 
 async def main():
-    set_name, voice_a, voice_b, only = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4:]
+    args = [a for a in sys.argv[1:] if a != "--again"]
+    again = "--again" in sys.argv
+    set_name, only = args[0], args[1:]
     folder = ROOT / "knowledge" / set_name
+    voices = json.loads((folder / "set.json").read_text(encoding="utf-8"))["record"]
     review_keys = [json.loads(p.read_text(encoding="utf-8"))["review"]["key"][0]
                    for p in sorted((ROOT / "courses").glob("*/course.json"))
                    if json.loads(p.read_text(encoding="utf-8"))["knowledge"] == set_name]
     (folder / "audio").mkdir(exist_ok=True)
-    for path in sorted((folder / "concepts").glob("*.json")):
-        if only and path.stem not in only:
-            continue
-        source = path.read_text(encoding="utf-8")
-        concept = json.loads(source)
-        wanted = texts(concept) + [k for k in review_keys if k not in texts(concept)]
-        bundle_path = folder / "audio" / f"{path.stem}.json"
-        old = json.loads(bundle_path.read_text(encoding="utf-8")) if bundle_path.exists() else {}
-        bundle, new = {}, 0
-        for start in range(0, len(wanted), 6):
-            batch = wanted[start:start + 6]
-            todo = [k for k in batch if k not in old]
-            made = await asyncio.gather(*(record(spoken(k, concept.get("say", {})), voice_b if k.startswith("B|") else voice_a) for k in todo))
-            fresh = dict(zip(todo, made))
-            new += len(todo)
-            for k in batch:
-                bundle[k] = old.get(k) or fresh[k]
-        bundle_path.write_text(json.dumps(bundle, ensure_ascii=False), encoding="utf-8", newline="\n")
-        if not concept.get("audio"):
-            if source.count('\n"secs": [') != 1:
-                raise SystemExit(f'{path.name}: add "audio": true by hand')
-            path.write_text(source.replace('\n"secs": [', '\n"audio": true,\n"secs": [', 1), encoding="utf-8", newline="\n")
-        print(f"{path.stem}: {len(bundle)} texts, {new} recorded now, {bundle_path.stat().st_size >> 10} KB")
+    with tempfile.TemporaryDirectory() as tmp:
+        for path in sorted((folder / "concepts").glob("*.json")):
+            if only and path.stem not in only:
+                continue
+            source = path.read_text(encoding="utf-8")
+            concept = json.loads(source)
+            wanted = texts(concept) + [k for k in review_keys if k not in texts(concept)]
+            bundle_path = folder / "audio" / f"{path.stem}.json"
+            old = json.loads(bundle_path.read_text(encoding="utf-8")) if bundle_path.exists() and not again else {}
+            bundle, new = {}, 0
+            for key in wanted:
+                if key in old:
+                    bundle[key] = old[key]
+                    continue
+                voice = voices["b"] if key.startswith("B|") else voices["a"]
+                bundle[key] = await record(spoken(key, concept.get("say", {})), voice, voices["rate"], pathlib.Path(tmp))
+                new += 1
+            bundle_path.write_text(json.dumps(bundle, ensure_ascii=False), encoding="utf-8", newline="\n")
+            if not concept.get("audio"):
+                if source.count('\n"secs": [') != 1:
+                    raise SystemExit(f'{path.name}: add "audio": true by hand')
+                path.write_text(source.replace('\n"secs": [', '\n"audio": true,\n"secs": [', 1), encoding="utf-8", newline="\n")
+            print(f"{path.stem}: {len(bundle)} texts, {new} recorded now, {bundle_path.stat().st_size >> 10} KB")
 
 
 if __name__ == "__main__":
