@@ -1,9 +1,11 @@
 """Check the Mandarin set explained in Spanish (knowledge/zh-es) against its writing rules.
 
-  python tools/check_zh_es.py
+  python tools/check_zh_es.py [concept id ...]
 
 Prints every violation; exit 1 if any. The rules are listed in docs/MAKING.md.
-It reads the lessons in the order of courses/chino/course.json."""
+It reads the lessons in the order of courses/chino/course.json; a concept named on the command line
+that is not in the course yet is checked after them. A lesson of the plan (syllabus/lessons.json) must
+hold every word the plan gives it."""
 import json
 import pathlib
 import re
@@ -35,6 +37,10 @@ def err(where, msg):
 def load_course():
     read = lambda path: json.loads((ROOT / path).read_text(encoding="utf-8"))
     course = read("courses/chino/course.json")
+    extra = [i for i in sys.argv[1:] if not any(i in unit["concepts"] for unit in course["units"])]
+    if extra:
+        course["units"].append({"id": "not-in-the-course-yet", "title": "-", "concepts": extra})
+    course["plan"] = {row["id"]: row for row in read(f"knowledge/{course['knowledge']}/syllabus/lessons.json")}
     for unit in course["units"]:
         unit["lessons"] = [read(f"knowledge/{course['knowledge']}/concepts/{i}.json") for i in unit["concepts"]]
     return course
@@ -171,6 +177,15 @@ def main():
                             err(w, f"speaker {spk!r}")
                         check_item(w, zh, py, es)
                         seen_es[zh].add(es)
+
+        row = course["plan"].get(n)
+        if row:
+            text = json.dumps(lesson, ensure_ascii=False)
+            for word in (row["w"] + " " + row["w2"]).split():
+                if word not in text:
+                    err(f"L{n}", f"the plan gives it {word} and the lesson does not have it")
+                elif word not in vocab_seen:
+                    warnings.append(f"L{n}: {word} of the plan is not an item of a word list")
 
         practice = lesson["practice"]
         if len(practice) < MIN_PRACTICE:

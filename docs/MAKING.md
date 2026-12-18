@@ -43,8 +43,9 @@ are the standard every later lesson is held to:
 - The page remembers where the learner stopped: since 2026-12-18 the first
   card of the course home leads back there.
 - The plan follows the HSK: level, then itinerary, then unit, with the European
-  level in brackets. The plan of the levels is being read again at its source
-  and will live in `knowledge/zh-es/SYLLABUS.md`.
+  level in brackets. The plan was read again at its source on 2026-12-18 and
+  lives in `knowledge/zh-es/SYLLABUS.md`: the owner chose the new HSK 3
+  (1,000 words), 63 lessons after the first 18.
 
 ### The repository (18 December 2026)
 
