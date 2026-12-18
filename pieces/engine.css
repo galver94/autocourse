@@ -281,3 +281,7 @@ body.drawn{overflow:hidden}
 .acct img{width:32px;height:32px;border-radius:50%}
 .acct span{flex:1}
 #gbtn{min-height:44px}
+/* Latin script: words are long, so the word cards take one column on a phone and a long word may break rather than stick out */
+:where(body.latin) .voc{grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr))}
+:where(body.latin) .it .hz{font-size:22px;overflow-wrap:anywhere}
+:where(body.latin) .it .es{overflow-wrap:anywhere}
