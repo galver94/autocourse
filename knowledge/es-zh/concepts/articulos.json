@@ -2,6 +2,7 @@
 "id": "articulos", "key": ["el · un", "", "定冠词 · 不定冠词"], "title": "冠词",
 "sum": "el、la 和 un、una 有什么区别，什么时候合成 al 和 del，什么时候不用冠词。",
 "requires": ["genero", "plural"],
+"audio": true,
 "secs": [
 {"h": "两种冠词", "b": [
 {"t": "note", "x": "中文没有冠词。西班牙语的名词前面常常要加一个小词，叫**冠词**，它要和名词的性别、单复数一致。"},

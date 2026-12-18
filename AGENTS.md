@@ -63,8 +63,10 @@ is what every learner sees about a minute later.
   it until a course lists it.
 - `requires` names the concepts a learner needs first. Fill it only with what
   the concept really uses; leave it out when you have not checked.
-- Recorded sound: add `knowledge/<set>/audio/<id>.json` (exact text to base64
-  MP3) and `"audio": true` in the concept.
+- Recorded sound: run `python tools/record_audio.py <set> <voice A> <voice B>`
+  after writing or changing a concept. It writes
+  `knowledge/<set>/audio/<id>.json` (exact text to base64 MP3), records only
+  the texts that are new, and sets `"audio": true` in the concept.
 - A new knowledge set is a new folder with `set.json` and `concepts/`. The
   engine has its interface texts in `es` and `zh`; for another language of
   explanation, add its texts to `STR` in `pieces/engine.js` first.
@@ -109,6 +111,8 @@ A concept
 - `title`, `sum`  the lesson's title and one-line summary;
 - `requires`  optional list of concept ids;
 - `audio`  optional `true`;
+- `say`    optional: how a text is read when it is recorded, for a text that is
+  not a word, such as `{"-s / -es": "ese, e ese"}`;
 - `secs`   sections `{"h": heading, "b": [blocks]}`;
 - `practice`  exercises for the Practise tab.
 

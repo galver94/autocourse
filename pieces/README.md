@@ -65,7 +65,8 @@ their own texts are in Spanish only.
 
 - Recorded: a concept with `"audio": true` has `audio/<concept id>.json` in its
   set, a JSON object from the exact text to a base64 MP3. A line of speaker B is
-  stored under `B|<text>`. `load`, `need`, `url`, `play`.
+  stored under `B|<text>`. `load`, `need`, `url`, `play`. The bundles are made
+  by `tools/record_audio.py`.
 - Device voice: when `set.json` names a `"voice"` (for example `"es-ES"`), any
   text without a recording is read by the device's own voice, at 0.9 speed, or
   0.6 with the Slow button. In the text to read, `/`, `·` and the arrow become a
