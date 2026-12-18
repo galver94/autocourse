@@ -254,7 +254,7 @@ function renderLearn(l){
 
 /* practice */
 let round=null;
-const distinct=(pool,n,key,ex)=>{const seen=new Set(ex),out=[];for(const x of shuffle(pool)){const ks=key(x);if(ks.some(k=>seen.has(k)))continue;ks.forEach(k=>seen.add(k));out.push(x);if(out.length===n)break}return out};
+const distinct=(pool,n,key,ex)=>{const seen=new Set(ex.filter(Boolean)),out=[];for(const x of shuffle(pool)){const ks=key(x).filter(Boolean);if(ks.some(k=>seen.has(k)))continue;ks.forEach(k=>seen.add(k));out.push(x);if(out.length===n)break}return out};
 function startRound(list,gesture){
   const ls=lessonsOf(cur);
   if(!list){const voc=ls.flatMap(vocabOf),na=voc.length>=4?3:0;list=shuffle([...shuffle(ls.flatMap(l=>l.practice)).slice(0,12-na),...shuffle(voc).slice(0,na).map((x,i)=>({k:i%2?'hear':'listen',it:x,pool:voc}))])}

@@ -109,6 +109,13 @@ per review), `<store>-slow`. Nothing is sent anywhere.
 - Checked against the two pages it replaces: every lesson and a full practice
   round of every lesson and review drew the same page, 804 screens in all.
 
+### 2026-12-18: listening questions in a set with no reading
+
+- A question of the kind "hear it and pick what was said" came with one option
+  only in the Spanish course: the wrong options were told apart by text and by
+  reading, and an empty reading made every word look like the answer. Empty
+  values no longer count. `distinct`.
+
 ### 2026-12-18: the device voice (first made for the Spanish course)
 
 - Any text without a recording is read by the device's own voice. `speak`.
