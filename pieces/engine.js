@@ -20,7 +20,8 @@ es:{lang:'es',menu:'Lecciones',menuAria:'Lecciones del curso',slow:'Audio lento'
   result:'Resultado',toReview:'Para repasar, toca y escucha',back:'Volver a la lección',redo:'Repetir los fallos',again:'Otra ronda',
   best:(a,b)=>`Mejor ronda: ${a} / ${b}`,noRounds:'Aún sin rondas',unit:n=>`Unidad ${n}`,lesson:n=>`Lección ${n}`,unitReview:'Repaso de la unidad',
   kickReview:(n,t)=>`Unidad ${n} · ${t} · Repaso`,kickLesson:(n,t,i,all)=>`Unidad ${n} · ${t} · Lección ${i} de ${all}`,reviewTitle:t=>`Repaso: ${t}`,reviewSum:n=>`Ejercicios mezclados de las ${n} lecciones de esta unidad.`,
-  slowShort:'Lento',quit:'Salir de la ronda',close:'Cerrar',allCourses:'Cursos',resumeK:'Sigue donde lo dejaste',startK:'Empieza aquí',start:'Empezar',
+  slowShort:'Lento',quit:'Salir de la ronda',close:'Cerrar',skillsH:'Tus destrezas',skill:{oir:'Escuchar',leer:'Leer',escribir:'Escribir',hablar:'Hablar'},soon:'todavía no',noData:'sin respuestas',
+  wordsLine:(a,b,c)=>`Palabras: ${a} practicadas de ${b}, ${c} dominadas`,allCourses:'Cursos',resumeK:'Sigue donde lo dejaste',startK:'Empieza aquí',start:'Empezar',
   doneOf:(a,b)=>`${a} de ${b} lecciones`,streak:n=>n===1?'1 día seguido':`${n} días seguidos`,streakNone:'Haz hoy una ronda',days:['L','M','X','J','V','S','D']},
 zh:{lang:'zh-Hans',menu:'课程',menuAria:'课程目录',slow:'慢速',cardAria:'听关键词',modeAria:'模式',learn:'学习',practice:'练习',
   loading:'正在加载声音…',loadFail:'声音加载失败。',retry:'重试',stillLoading:'声音还在加载…',noVoice:'这个浏览器不能朗读。',
@@ -33,7 +34,8 @@ zh:{lang:'zh-Hans',menu:'课程',menuAria:'课程目录',slow:'慢速',cardAria:
   result:'结果',toReview:'点一下，再听一遍',back:'回到课文',redo:'重做错题',again:'再来一轮',
   best:(a,b)=>`最好成绩：${a} / ${b}`,noRounds:'还没有练习',unit:n=>`第 ${n} 单元`,lesson:n=>`第 ${n} 课`,unitReview:'单元复习',
   kickReview:(n,t)=>`第 ${n} 单元 · ${t} · 复习`,kickLesson:(n,t,i,all)=>`第 ${n} 单元 · ${t} · 第 ${i} 课（共 ${all} 课）`,reviewTitle:t=>`复习：${t}`,reviewSum:n=>`本单元 ${n} 课的混合练习。`,
-  slowShort:'慢速',quit:'退出练习',close:'关闭',allCourses:'全部课程',resumeK:'接着上次学',startK:'从这里开始',start:'开始',
+  slowShort:'慢速',quit:'退出练习',close:'关闭',skillsH:'你的技能',skill:{oir:'听',leer:'读',escribir:'写',hablar:'说'},soon:'暂时没有',noData:'还没有答题',
+  wordsLine:(a,b,c)=>`单词：练过 ${a} / ${b}，已掌握 ${c}`,allCourses:'全部课程',resumeK:'接着上次学',startK:'从这里开始',start:'开始',
   doneOf:(a,b)=>`已完成 ${a} / ${b} 课`,streak:n=>`连续 ${n} 天`,streakNone:'今天做一轮练习',days:['一','二','三','四','五','六','日']}
 };
 
@@ -106,6 +108,45 @@ const py=S.reading==='pinyin'?pinyin:s=>s?`<span class="py">${esc(s)}</span>`:''
 /* every text -> its reading, for feedback lines */
 const PY={};
 const vocabOf=l=>l.secs.flatMap(s=>s.b.filter(b=>b.t==='vocab').flatMap(b=>b.items));
+
+/* ELEMENTS AND THE LEARNER'S GRAPH
+   A lesson is a file; a concept is one of its sections; a word is an item of a word list. The relations are read from the lessons:
+   a lesson has concepts, a concept has words. The learner is one more element: for every word, concept and lesson the browser keeps
+   how many answers were right and wrong in each skill. The skills: oir (listening), leer (reading), escribir (writing).
+   hablar (speaking) is named and stays empty: no exercise can hear the learner yet.
+   Kept under <store>-user: {v, skills:{skill:[right,wrong]}, words|concepts|lessons:{id:{skill:[right,wrong], t:last day}}}. */
+const WORDS=new Map();
+L.forEach(l=>{l.practice.forEach(q=>{q.l=l.id});l.secs.forEach((s,i)=>{s.cid=l.id+'/'+(s.id||i+1);s.words=[];
+  s.b.filter(b=>b.t==='vocab').forEach(b=>b.items.forEach(it=>{let w=WORDS.get(it[0]);if(!w)WORDS.set(it[0],w={t:it[0],lesson:l.id});s.words.push(it[0])}))})});
+const normW=s=>s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+const WKEYS=[...WORDS.keys()].map(t=>({t,n:CJK?t:normW(t)})).filter(k=>k.n).sort((a,b)=>b.n.length-a.n.length),WMAX=WKEYS.length?WKEYS[0].n.length:0;
+/* the words of the set found in a text: the longest first, each stretch of text counted once */
+function wordsIn(text){
+  const out=new Set();if(!text)return [];
+  if(CJK){for(let i=0;i<text.length;){let n=Math.min(WMAX,text.length-i);while(n>0&&!WORDS.has(text.substr(i,n)))n--;if(n){out.add(text.substr(i,n));i+=n}else i++}}
+  else{let s=' '+normW(text)+' ';for(const k of WKEYS){const n=' '+k.n+' ';if(s.includes(n)){out.add(k.t);s=s.split(n).join('  ')}}}
+  return [...out];
+}
+const SKILLS=['oir','leer','escribir'];
+const skillOf=q=>q.k==='build'?'escribir':q.k==='listen'||q.k==='hear'||q.k==='tone'||q.say?'oir':'leer';
+/* what an exercise tests, in the language learnt: the text heard, the sentence built, or the right option with its question */
+const textOf=q=>q.k==='build'?q.to:q.k==='tone'?q.zh:q.it?q.it[0]:q.say||[q.q,...[q.opts[0]].flat()].join(' ');
+const userGraph=()=>store.get(K+'-user',{v:1,skills:{},words:{},concepts:{},lessons:{}});
+function learn(q,ok){
+  const g=userGraph(),sk=skillOf(q),i=ok?0:1,d=day(),ws=wordsIn(textOf(q)),lid=q.l||(ws[0]&&WORDS.get(ws[0]).lesson),l=LB[lid];
+  const bump=(o,k)=>{const e=o[k]||(o[k]={});(e[sk]||(e[sk]=[0,0]))[i]++;e.t=d};
+  (g.skills[sk]||(g.skills[sk]=[0,0]))[i]++;
+  ws.forEach(w=>bump(g.words,w));
+  if(l){bump(g.lessons,l.id);l.secs.filter(s=>s.words.some(w=>ws.includes(w))).forEach(s=>bump(g.concepts,s.cid))}
+  store.set(K+'-user',g);
+}
+/* a word counts as known after three right answers, with more right than wrong */
+const known=e=>{const r=SKILLS.reduce((n,s)=>n+(e[s]?e[s][0]:0),0),w=SKILLS.reduce((n,s)=>n+(e[s]?e[s][1]:0),0);return r>=3&&r>w};
+function skillsHTML(){
+  const g=userGraph(),ws=Object.values(g.words);if(!Object.keys(g.skills).length)return '';
+  const row=(s,v)=>{const n=v?v[0]+v[1]:0,p=n?Math.round(v[0]/n*100):0;return `<div class="skr${n?'':' off'}"><span>${T.skill[s]}</span><div class="prog"><i style="width:${p}%"></i></div><b>${n?p+' %':s==='hablar'?T.soon:T.noData}</b></div>`};
+  return `<section class="sk"><h2>${T.skillsH}</h2>${SKILLS.map(s=>row(s,g.skills[s])).join('')}${row('hablar')}<p>${T.wordsLine(ws.length,WORDS.size,ws.filter(known).length)}</p></section>`;
+}
 for(const l of L)for(const s of l.secs)for(const b of s.b)for(const i of [...(b.t==='snd'?b.items.flatMap(r=>r[2]):b.items||[]),...(b.lines||[]).map(x=>x.slice(1))])PY[i[0]]=i[1];
 
 /* audio: one base64 MP3 bundle per concept marked "audio": true, decoded to blob URLs on first play;
@@ -306,7 +347,7 @@ function fbItem(q){
 }
 function answer(ok){
   const r=round,q=r.q;if(r.done)return;r.done=true;
-  if(ok)r.score++;else r.wrong.push(r.items[r.i]);
+  if(ok)r.score++;else r.wrong.push(r.items[r.i]);learn(q,ok);
   $('#rprog').style.width=`${(r.i+1)/r.items.length*100}%`;
   const last=r.i+1>=r.items.length;
   $('#fb').innerHTML=`<div class="fb ${ok?'ok':'no'}"><h3>${ok?T.right:T.wrong}</h3>${fbItem(q)}${q.why?`<p>${esc(q.why)}</p>`:''}<div class="acts"><button class="btn pri" id="next">${last?T.seeResult:T.cont}</button></div></div>`;
@@ -358,7 +399,7 @@ function renderHome(){
   const title=nl?nl.title:v.u?T.reviewTitle(v.u.title):T.reviewAll;
   $('#home').innerHTML=`<div class="wrap"><div class="hhead"><h1>${esc(C.title)}</h1><div class="hprog"><div class="prog"><i style="width:${done/L.length*100}%"></i></div><span>${T.doneOf(done,L.length)}</span></div><div class="week">${week}<span class="ws">${streak?T.streak(streak):T.streakNone}</span></div></div>
 <button class="go" data-continue=""><span class="gk">${pos?T.resumeK:T.startK}</span><span class="gt"><span class="hz gn">${nl?nodeOf(nl):REV}</span><span>${nl?`<small>${T.unit(nl.u.n)} · ${T.lesson(nl.n)}</small>`:''}<b>${esc(title)}</b></span></span><span class="gb">${pos?T.cont:T.start}</span></button>
-${pathHTML(nl)}
+${skillsHTML()}${pathHTML(nl)}
 <div class="acts col hall"><button class="btn" data-review="">${T.reviewAll}${bestNum('r')?` · ${bestNum('r')}`:''}</button></div></div>`;
 }
 /* the side panel: the same path from inside any lesson, with the open lesson ringed, so that going to another one needs no way back */

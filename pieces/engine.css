@@ -265,3 +265,12 @@ body:where(.latin){font-family:"Noto Sans","Noto Sans SC","PingFang SC","Microso
 #dbody .hu{margin-top:22px}
 #dbody .uh h2{font-size:18px}
 body.drawn{overflow:hidden}
+/* the learner's skills on the course home */
+.sk{margin-top:22px;padding:16px 18px;border:1.5px solid var(--line);border-radius:18px;background:var(--panel)}
+.sk h2{font-size:17px;margin:0 0 10px}
+.skr{display:grid;grid-template-columns:5.2em minmax(0,1fr) 5.6em;align-items:center;gap:12px;min-height:30px;font-size:15px}
+.skr .prog{height:10px}
+.skr b{text-align:right;font-variant-numeric:tabular-nums;font-size:14px}
+.skr.off{color:var(--mute)}
+.skr.off b{font-weight:600}
+.sk p{margin:10px 0 0;font-size:14px;color:var(--mute)}
