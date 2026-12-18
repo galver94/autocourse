@@ -32,6 +32,7 @@ courses/<course>/course.json   the course: title, knowledge set, units and their
 courses/<course>/index.html    a small page that loads the engine
 tools/check.mjs                the check to run before every push
 tools/check_zh_es.py           the writing rules of the Mandarin lessons
+tools/check_es_zh.py           the writing rules of the Spanish lessons
 tools/record_audio.py          records the sound of a set
 docs/MAKING.md                 how all of this was made, tested and published, and what is missing
 ```
@@ -71,9 +72,10 @@ after the push, as `docs/MAKING.md` describes.
   changing a concept. It writes `knowledge/<set>/audio/<id>.json` (exact text
   to base64 MP3) with the voices named in the set's `set.json`, records only
   the texts that are new, and sets `"audio": true` in the concept.
-- The Mandarin lessons follow writing rules of their own: run
-  `python tools/check_zh_es.py` after touching `knowledge/zh-es`. It must end
-  with `0 errors`. The rules are listed in `docs/MAKING.md`.
+- Each set has writing rules of its own: run `python tools/check_zh_es.py`
+  after touching `knowledge/zh-es` and `python tools/check_es_zh.py` after
+  touching `knowledge/es-zh`. Each must end with `0 errors`. The rules are
+  listed in `docs/MAKING.md`.
 - A new knowledge set is a new folder with `set.json` and `concepts/`. The
   engine has its interface texts in `es` and `zh`; for another language of
   explanation, add its texts to `STR` in `pieces/engine.js` first.

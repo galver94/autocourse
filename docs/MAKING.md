@@ -14,7 +14,7 @@ source on the date given; nothing is an estimate.
 | Exercises | 243 | 37 |
 | Recorded clips | 638 in 18 bundles, plus the number pieces in `nums.json` | 111 in 3 bundles |
 | Voices | Yunxi (narration, speaker A), Xiaoxiao (speaker B) | Alvaro (narration, speaker A), Elvira (speaker B) |
-| Writing check | `tools/check_zh_es.py` | none yet |
+| Writing check | `tools/check_zh_es.py` | `tools/check_es_zh.py` |
 
 The counts come from `node tools/check.mjs` and from the bundles themselves.
 
@@ -127,6 +127,34 @@ translated in two ways). The rules:
 - Ids are lowercase and never repeat.
 - One sentence translated in two ways is a warning.
 
+### `tools/check_es_zh.py` (Python, no packages)
+
+The same rules turned round for the Spanish set, where Chinese explains
+Spanish. Written on 18 December, when the owner judged the first three Spanish
+lessons short and poor next to the Mandarin ones:
+
+- Every section opens with a note or a warning, and every list (words,
+  examples, sounds, dialogue) has an explaining sentence right before it.
+- A lesson with example sentences ends with a section named with the Chinese
+  word for dialogue, holding the standard note and a dialogue between A and B
+  of at least four lines.
+- A Spanish sentence ends in `.`, `?` or `!` and its meaning in the matching
+  Chinese mark; a question or an exclamation has its opening mark; a phrase's
+  meaning has no final full stop.
+- Chinese text takes Chinese punctuation: no ASCII comma, colon, question mark
+  or bracket touching a character.
+- A word appears once in a lesson's word lists.
+- A lesson has at least 12 exercises, of the kinds `pick` and `build`.
+- The options of a question do not repeat.
+- The tiles of a sentence to build spell the sentence; a spare tile is never a
+  needed one; an accepted alternative uses the same tiles.
+- Every lesson says what it requires, even when that is nothing.
+- Ids are lowercase and never repeat.
+- One sentence translated in two ways is a warning.
+
+On the day it was written, two of the three lessons passed it and the third
+broke seven rules.
+
 ### `tools/record_audio.py` (Python: `edge-tts`, and `ffmpeg` on the PATH)
 
 `python tools/record_audio.py <set>` records every text a concept plays that is
@@ -226,7 +254,6 @@ Two things learnt on the way:
 
 - The Spanish set covers three lessons of its syllabus; the rest of the A1-A2
   inventories is still to read and to write.
-- The Spanish set has no writing check, and its lessons have no dialogue.
 - The Mandarin set stops before the end of the first HSK level.
 - Words are not nodes of their own: a word lives inside the lessons that use
   it.
