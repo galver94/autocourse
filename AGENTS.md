@@ -1,4 +1,4 @@
-# nihao-hola: rules for any assistant that edits this repository
+# AutoCourse: rules for any assistant that edits this repository
 
 Two language courses live here, one folder each. Two people and their two AI
 assistants edit them. Read this file before changing anything.
@@ -8,7 +8,8 @@ assistants edit them. Read this file before changing anything.
 - `chino/`   Mandarin for a Spanish speaker. Interface and explanations in Spanish.
 - `espanol/` Spanish for a Chinese speaker, grammar first, levels A1 to A2.
              Interface and explanations in Chinese.
-- `index.html` The front page with one card per course.
+- `index.html` The front page: it offers the courses, one card each, every card
+  written in the language of the person who will take that course.
 - Each course is a plain static site with no build step:
   - `index.html`  the engine (page, styles and script in one file);
   - `course.js`   all the content, as `window.COURSE = {...}`;
@@ -17,9 +18,9 @@ assistants edit them. Read this file before changing anything.
 
 ## Publishing
 
-GitHub Pages serves the `main` branch as it is. Every push to `main` is live
-about a minute later at https://galver94.github.io/nihao-hola/ . There is no
-preview: what you push is what both learners see.
+The web host deploys the `main` branch as it is on every push; the public
+address is in `README.md`. There is no build step and no preview: what you
+push is what every learner sees about a minute later.
 
 ## Rules
 
