@@ -11,14 +11,15 @@
 <style>
 /* VOICE everyday: the course picker of an app, a question and two big buttons
    IDEA each course is a picture: the flag of the language learnt, with a speech bubble in the language it is explained in
-   COLOUR white paper, black ink, a cinnabar band; the Spanish course in warm yellow, the Chinese one in cinnabar
+   COLOUR white paper, black ink, the same plain top bar as inside a course; the Spanish course in warm yellow, the Chinese one in cinnabar
    TYPE Noto Sans for Spanish, Noto Sans SC for Chinese
-   LAYOUT phone first: one question, then the courses side by side, each tile a link; the same parts on the same line in every tile */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141211);--ink:light-dark(#1b1715,#f3efec);--mute:light-dark(#6d6460,#a89f9a);--line:light-dark(#e6dfdb,#332d2b);--panel:light-dark(#faf6f3,#1c1918);--band:light-dark(#c3261c,#7d1812)}
+   LAYOUT phone first: one question, then the courses side by side, each tile a link; the same parts on the same line in every tile;
+   a course already begun shows how far the learner is and offers to go on */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141211);--ink:light-dark(#1b1715,#f3efec);--mute:light-dark(#6d6460,#a89f9a);--line:light-dark(#e6dfdb,#332d2b);--panel:light-dark(#faf6f3,#1c1918);--band:light-dark(#c3261c,#7d1812);--red:light-dark(#c3261c,#ff6a5e)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 "Noto Sans","Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif}
-.top{background:var(--band);color:#fff;padding:14px max(5vw,16px)}
-.top p{margin:0 auto;max-width:560px;font-weight:800;font-size:20px;letter-spacing:.01em}
+.top{border-bottom:1px solid var(--line);padding:8px max(5vw,16px)}
+.top p{margin:0 auto;max-width:560px;min-height:48px;display:flex;align-items:center;font-weight:800;font-size:20px;letter-spacing:.01em}
 main{max-width:560px;margin:auto;padding:clamp(20px,5vw,40px) max(4vw,14px) 20px}
 h1{font-size:clamp(26px,7.4vw,38px);line-height:1.2;margin:0 0 clamp(18px,5vw,28px);font-weight:800;text-align:center}
 .h1b{display:block;font-size:clamp(17px,4.6vw,22px);font-weight:600;color:var(--mute);margin-top:4px}
@@ -33,7 +34,9 @@ h1{font-size:clamp(26px,7.4vw,38px);line-height:1.2;margin:0 0 clamp(18px,5vw,28
 .card b{font-size:clamp(22px,6.4vw,30px);font-weight:800;line-height:1.2}
 .card .in{font-size:15px;font-weight:600;margin-top:4px}
 .card .n{font-size:14px;color:var(--mute);margin-top:2px}
-.go{align-self:end;justify-self:stretch;margin-top:14px;display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:999px;font-weight:800;font-size:17px}
+.pg{display:block;height:8px;border-radius:99px;background:var(--line);overflow:hidden;margin:8px 6px 6px}
+.pg i{display:block;height:100%;border-radius:99px;background:var(--red)}
+.go{align-self:end;justify-self:stretch;margin-top:14px;display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:14px;font-weight:800;font-size:17px}
 .es .go{background:light-dark(#1b1715,#f6c436);color:light-dark(#ffffff,#1b1715)}
 .zh .go{background:var(--band);color:#fff}
 footer{max-width:560px;margin:auto;padding:4px max(4vw,14px) 36px;color:var(--mute);font-size:14px;text-align:center}
@@ -54,14 +57,14 @@ footer p{margin:0}
 <main>
 <h1>你想学什么？<span class="h1b" lang="es">¿Qué quieres aprender?</span></h1>
 <div class="cards">
-<a class="card es" href="courses/espanol/">
+<a class="card es" href="courses/espanol/" data-store="es" data-n="3" data-done="已完成 # / 3 课" data-go="继续 →">
 <svg class="ico" viewBox="0 0 120 120" role="img" aria-label="西班牙语，用中文讲解"><g clip-path="url(#round)"><use href="#flag-es" x="4" y="4" width="100" height="100"/></g><circle class="rim" cx="54" cy="54" r="50"/><use class="halo" href="#bubble-shape"/><use href="#bubble-shape" fill="#de2910"/><g clip-path="url(#bubble)"><use href="#flag-zh" x="66" y="62" width="50" height="50"/></g></svg>
 <b>西班牙语</b>
 <span class="in">用中文讲解</span>
 <span class="n">3 课<br>37 道练习</span>
 <span class="go">开始 →</span>
 </a>
-<a class="card zh" href="courses/chino/" lang="es">
+<a class="card zh" href="courses/chino/" lang="es" data-store="zh" data-n="18" data-done="# de 18 lecciones" data-go="Continuar →">
 <svg class="ico" viewBox="0 0 120 120" role="img" aria-label="Chino, explicado en español"><g clip-path="url(#round)"><use href="#flag-zh" x="4" y="4" width="100" height="100"/></g><circle class="rim" cx="54" cy="54" r="50"/><use class="halo" href="#bubble-shape"/><use href="#bubble-shape" fill="#aa151b"/><g clip-path="url(#bubble)"><use href="#flag-es" x="66" y="62" width="50" height="50"/></g></svg>
 <b>Chino</b>
 <span class="in">En español</span>
@@ -73,5 +76,15 @@ footer p{margin:0}
 <footer>
 <p>免费，不用注册 · <span lang="es">Gratis y sin registro</span></p>
 </footer>
+<script>
+/* a lesson is done when its best round reaches three quarters, as inside the course; progress lives in this browser */
+for(const a of document.querySelectorAll('.card[data-store]')){try{
+  const k=a.dataset.store,best=JSON.parse(localStorage.getItem(k+'-best'))||{},pos=localStorage.getItem(k+'-pos');
+  const done=Object.entries(best).filter(([id,b])=>id!=='r'&&!id.startsWith('r:')&&b[0]>=b[1]*.75).length;
+  if(!done&&!pos)continue;
+  a.querySelector('.n').innerHTML=`<span class="pg"><i style="width:${Math.min(100,done/a.dataset.n*100)}%"></i></span>${a.dataset.done.replace('#',done)}`;
+  a.querySelector('.go').textContent=a.dataset.go;
+}catch{}}
+</script>
 </body>
 </html>

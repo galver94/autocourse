@@ -13,6 +13,7 @@ it.
 | Piece | What the learner gets | Where in `engine.js` |
 | --- | --- | --- |
 | Course home | The course opens on its path: lessons done, the week's days practised, one card to go on where the learner stopped, then every unit and lesson down the screen with its best round | `renderHome`, `resume`, `isDone` |
+| Side panel | Inside a lesson, a button in the top bar opens the same path in a panel at the side, the open lesson ringed, to go to any other lesson or review without going back | `drawer`, `pathHTML`, ids `nav`, `drawer` |
 | Top bar | Back to the path (from the path, back to the list of courses); in a round, a cross to leave and the progress | `setView`, ids `back`, `quit`, `rprog` |
 | Round | Fills the screen; the answer comes up as a sheet fixed at the bottom, green or red, with the right form and one button | `renderQ`, `answer`, styles `#fb .fb` |
 | Result | The score in a ring and the actions one under the other, the one to take first | `renderEnd` |
@@ -106,6 +107,17 @@ touching the site; a page added to the Home Screen has its own counter
 (https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/).
 
 ## Changes (newest first)
+
+### 2026-12-18: the side panel of lessons
+
+- The owner asked where the menu was: from inside a lesson there was no way to
+  another lesson but back through the course home. A button in the top bar now
+  opens the path in a side panel. `drawer`; the path is drawn by `pathHTML` for
+  the home and the panel alike.
+- The front page (`index.html`) took the course's plain top bar and buttons,
+  and a course already begun shows its progress and offers to go on.
+- Tried at 393 and 320 px in both courses: the panel lists every lesson, rings
+  the open one, closes on the cross, outside it, Escape and on choosing.
 
 ### 2026-12-18: the course home, the round in focus, the answer sheet
 
