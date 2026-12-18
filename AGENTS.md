@@ -31,6 +31,9 @@ pieces/README.md               the catalogue of pieces and the log of changes
 courses/<course>/course.json   the course: title, knowledge set, units and their concepts
 courses/<course>/index.html    a small page that loads the engine
 tools/check.mjs                the check to run before every push
+tools/check_zh_es.py           the writing rules of the Mandarin lessons
+tools/record_audio.py          records the sound of a set
+docs/MAKING.md                 how all of this was made, tested and published, and what is missing
 ```
 
 A set is named `<language taught>-<language of the explanations>`: `es-zh` is
@@ -38,9 +41,10 @@ Spanish explained in Chinese, `zh-es` is Mandarin explained in Spanish.
 
 ## Publishing
 
-The web host deploys the `main` branch as it is on every push; the public
-address is in `README.md`. There is no build step and no preview: what you push
-is what every learner sees about a minute later.
+There is no build step and no preview. A push to `main` reaches
+`galver94.github.io/autocourse` about a minute later. The main address,
+`autocourse.pages.dev`, does not follow the repository yet: it is uploaded
+after the push, as `docs/MAKING.md` describes.
 
 ## Rules
 
@@ -63,10 +67,13 @@ is what every learner sees about a minute later.
   it until a course lists it.
 - `requires` names the concepts a learner needs first. Fill it only with what
   the concept really uses; leave it out when you have not checked.
-- Recorded sound: run `python tools/record_audio.py <set> <voice A> <voice B>`
-  after writing or changing a concept. It writes
-  `knowledge/<set>/audio/<id>.json` (exact text to base64 MP3), records only
+- Recorded sound: run `python tools/record_audio.py <set>` after writing or
+  changing a concept. It writes `knowledge/<set>/audio/<id>.json` (exact text
+  to base64 MP3) with the voices named in the set's `set.json`, records only
   the texts that are new, and sets `"audio": true` in the concept.
+- The Mandarin lessons follow writing rules of their own: run
+  `python tools/check_zh_es.py` after touching `knowledge/zh-es`. It must end
+  with `0 errors`. The rules are listed in `docs/MAKING.md`.
 - A new knowledge set is a new folder with `set.json` and `concepts/`. The
   engine has its interface texts in `es` and `zh`; for another language of
   explanation, add its texts to `STR` in `pieces/engine.js` first.
@@ -101,6 +108,8 @@ is what every learner sees about a minute later.
 - `script`  `cjk` or `latin`;
 - `reading`  `pinyin` or `plain`;
 - `voice`  optional: a device voice such as `es-ES` for texts with no recording;
+- `record`  the voices that record the set: `{"a": narration and speaker A,
+  "b": speaker B, "rate": speed}`, read by `tools/record_audio.py`;
 - `sound_note`  the line at the foot of the page that says where the sound
   comes from.
 

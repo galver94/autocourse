@@ -11,5 +11,8 @@ Courses today
 - `courses/espanol/` Spanish from zero, grammar first, explained in Chinese.
 - `courses/chino/` Mandarin from zero, explained in Spanish.
 
-Every push to `main` publishes the site. Assistants: read `AGENTS.md` first and
-run `node tools/check.mjs` before pushing.
+The site: https://autocourse.pages.dev (also at
+https://galver94.github.io/autocourse/, which follows `main` on every push).
+
+Assistants: read `AGENTS.md` first and run `node tools/check.mjs` before
+pushing. How it was made, tested and published is in `docs/MAKING.md`.

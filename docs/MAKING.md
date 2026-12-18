@@ -1,0 +1,238 @@
+# How AutoCourse was made
+
+What was built, with which tools, how each step was checked and what is still
+missing. Written on 2026-12-18. Every figure here was measured or read at its
+source on the date given; nothing is an estimate.
+
+## What exists today
+
+| | Mandarin for Spanish speakers | Spanish for Chinese speakers |
+|---|---|---|
+| Course | `courses/chino/` | `courses/espanol/` |
+| Knowledge set | `knowledge/zh-es/` | `knowledge/es-zh/` |
+| Lessons (concepts) | 18, in 7 units | 3, in 1 unit |
+| Exercises | 243 | 37 |
+| Recorded clips | 638 in 18 bundles, plus the number pieces in `nums.json` | 111 in 3 bundles |
+| Voices | Yunxi (narration, speaker A), Xiaoxiao (speaker B) | Alvaro (narration, speaker A), Elvira (speaker B) |
+| Writing check | `tools/check_zh_es.py` | none yet |
+
+The counts come from `node tools/check.mjs` and from the bundles themselves.
+
+## The story
+
+### The Mandarin course (from 4 December 2026)
+
+It began as one published page: `index.html`, a `course.js` with every lesson,
+and one sound bundle per lesson. Two tools were written with it: a check of the
+writing rules and a recorder. Its owner shaped it with these instructions, which
+are the standard every later lesson is held to:
+
+- Rigour in the translations: a time is said the way the language says it, not
+  the nearest Spanish habit.
+- Consistency and exhaustiveness: a lesson on a topic leaves out none of its
+  everyday words (the first draft of the days had no "yesterday").
+- Numbers go up to hundreds and thousands, with a converter that says any
+  number.
+- A short explaining sentence before every list of words or sounds.
+- Large characters in plain strokes, nothing ornate.
+- One lesson per topic: numbers and introductions are not merged.
+- Navigation made for tens or hundreds of lessons: a drop-down menu behind one
+  button, never a long list on the main screen.
+- The page remembers where the learner stopped and opens there again.
+- The plan follows the HSK: level, then itinerary, then unit, with the European
+  level in brackets. The plan of the levels is being read again at its source
+  and will live in `knowledge/zh-es/SYLLABUS.md`.
+
+### The repository (18 December 2026)
+
+| Commit | What changed |
+|---|---|
+| `36c7163` | The Mandarin course moved here as it was, with the front page and the rules for assistants |
+| `a5bf06e` | Spanish course: first three grammar lessons (gender, plural, articles), explained in Chinese |
+| `5b23f99` | Settings for the web host |
+| `669b712` | Front page offering both courses; the project is named AutoCourse |
+| `a6b2e69` | Three parts: a knowledge base, the pieces that show it, one folder per course |
+| `4abc4d7` | Pages no longer wait for the font file |
+| `cf819ec` | Front page: one question and a tile per course, a flag with a speech bubble |
+| `bad3cd9` | Spanish course: every word and sentence is a recording |
+
+### The Spanish course
+
+Its plan is `knowledge/es-zh/SYLLABUS.md`: the grammar inventory for levels A1
+and A2 of the Instituto Cervantes. Sections 1 to 9 of that inventory were read;
+three lessons are written (noun gender, plural, articles). It first spoke with
+the device's own voice, which was silent on its first learner's phone, so the
+same day it was recorded like the Mandarin course.
+
+## The three parts, and how the split was checked
+
+The two courses were two copies of one page, each with its own `course.js`.
+They became:
+
+- `knowledge/<set>/concepts/<id>.json`, one file per lesson, cut out of the two
+  `course.js` by a script that also renamed the fields of the sentence-building
+  exercise (`es`, `zh`, `py` became `from`, `to`, `reading`) and compared the
+  result with the original, field by field;
+- `pieces/engine.js` and `engine.css`, built from the Mandarin page by counted
+  replacements (each replacement had to match an exact number of times, or the
+  build stopped), with the interface texts in Spanish and Chinese;
+- `courses/<course>/course.json`, which only lists concepts.
+
+The check was a comparison of the old site and the new one, lesson by lesson,
+in a browser 393 px wide with the random order fixed:
+
+- Mandarin: 672 screens before, 672 after, 338 of them question screens, none
+  different.
+- Spanish: 132 before, 132 after, 65 of them question screens; the only
+  difference was the intended class on the page body.
+- Saved progress: same keys, same values.
+- Five full-page pictures: four identical, one differing in one pixel by one
+  step.
+
+## Tools
+
+### `tools/check.mjs` (Node, no packages)
+
+The format check, for every set and every course: each concept has the fields
+the engine reads, each block and exercise is one the engine has, a concept with
+`"audio": true` has its bundle, `requires` names concepts that exist, and each
+course lists concepts that exist, once. It prints the counts and ends with
+`all good`, or lists the problems and exits with 1.
+
+### `tools/check_zh_es.py` (Python, no packages)
+
+The writing check of the Mandarin course, carried over from 4 December with its
+rules unchanged. Today it gives 0 errors and 2 warnings (two sentences
+translated in two ways). The rules:
+
+- The pinyin has one syllable per character, and the same punctuation as the
+  characters.
+- A sentence's translation ends like the Chinese sentence (`.`, `?`, `!`); a
+  phrase's translation has no final punctuation.
+- A literal gloss is written at the end as `(lit. «...»)`.
+- Numbers of five or more digits are grouped the Spanish way, with a no-break
+  space.
+- Every section opens with a note or a warning, and every list (words,
+  examples, tones, sounds, dialogue, numbers) has an explaining sentence right
+  before it.
+- A lesson with example sentences ends with a section named `Diálogo`, holding
+  the standard note and a dialogue between A and B.
+- A word appears once in a lesson's word lists.
+- A lesson has at least 12 exercises.
+- A tone exercise is one character with its tone and its toneless syllable.
+- The options of a question do not repeat.
+- The tiles of a sentence to build spell the sentence; a spare tile is never a
+  needed one; an accepted alternative uses the same tiles.
+- A word has one pinyin spelling in the whole course.
+- Ids are lowercase and never repeat.
+- One sentence translated in two ways is a warning.
+
+### `tools/record_audio.py` (Python: `edge-tts`, and `ffmpeg` on the PATH)
+
+`python tools/record_audio.py <set>` records every text a concept plays that is
+not in its bundle yet; `--again` records everything anew. Voices and speed are
+in the set's `set.json` under `"record"`. Each clip is trimmed to 0.08 s of
+silence before the voice and 0.14 s after, and saved as a 24 kHz mono MP3 at
+48 kb/s. Measured on the 111 Spanish clips after the trim: at most 0.08 s
+before the voice and 0.21 s after, 115 s of sound in all where the untrimmed
+clips ran to 234 s.
+
+How its settings were found:
+
+- The Mandarin recorder of 4 December used Xiaoxiao for narration at a speed of
+  -10%, but the recordings that were published are not the ones that folder
+  holds: the page names Yunxi as the narrator, and each clip starts 0.08 s
+  before the voice where an untrimmed one starts 0.25 s before it.
+- So the published clips were measured. Eleven sentences were recorded again in
+  both voices and at both speeds, trimmed, and compared in length with the
+  published ones: Yunxi at normal speed differs by 0.038 s on average for
+  narration, Xiaoxiao at normal speed by 0.040 s for speaker B; every other
+  combination differs by 0.11 s or more.
+- The Spanish clips first had up to 0.28 s of silence before the voice and up
+  to 1.56 s after; they were recorded again with the trim.
+
+The tool that made the published Mandarin clips was not found, so a Mandarin
+clip recorded now matches the old ones in voice, speed and silence but is not
+the same file byte for byte.
+
+### Used once, not kept
+
+- The script that split the two `course.js` into concept files.
+- The script that built the engine from the Mandarin page.
+- The script that carried the writing check over.
+
+The history of the repository holds the before and the after of each.
+
+## How pages are tested
+
+Before anything is published it is opened in a browser driven by a script:
+
+- at 393 px and 320 px wide, in the light and the dark theme, and the picture
+  is looked at before it is shown to anyone;
+- every lesson is opened and a practice round is played in each course, with
+  page errors and failed requests counted (none is the bar);
+- sound: every text on a lesson page must have its recording, and a practice
+  round must play recordings only (measured on the three Spanish lessons: 29,
+  23 and 28 texts on the page, none missing, and rounds of 14, 19 and 30 plays
+  with the device voice never called);
+- the font host hanging for 6 s: the front page and both courses showed in
+  under 0.2 s;
+- one concept missing: the course opens with the others; the course file
+  missing: the page says so and offers to retry.
+
+After publishing, the served files are compared with the commit.
+
+## Where it is published
+
+| Address | How it gets there |
+|---|---|
+| https://autocourse.pages.dev | Uploaded by hand from a clean export of the commit |
+| https://galver94.github.io/autocourse/ | Follows `main` by itself, about a minute after a push |
+
+The upload to the first address:
+
+```
+git archive HEAD | tar -x -C <empty folder>     # then remove tools/ and vercel.json from it
+npx wrangler pages deploy <that folder> --project-name autocourse --branch main
+```
+
+Another `--branch` name gives a trial address (`<name>.autocourse.pages.dev`)
+and leaves the main one alone: the front page was shown that way before it
+went live.
+
+Why two addresses: the first learner of the Spanish course opens it from
+mainland China. On 2026-12-18 each host was asked from probes inside mainland
+China (Globalping):
+
+| Host | Probes that got an answer |
+|---|---|
+| `pages.dev` | 4 of 4 (this site: 5 of 5, in 0.7 to 2.3 s) |
+| `github.io` | 4 of 4 |
+| `vercel.app` | 0 of 4 |
+| `fonts.googleapis.com` | 3 of 4 |
+| `fonts.gstatic.com` | 2 of 4 |
+
+That is also why the pages no longer wait for the font file: where it does not
+arrive they show at once in the device's own type.
+
+Two things learnt on the way:
+
+- `wrangler pages deploy` to a project that does not exist yet created a Worker
+  on a different address instead. Create the Pages project first.
+- A Vercel hobby team only deploys commits whose author owns the team, which
+  rules it out for a repository several people write to.
+
+## What is missing
+
+- The Spanish set covers three lessons of its syllabus; the rest of the A1-A2
+  inventories is still to read and to write.
+- The Spanish set has no writing check, and its lessons have no dialogue.
+- The Mandarin set stops before the end of the first HSK level.
+- Words are not nodes of their own: a word lives inside the lessons that use
+  it.
+- `requires` is filled in only for the three Spanish lessons.
+- `autocourse.pages.dev` does not follow the repository: each change is
+  uploaded by hand until the host is connected to it.
+- The recorded Spanish has not been tried on an iPhone, which is where the
+  device voice was silent.
+- A push by a second person has not been tried on either host.
