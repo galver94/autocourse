@@ -10,9 +10,9 @@ source on the date given; nothing is an estimate.
 |---|---|---|
 | Course | `courses/chino/` | `courses/espanol/` |
 | Knowledge set | `knowledge/zh-es/` | `knowledge/es-zh/` |
-| Lessons (concepts) | 18, in 7 units | 3, in 1 unit |
-| Exercises | 243 | 37 |
-| Recorded clips | 638 in 18 bundles, plus the number pieces in `nums.json` | 111 in 3 bundles |
+| Lessons (concepts) | 27, in 11 units | 13, in 4 units |
+| Exercises | 362 | 401 |
+| Recorded clips | 1141 in 27 bundles, plus the number pieces in `nums.json` | 1249 in 13 bundles |
 | Voices | Yunxi (narration, speaker A), Xiaoxiao (speaker B) | Alvaro (narration, speaker A), Elvira (speaker B) |
 | Writing check | `tools/check_zh_es.py` | `tools/check_es_zh.py` |
 

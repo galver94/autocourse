@@ -1,0 +1,59 @@
+{
+"id": "fechas", "key": ["月", "yuè", "mes"], "title": "Fechas y duraciones",
+"sum": "El año, el mes y el día, preguntar cuándo, y decir cuánto dura algo en minutos, horas, días, semanas, meses y años.",
+"audio": true,
+"secs": [
+{"h": "El año: 年 nián", "b": [
+{"t": "note", "x": "**年 nián** es «año». El año se lee **cifra a cifra**, con 年 detrás: 2026 es «dos cero dos seis año». Se pregunta con 哪年, «qué año»."},
+{"t": "vocab", "items": [["年", "nián", "año"], ["去年", "qùnián", "el año pasado"], ["今年", "jīnnián", "este año"], ["明年", "míngnián", "el año que viene"]]},
+{"t": "note", "x": "Como toda expresión de tiempo, va antes del verbo:"},
+{"t": "ex", "items": [["二零二六年", "èr líng èr liù nián", "el año 2026"], ["我明年去中国。", "Wǒ míngnián qù Zhōngguó.", "El año que viene voy a China."], ["去年我住在北京。", "Qùnián wǒ zhù zài Běijīng.", "El año pasado vivía en Pekín."]]}
+]},
+{"h": "El mes: 月 yuè", "b": [
+{"t": "note", "x": "Los meses no tienen nombre: son **número + 月**, de 一月 (enero) a 十二月 (diciembre). Se pregunta con 几月."},
+{"t": "vocab", "items": [["月", "yuè", "mes"], ["一月", "yīyuè", "enero"], ["二月", "èryuè", "febrero"], ["三月", "sānyuè", "marzo"], ["四月", "sìyuè", "abril"], ["五月", "wǔyuè", "mayo"], ["六月", "liùyuè", "junio"], ["七月", "qīyuè", "julio"], ["八月", "bāyuè", "agosto"], ["九月", "jiǔyuè", "septiembre"], ["十月", "shíyuè", "octubre"], ["十一月", "shíyīyuè", "noviembre"], ["十二月", "shí'èryuè", "diciembre"]]},
+{"t": "note", "x": "Como con la hora, no hace falta 是:"},
+{"t": "ex", "items": [["现在几月？", "Xiànzài jǐ yuè?", "¿En qué mes estamos? (lit. «¿ahora qué mes?»)"], ["现在十二月。", "Xiànzài shí'èryuè.", "Estamos en diciembre."], ["我八月不上班。", "Wǒ bāyuè bú shàngbān.", "En agosto no voy a trabajar."]]}
+]},
+{"h": "El día: 号 hào y 日 rì", "b": [
+{"t": "note", "x": "El día del mes es **número + 号** al hablar y **número + 日** por escrito y en lo formal. La fecha va de lo grande a lo pequeño, al revés que en español: **año, mes, día** y, al final, el día de la semana."},
+{"t": "vocab", "items": [["号", "hào", "día (del mes); número"], ["日", "rì", "día (del mes), por escrito"]]},
+{"t": "note", "x": "Se pregunta con 几月几号. En las fechas 一 no cambia de tono (yīyuè, yī hào) y el 2 es 二 (二月, 二号)."},
+{"t": "ex", "items": [["今天几月几号？", "Jīntiān jǐ yuè jǐ hào?", "¿Qué fecha es hoy? (lit. «¿hoy qué mes qué día?»)"], ["今天十二月十八号。", "Jīntiān shí'èryuè shíbā hào.", "Hoy es 18 de diciembre."], ["二零二六年五月一日", "èr líng èr liù nián wǔyuè yī rì", "1 de mayo de 2026"]]},
+{"t": "wrong", "good": ["五月二号", "wǔyuè èr hào", "2 de mayo"], "bad": ["二号五月", "primero el mes y luego el día"]}
+]},
+{"h": "¿Cuándo? 什么时候", "b": [
+{"t": "note", "x": "**时候 shíhou** es «momento», y 什么时候, «cuándo»: va antes del verbo, en el sitio de la respuesta. **时间 shíjiān** es el «tiempo» que se tiene o no se tiene."},
+{"t": "vocab", "items": [["时候", "shíhou", "momento"], ["什么时候", "shénme shíhou", "cuándo"], ["时间", "shíjiān", "tiempo"], ["白天", "báitiān", "de día, durante el día"], ["早", "zǎo", "temprano, pronto"], ["晚", "wǎn", "tarde"]]},
+{"t": "note", "x": "白天 es lo contrario de 晚上. 早 y 晚 son adjetivos, los de 早上 y 晚上:"},
+{"t": "ex", "items": [["你什么时候去中国？", "Nǐ shénme shíhou qù Zhōngguó?", "¿Cuándo vas a China?"], ["你明天有时间吗？", "Nǐ míngtiān yǒu shíjiān ma?", "¿Tienes tiempo mañana?"], ["我白天工作，晚上学习。", "Wǒ báitiān gōngzuò, wǎnshang xuéxí.", "De día trabajo y por la noche estudio."], ["六点太早了！", "Liù diǎn tài zǎo le!", "¡Las seis es demasiado temprano!"], ["现在太晚了。", "Xiànzài tài wǎn le.", "Ahora es demasiado tarde."]]}
+]},
+{"h": "Cuánto dura: 小时, 分钟, 天", "b": [
+{"t": "note", "x": "Una cosa es **cuándo** (las dos, febrero) y otra **cuánto dura** (dos horas, dos meses). Para lo que dura, la hora es **小时** y el minuto, **分钟**; 天, 星期, 月 y 年 sirven para las dos cosas."},
+{"t": "vocab", "items": [["小时", "xiǎoshí", "hora (de duración)"], ["分钟", "fēnzhōng", "minuto (de duración)"]]},
+{"t": "note", "x": "小时, 星期 y 月 se cuentan con 个; 分钟, 天 y 年 van directamente con el número. El 2 es 两. La duración va **detrás del verbo**:"},
+{"t": "ex", "items": [["两个小时", "liǎng ge xiǎoshí", "dos horas"], ["半个小时", "bàn ge xiǎoshí", "media hora"], ["十分钟", "shí fēnzhōng", "diez minutos"], ["三天", "sān tiān", "tres días"], ["两个星期", "liǎng ge xīngqī", "dos semanas"], ["你每天学习几个小时？", "Nǐ měitiān xuéxí jǐ ge xiǎoshí?", "¿Cuántas horas estudias cada día?"], ["我在中国住两个月。", "Wǒ zài Zhōngguó zhù liǎng ge yuè.", "Me quedo dos meses en China."]]},
+{"t": "warn", "x": "No confundas la fecha o la hora con lo que dura algo: 二月 es febrero y 两个月, dos meses; 两点 son las dos y 两个小时, dos horas; 十分 es del reloj y 十分钟, lo que dura algo."},
+{"t": "wrong", "good": ["我工作八个小时。", "Wǒ gōngzuò bā ge xiǎoshí.", "Trabajo ocho horas."], "bad": ["我八个小时工作。", "la duración va detrás del verbo"]}
+]},
+{"h": "Diálogo", "b": [
+{"t": "note", "x": "Una conversación con lo visto en esta lección. Escúchala entera y luego frase a frase."},
+{"t": "dialog", "lines": [["A", "今天几月几号？", "Jīntiān jǐ yuè jǐ hào?", "¿Qué fecha es hoy?"], ["B", "今天十二月十八号，星期五。", "Jīntiān shí'èryuè shíbā hào, xīngqīwǔ.", "Hoy es 18 de diciembre, viernes."], ["A", "你什么时候去中国？", "Nǐ shénme shíhou qù Zhōngguó?", "¿Cuándo vas a China?"], ["B", "明年二月。我在北京住两个月。", "Míngnián èryuè. Wǒ zài Běijīng zhù liǎng ge yuè.", "En febrero del año que viene. Me quedo dos meses en Pekín."], ["A", "你在北京做什么？", "Nǐ zài Běijīng zuò shénme?", "¿Qué haces en Pekín?"], ["B", "我白天学习中文，每天四个小时。", "Wǒ báitiān xuéxí Zhōngwén, měitiān sì ge xiǎoshí.", "De día estudio chino, cuatro horas cada día."]]}
+]}
+],
+"practice": [
+{"k": "pick", "q": "«18 de diciembre»", "opts": [["十二月十八号", "shí'èryuè shíbā hào"], ["十八号十二月", "shíbā hào shí'èryuè"], ["十二号十八月", "shí'èr hào shíbāyuè"]], "why": "Primero el mes y luego el día."},
+{"k": "pick", "q": "«Dos meses»", "opts": [["两个月", "liǎng ge yuè"], ["二月", "èryuè"], ["二个月", "èr ge yuè"]], "why": "二月 es febrero. Para contar meses, 两 + 个 + 月."},
+{"k": "pick", "q": "«Dos horas»", "opts": [["两个小时", "liǎng ge xiǎoshí"], ["两点", "liǎng diǎn"], ["两个分钟", "liǎng ge fēnzhōng"]], "why": "两点 es la hora del reloj; lo que dura algo se cuenta en 小时."},
+{"k": "pick", "q": "El año 2026 se lee…", "opts": [["二零二六年", "èr líng èr liù nián"], ["两千零二十六年", "liǎngqiān líng èrshíliù nián"]], "why": "El año se lee cifra a cifra."},
+{"k": "pick", "q": "¿Qué mes oyes?", "say": "七月", "opts": ["julio", "enero", "abril", "octubre"], "why": "qī es 7: el séptimo mes."},
+{"k": "pick", "q": "¿Qué fecha oyes?", "say": "今天十二月十八号。", "opts": ["18 de diciembre", "12 de agosto", "8 de diciembre", "18 de febrero"], "why": "十二月 es diciembre y 十八号, el día 18."},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "我白天工作，晚上学习。", "opts": ["De día trabajo y por la noche estudio.", "De día estudio y por la noche trabajo.", "Trabajo ocho horas cada día.", "¿Tienes tiempo mañana?"]},
+{"k": "pick", "q": "¿Qué oyes?", "say": "十分钟", "opts": ["diez minutos", "diez horas", "cuatro minutos", "diez días"]},
+{"k": "build", "from": "¿Qué fecha es hoy?", "to": "今天几月几号？", "reading": "Jīntiān jǐ yuè jǐ hào?", "tiles": [["今天", "jīntiān"], ["几", "jǐ"], ["月", "yuè"], ["几", "jǐ"], ["号", "hào"]], "extra": [["星期", "xīngqī"]]},
+{"k": "build", "from": "El año que viene voy a China.", "to": "我明年去中国。", "reading": "Wǒ míngnián qù Zhōngguó.", "tiles": [["我", "wǒ"], ["明年", "míngnián"], ["去", "qù"], ["中国", "Zhōngguó"]], "extra": [["去年", "qùnián"]], "alt": ["明年我去中国"]},
+{"k": "build", "from": "¿Cuándo vas a China?", "to": "你什么时候去中国？", "reading": "Nǐ shénme shíhou qù Zhōngguó?", "tiles": [["你", "nǐ"], ["什么", "shénme"], ["时候", "shíhou"], ["去", "qù"], ["中国", "Zhōngguó"]], "extra": [["时间", "shíjiān"]]},
+{"k": "build", "from": "¿Tienes tiempo mañana?", "to": "你明天有时间吗？", "reading": "Nǐ míngtiān yǒu shíjiān ma?", "tiles": [["你", "nǐ"], ["明天", "míngtiān"], ["有", "yǒu"], ["时间", "shíjiān"], ["吗", "ma"]], "extra": [["时候", "shíhou"]], "alt": ["明天你有时间吗"]},
+{"k": "build", "from": "Trabajo ocho horas cada día.", "to": "我每天工作八个小时。", "reading": "Wǒ měitiān gōngzuò bā ge xiǎoshí.", "tiles": [["我", "wǒ"], ["每天", "měitiān"], ["工作", "gōngzuò"], ["八", "bā"], ["个", "ge"], ["小时", "xiǎoshí"]], "extra": [["点", "diǎn"]], "alt": ["每天我工作八个小时"]}
+]
+}

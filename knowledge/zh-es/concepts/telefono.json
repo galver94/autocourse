@@ -1,0 +1,54 @@
+{
+"id": "telefono", "key": ["电话", "diànhuà", "teléfono"], "title": "El teléfono: 电话, 多少 y 喂",
+"sum": "Pedir y dar un número de teléfono, decir lo que sabes y lo que no, y contestar una llamada.",
+"audio": true,
+"secs": [
+{"h": "El teléfono y el móvil", "b": [
+{"t": "note", "x": "**电话 diànhuà** es el teléfono, y también el número y la llamada. El móvil es **手机 shǒujī**, y su número, 手机号. «Llamar» es **打电话**: dos piezas, 打 + 电话."},
+{"t": "vocab", "items": [["电话", "diànhuà", "teléfono, llamada (lit. «habla eléctrica»)"], ["手机", "shǒujī", "móvil (lit. «máquina de mano»)"], ["手机号", "shǒujī hào", "número de móvil"], ["打电话", "dǎ diànhuà", "llamar por teléfono"]]},
+{"t": "note", "x": "Detrás de 打 cabe de quién es el teléfono: 打我的手机, «llamar a mi móvil»."},
+{"t": "ex", "items": [["你有他的电话吗？", "Nǐ yǒu tā de diànhuà ma?", "¿Tienes su teléfono (de él)?"], ["他不喜欢打电话。", "Tā bù xǐhuan dǎ diànhuà.", "A él no le gusta llamar por teléfono."], ["你可以打我的手机。", "Nǐ kěyǐ dǎ wǒ de shǒujī.", "Puedes llamarme al móvil. (lit. «puedes llamar mi móvil»)"]]}
+]},
+{"h": "¿Qué número? 多少", "b": [
+{"t": "note", "x": "El número se pregunta con **多少 duōshao**, «cuánto»: «¿tu teléfono es cuánto?». Se dice **cifra a cifra**, y el 1 suele decirse **幺 yāo**."},
+{"t": "vocab", "items": [["多少", "duōshao", "cuánto, cuántos"]]},
+{"t": "note", "x": "La respuesta pone el número en el sitio de 多少:"},
+{"t": "ex", "items": [["你的电话是多少？", "Nǐ de diànhuà shì duōshao?", "¿Cuál es tu teléfono? (lit. «¿tu teléfono es cuánto?»)"], ["我的电话是六幺二三五七八九。", "Wǒ de diànhuà shì liù yāo èr sān wǔ qī bā jiǔ.", "Mi teléfono es el 61 23 57 89."], ["你的手机号是多少？", "Nǐ de shǒujī hào shì duōshao?", "¿Cuál es tu número de móvil?"]]},
+{"t": "wrong", "good": ["你的电话是多少？", "Nǐ de diànhuà shì duōshao?", "¿Cuál es tu teléfono?"], "bad": ["你的电话是什么？", "un número se pregunta con 多少, no con 什么"]},
+{"t": "note", "x": "多少 pregunta también por una cantidad. **几** espera un número pequeño, hasta diez más o menos, y pide clasificador; **多少** vale para cualquier cantidad y puede ir sin clasificador:"},
+{"t": "ex", "items": [["你们学校有多少学生？", "Nǐmen xuéxiào yǒu duōshao xuéshēng?", "¿Cuántos estudiantes hay en vuestra escuela?"], ["你有几个孩子？", "Nǐ yǒu jǐ ge háizi?", "¿Cuántos hijos tienes?"]]}
+]},
+{"h": "Saber un dato: 知道 zhīdào", "b": [
+{"t": "note", "x": "**知道 zhīdào** es «saber» una cosa: un dato, un número, dónde está algo. Se niega con 不: 不知道 (bù zhīdào)."},
+{"t": "vocab", "items": [["知道", "zhīdào", "saber (un dato)"]]},
+{"t": "note", "x": "Detrás puede ir un nombre o una frase entera:"},
+{"t": "ex", "items": [["你知道他的电话吗？", "Nǐ zhīdào tā de diànhuà ma?", "¿Sabes su teléfono (de él)?"], ["我不知道。", "Wǒ bù zhīdào.", "No lo sé."], ["你知道厕所在哪儿吗？", "Nǐ zhīdào cèsuǒ zài nǎr ma?", "¿Sabes dónde está el baño?"]]},
+{"t": "warn", "x": "El «saber» y el «conocer» del español se reparten en tres verbos: **知道** para un dato, **会** para lo que has aprendido a hacer y **认识** para una persona.", "items": [["我知道他的名字。", "Wǒ zhīdào tā de míngzi.", "Sé su nombre."], ["我会开车。", "Wǒ huì kāichē.", "Sé conducir."], ["我认识他。", "Wǒ rènshi tā.", "Lo conozco."]]}
+]},
+{"h": "Al teléfono: 喂", "b": [
+{"t": "note", "x": "Al descolgar se dice **喂 wéi**, como «¿diga?», y quien llama empieza igual, como «¿oiga?». Al teléfono va en 2.º tono, como preguntando; el diccionario da también wèi, en 4.º, para llamar la atención de alguien."},
+{"t": "vocab", "items": [["喂", "wéi", "¿diga?, ¿oiga? (al teléfono)"]]},
+{"t": "note", "x": "Para decir quién eres, 我是…; para preguntar por alguien, su nombre + 在吗？"},
+{"t": "ex", "items": [["喂？", "Wéi?", "¿Diga?"], ["喂，你好！Luis在吗？", "Wéi, nǐ hǎo! Luis zài ma?", "¿Oiga? ¡Hola! ¿Está Luis?"], ["我是Luis。", "Wǒ shì Luis.", "Soy Luis."], ["他不在。", "Tā bú zài.", "No está."]]}
+]},
+{"h": "Diálogo", "b": [
+{"t": "note", "x": "Una conversación con lo visto en esta lección. Escúchala entera y luego frase a frase."},
+{"t": "dialog", "lines": [["A", "喂？", "Wéi?", "¿Diga?"], ["B", "喂，你好！是Luis吗？", "Wéi, nǐ hǎo! Shì Luis ma?", "¿Oiga? ¡Hola! ¿Eres Luis?"], ["A", "是，我是Luis。", "Shì, wǒ shì Luis.", "Sí, soy Luis."], ["B", "我是Ana。你知道老师的电话吗？", "Wǒ shì Ana. Nǐ zhīdào lǎoshī de diànhuà ma?", "Soy Ana. ¿Sabes el teléfono del profesor?"], ["A", "我不知道他的手机号，我有他家的电话。", "Wǒ bù zhīdào tā de shǒujī hào, wǒ yǒu tā jiā de diànhuà.", "No sé su número de móvil; tengo el teléfono de su casa."], ["B", "是多少？", "Shì duōshao?", "¿Cuál es?"], ["A", "六幺二三五七八九。", "Liù yāo èr sān wǔ qī bā jiǔ.", "El 61 23 57 89."], ["B", "谢谢！我现在打电话。", "Xièxie! Wǒ xiànzài dǎ diànhuà.", "¡Gracias! Llamo ahora."]]}
+]}
+],
+"practice": [
+{"k": "pick", "q": "«¿Cuál es tu teléfono?»", "opts": [["你的电话是多少？", "Nǐ de diànhuà shì duōshao?"], ["你的电话是什么？", "Nǐ de diànhuà shì shénme?"], ["你的电话是几？", "Nǐ de diànhuà shì jǐ?"]], "why": "Un número se pregunta con 多少."},
+{"k": "pick", "q": "«Sé conducir»", "opts": [["我会开车。", "Wǒ huì kāichē."], ["我知道开车。", "Wǒ zhīdào kāichē."], ["我认识开车。", "Wǒ rènshi kāichē."]], "why": "Lo que has aprendido a hacer va con 会; 知道 es saber un dato y 认识, conocer a alguien."},
+{"k": "pick", "q": "Te preguntan dónde está el baño y no tienes ni idea. Dices…", "opts": [["我不知道。", "Wǒ bù zhīdào."], ["我不会。", "Wǒ bú huì."], ["我不认识。", "Wǒ bú rènshi."]], "why": "Un dato que no tienes: 不知道. 不会 es no saber hacer algo."},
+{"k": "pick", "q": "你们学校有__学生？ Esperas un número grande:", "opts": [["多少", "duōshao"], ["几个", "jǐ ge"], ["什么", "shénme"]], "why": "几 espera un número pequeño; 多少 vale para cualquier cantidad."},
+{"k": "pick", "q": "Descuelgas el teléfono y dices…", "opts": [["喂？", "Wéi?"], ["再见！", "Zàijiàn!"], ["不客气！", "Bú kèqi!"]], "why": "喂 abre la llamada, descuelgues o llames tú."},
+{"k": "pick", "q": "Llamas y preguntas si está Luis:", "opts": [["Luis在吗？", "Luis zài ma?"], ["Luis是吗？", "Luis shì ma?"], ["Luis有吗？", "Luis yǒu ma?"]], "why": "在 es «estar (en un sitio)»."},
+{"k": "pick", "q": "¿Qué número oyes?", "say": "我的电话是六幺二三五七八九。", "opts": ["61 23 57 89", "67 23 51 89", "61 23 57 98", "41 23 57 89"], "why": "幺 yāo es el 1 y 七 qī, el 7."},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "你知道他的电话吗？", "opts": ["¿Sabes su teléfono (de él)?", "¿Tienes su teléfono (de él)?", "¿Cuál es tu teléfono?", "¿Sabes dónde está el baño?"]},
+{"k": "pick", "q": "¿Qué significa?", "say": "手机", "opts": ["móvil", "teléfono, llamada", "número de móvil", "llamar por teléfono"]},
+{"k": "build", "from": "¿Cuál es tu teléfono?", "to": "你的电话是多少？", "reading": "Nǐ de diànhuà shì duōshao?", "tiles": [["你", "nǐ"], ["的", "de"], ["电话", "diànhuà"], ["是", "shì"], ["多少", "duōshao"]], "extra": [["什么", "shénme"]]},
+{"k": "build", "from": "No lo sé.", "to": "我不知道。", "reading": "Wǒ bù zhīdào.", "tiles": [["我", "wǒ"], ["不", "bù"], ["知道", "zhīdào"]], "extra": [["会", "huì"]]},
+{"k": "build", "from": "¿Sabes dónde está el baño?", "to": "你知道厕所在哪儿吗？", "reading": "Nǐ zhīdào cèsuǒ zài nǎr ma?", "tiles": [["你", "nǐ"], ["知道", "zhīdào"], ["厕所", "cèsuǒ"], ["在", "zài"], ["哪儿", "nǎr"], ["吗", "ma"]], "extra": [["是", "shì"]]},
+{"k": "build", "from": "Puedes llamarme al móvil.", "to": "你可以打我的手机。", "reading": "Nǐ kěyǐ dǎ wǒ de shǒujī.", "tiles": [["你", "nǐ"], ["可以", "kěyǐ"], ["打", "dǎ"], ["我", "wǒ"], ["的", "de"], ["手机", "shǒujī"]], "extra": [["知道", "zhīdào"]]}
+]
+}

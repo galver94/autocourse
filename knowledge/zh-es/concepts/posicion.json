@@ -1,0 +1,54 @@
+{
+"id": "posicion", "key": ["上", "shàng", "encima, arriba"], "title": "Dónde están las cosas: 上, 下, 里, 外, 前, 后 y 边",
+"sum": "Encima, debajo, dentro, fuera, delante y detrás, y cómo decir qué hay en un sitio con 在, 有 y 是.",
+"audio": true,
+"secs": [
+{"h": "Seis posiciones y 边", "b": [
+{"t": "note", "x": "Seis palabras cortas sitúan una cosa respecto a otra. Ya las has visto dentro de otras: 上午 y 下午, 前天 y 后天."},
+{"t": "vocab", "items": [["上", "shàng", "encima, arriba"], ["下", "xià", "debajo, abajo"], ["里", "lǐ", "dentro"], ["外", "wài", "fuera"], ["前", "qián", "delante"], ["后", "hòu", "detrás"]]},
+{"t": "note", "x": "Solas casi no se dicen. Para que hagan de palabra entera se les añade **边 biān**, «lado», que ahí pierde el tono:"},
+{"t": "vocab", "items": [["边", "biān", "lado"], ["上边", "shàngbian", "arriba, la parte de arriba"], ["下边", "xiàbian", "abajo, la parte de abajo"], ["里边", "lǐbian", "dentro, el interior"], ["外边", "wàibian", "fuera, el exterior"], ["前边", "qiánbian", "delante, la parte de delante"], ["后边", "hòubian", "detrás, la parte de atrás"]]},
+{"t": "note", "x": "Con 在 delante dicen dónde está alguien o algo:"},
+{"t": "ex", "items": [["他在外边。", "Tā zài wàibian.", "Él está fuera."], ["老师在前边。", "Lǎoshī zài qiánbian.", "El profesor está delante."], ["厕所在后边。", "Cèsuǒ zài hòubian.", "El baño está detrás."]]}
+]},
+{"h": "Sustantivo + posición: 桌子上", "b": [
+{"t": "note", "x": "La posición va **detrás** de lo que sirve de referencia, al revés que en español: «mesa encima». Pegados a un sustantivo, 上 y 里 suelen ir sin 边 y sin tono (shang, li); los demás, con 边."},
+{"t": "vocab", "items": [["桌子", "zhuōzi", "mesa"], ["椅子", "yǐzi", "silla"], ["房间", "fángjiān", "habitación"]]},
+{"t": "note", "x": "Con 在 delante, toda la expresión dice dónde está algo:"},
+{"t": "ex", "items": [["桌子上", "zhuōzi shang", "encima de la mesa"], ["房间里", "fángjiān li", "dentro de la habitación"], ["学校前边", "xuéxiào qiánbian", "delante de la escuela"], ["书在桌子上。", "Shū zài zhuōzi shang.", "El libro está encima de la mesa."], ["猫在椅子下边。", "Māo zài yǐzi xiàbian.", "El gato está debajo de la silla."], ["我在房间里。", "Wǒ zài fángjiān li.", "Estoy en la habitación."]]},
+{"t": "wrong", "good": ["书在桌子上。", "Shū zài zhuōzi shang.", "El libro está encima de la mesa."], "bad": ["书在上桌子。", "la posición va detrás del sustantivo"]},
+{"t": "warn", "x": "En español basta «en»; en chino una cosa no es un sitio hasta que lleva su posición: «en la mesa» es 在桌子**上**, no 在桌子. Los países, las ciudades y los sitios como 学校 o 家 ya son lugares y no la necesitan: 我在学校."}
+]},
+{"h": "Este lado, aquel lado y allí", "b": [
+{"t": "note", "x": "Con 边 se forman también **这边**, «este lado», y **那边**, «aquel lado», donde 边 sí guarda su tono. Y **那里** es «allí»: lo mismo que 那儿, igual que 这里 es lo mismo que 这儿."},
+{"t": "vocab", "items": [["这边", "zhèbiān", "este lado, por aquí"], ["那边", "nàbiān", "aquel lado, por allí"], ["那里", "nàlǐ", "allí"]]},
+{"t": "note", "x": "Señalan un sitio sin nombrarlo:"},
+{"t": "ex", "items": [["厕所在那边。", "Cèsuǒ zài nàbiān.", "El baño está por allí."], ["银行在这边。", "Yínháng zài zhèbiān.", "El banco está por aquí."], ["我的朋友在那里。", "Wǒ de péngyou zài nàlǐ.", "Mi amigo está allí."]]}
+]},
+{"h": "Está, hay y es: 在, 有 y 是", "b": [
+{"t": "note", "x": "Tres maneras de unir una cosa y un sitio. **cosa + 在 + sitio** dice dónde está algo conocido. **sitio + 有 + cosa** dice que allí hay algo: es la diferencia entre «está» y «hay». **sitio + 是 + cosa** dice qué es lo que ocupa ese sitio."},
+{"t": "ex", "items": [["我的书在桌子上。", "Wǒ de shū zài zhuōzi shang.", "Mi libro está encima de la mesa."], ["桌子上有一本书。", "Zhuōzi shang yǒu yì běn shū.", "Encima de la mesa hay un libro."], ["椅子下边有一只猫。", "Yǐzi xiàbian yǒu yì zhī māo.", "Debajo de la silla hay un gato."], ["外边没有人。", "Wàibian méiyǒu rén.", "Fuera no hay nadie."], ["学校前边是公园。", "Xuéxiào qiánbian shì gōngyuán.", "Lo que hay delante de la escuela es un parque."]]},
+{"t": "wrong", "good": ["桌子上有一本书。", "Zhuōzi shang yǒu yì běn shū.", "Encima de la mesa hay un libro."], "bad": ["有一本书桌子上。", "el sitio va delante de 有, no al final"]}
+]},
+{"h": "Diálogo", "b": [
+{"t": "note", "x": "Una conversación con lo visto en esta lección. Escúchala entera y luego frase a frase."},
+{"t": "dialog", "lines": [["A", "我的手机在哪儿？", "Wǒ de shǒujī zài nǎr?", "¿Dónde está mi móvil?"], ["B", "在桌子上吗？", "Zài zhuōzi shang ma?", "¿Está encima de la mesa?"], ["A", "不在，桌子上是我的电脑。", "Bú zài, zhuōzi shang shì wǒ de diànnǎo.", "No está, lo que hay encima de la mesa es mi ordenador."], ["B", "椅子下边呢？", "Yǐzi xiàbian ne?", "¿Y debajo de la silla?"], ["A", "椅子下边有一只猫，没有手机。", "Yǐzi xiàbian yǒu yì zhī māo, méiyǒu shǒujī.", "Debajo de la silla hay un gato, no hay móvil."], ["B", "在那边！在电脑后边。", "Zài nàbiān! Zài diànnǎo hòubian.", "¡Está allí! Detrás del ordenador."], ["A", "谢谢！", "Xièxie!", "¡Gracias!"]]}
+]}
+],
+"practice": [
+{"k": "build", "from": "El libro está encima de la mesa.", "to": "书在桌子上。", "reading": "Shū zài zhuōzi shang.", "tiles": [["书", "shū"], ["在", "zài"], ["桌子", "zhuōzi"], ["上", "shàng"]], "extra": [["下", "xià"]]},
+{"k": "build", "from": "Encima de la mesa hay un libro.", "to": "桌子上有一本书。", "reading": "Zhuōzi shang yǒu yì běn shū.", "tiles": [["桌子", "zhuōzi"], ["上", "shàng"], ["有", "yǒu"], ["一", "yī"], ["本", "běn"], ["书", "shū"]], "extra": [["个", "ge"]]},
+{"k": "build", "from": "El gato está debajo de la silla.", "to": "猫在椅子下边。", "reading": "Māo zài yǐzi xiàbian.", "tiles": [["猫", "māo"], ["在", "zài"], ["椅子", "yǐzi"], ["下边", "xiàbian"]], "extra": [["上边", "shàngbian"]]},
+{"k": "build", "from": "Estoy en la habitación.", "to": "我在房间里。", "reading": "Wǒ zài fángjiān li.", "tiles": [["我", "wǒ"], ["在", "zài"], ["房间", "fángjiān"], ["里", "lǐ"]], "extra": [["外", "wài"]]},
+{"k": "build", "from": "El baño está por allí.", "to": "厕所在那边。", "reading": "Cèsuǒ zài nàbiān.", "tiles": [["厕所", "cèsuǒ"], ["在", "zài"], ["那边", "nàbiān"]], "extra": [["这边", "zhèbiān"]]},
+{"k": "build", "from": "Fuera no hay nadie.", "to": "外边没有人。", "reading": "Wàibian méiyǒu rén.", "tiles": [["外边", "wàibian"], ["没有", "méiyǒu"], ["人", "rén"]], "extra": [["不", "bù"]]},
+{"k": "pick", "q": "«Encima de la mesa»", "opts": [["桌子上", "zhuōzi shang"], ["上桌子", "shàng zhuōzi"], ["桌子下", "zhuōzi xià"]], "why": "La posición va detrás del sustantivo; 下 sería «debajo»."},
+{"k": "pick", "q": "«Delante de la escuela»", "opts": [["学校前边", "xuéxiào qiánbian"], ["前边学校", "qiánbian xuéxiào"], ["学校后边", "xuéxiào hòubian"]], "why": "Primero la referencia y luego la posición; 后边 es «detrás»."},
+{"k": "pick", "q": "«El libro está en la mesa»", "opts": [["书在桌子上。", "Shū zài zhuōzi shang."], ["书在桌子。", "Shū zài zhuōzi."], ["书是桌子上。", "Shū shì zhuōzi shang."]], "why": "«En la mesa» necesita 上, y para decir dónde está algo se usa 在, no 是."},
+{"k": "pick", "q": "«Encima de la mesa hay un libro»", "opts": [["桌子上有一本书。", "Zhuōzi shang yǒu yì běn shū."], ["有一本书桌子上。", "Yǒu yì běn shū zhuōzi shang."], ["桌子上在一本书。", "Zhuōzi shang zài yì běn shū."]], "why": "sitio + 有 + cosa: el sitio va delante."},
+{"k": "pick", "q": "学校前边是公园。 ¿Qué hay delante de la escuela?", "say": "学校前边是公园。", "opts": ["un parque", "una escuela", "un banco", "un baño"], "why": "sitio + 是 + cosa dice qué ocupa ese sitio."},
+{"k": "pick", "q": "那里 significa lo mismo que…", "opts": [["那儿", "nàr"], ["这儿", "zhèr"], ["哪儿", "nǎr"]], "why": "那里 y 那儿 son «allí»; 这儿 es «aquí» y 哪儿, «dónde»."},
+{"k": "pick", "q": "¿Qué oyes?", "say": "后边", "opts": ["detrás", "delante", "fuera", "dentro"]},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "椅子下边有一只猫。", "opts": ["Debajo de la silla hay un gato.", "Encima de la silla hay un gato.", "El gato está debajo de la mesa.", "Debajo de la silla no hay nada."]}
+]
+}

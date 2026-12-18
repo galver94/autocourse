@@ -10,6 +10,10 @@
 {"id": "la-familia", "title": "La familia", "concepts": ["familia", "tener"]},
 {"id": "comer-y-beber", "title": "Comer y beber", "concepts": ["comida", "pedir"]},
 {"id": "lugares", "title": "Lugares", "concepts": ["donde", "ir-venir"]},
-{"id": "el-tiempo", "title": "El tiempo", "concepts": ["hora", "dias", "rutina"]}
+{"id": "el-tiempo", "title": "El tiempo", "concepts": ["hora", "dias", "rutina"]},
+{"id": "gente-y-gustos", "title": "Gente y gustos", "concepts": ["amigos", "gustos", "saber-poder"]},
+{"id": "fechas-y-telefono", "title": "Fechas y teléfono", "concepts": ["fechas", "telefono"]},
+{"id": "las-cosas", "title": "Las cosas", "concepts": ["cosas", "como-es"]},
+{"id": "lugar-y-clima", "title": "Lugar y clima", "concepts": ["posicion", "clima"]}
 ]
 }
