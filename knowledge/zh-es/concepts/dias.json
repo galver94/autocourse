@@ -1,0 +1,38 @@
+{
+"id": "dias", "key": ["天", "tiān", "día"], "title": "Ayer, hoy, mañana y la semana",
+"sum": "Contar los días desde hoy, los días de la semana y el fin de semana.",
+"audio": true,
+"secs": [
+{"h": "Ayer, hoy y mañana", "b": [
+{"t": "note", "x": "Los días se cuentan desde hoy: dos hacia atrás y dos hacia delante. **天 tiān** es «día»."},
+{"t": "vocab", "items": [["前天", "qiántiān", "anteayer"], ["昨天", "zuótiān", "ayer"], ["今天", "jīntiān", "hoy"], ["明天", "míngtiān", "mañana"], ["后天", "hòutiān", "pasado mañana"], ["每天", "měitiān", "cada día"]]},
+{"t": "note", "x": "Van delante del verbo, al principio de la frase o justo después del sujeto. Si además hay hora, primero el día:"},
+{"t": "ex", "items": [["今天我在家。", "Jīntiān wǒ zài jiā.", "Hoy estoy en casa."], ["明天你去学校吗？", "Míngtiān nǐ qù xuéxiào ma?", "¿Mañana vas a la escuela?"], ["昨天他在北京。", "Zuótiān tā zài Běijīng.", "Ayer él estaba en Pekín. (lit. «ayer él estar en Pekín»)"], ["我每天去公园。", "Wǒ měitiān qù gōngyuán.", "Voy al parque cada día."], ["明天早上七点", "míngtiān zǎoshang qī diǎn", "mañana a las siete de la mañana"]]}
+]},
+{"h": "Los días de la semana: 星期", "b": [
+{"t": "note", "x": "Los días van numerados: **星期 xīngqī**, «semana», + número, del lunes (1) al sábado (6). El domingo es **星期天** o, más formal, **星期日**."},
+{"t": "vocab", "items": [["星期", "xīngqī", "semana"], ["星期一", "xīngqīyī", "lunes"], ["星期二", "xīngqī'èr", "martes"], ["星期三", "xīngqīsān", "miércoles"], ["星期四", "xīngqīsì", "jueves"], ["星期五", "xīngqīwǔ", "viernes"], ["星期六", "xīngqīliù", "sábado"], ["星期天", "xīngqītiān", "domingo"], ["星期日", "xīngqīrì", "domingo (más formal)"], ["周末", "zhōumò", "fin de semana"]]},
+{"t": "note", "x": "Para preguntar el día se usa 几, como con la hora. Con días y fechas no hace falta 是:"},
+{"t": "ex", "items": [["今天星期几？", "Jīntiān xīngqī jǐ?", "¿Qué día de la semana es hoy? (lit. «¿hoy semana cuántos?»)"], ["今天星期五。", "Jīntiān xīngqīwǔ.", "Hoy es viernes. (lit. «hoy viernes»)"], ["昨天星期四。", "Zuótiān xīngqīsì.", "Ayer fue jueves. (lit. «ayer jueves»)"], ["周末你去哪儿？", "Zhōumò nǐ qù nǎr?", "¿Adónde vas el fin de semana?"], ["星期天我在家。", "Xīngqītiān wǒ zài jiā.", "El domingo estoy en casa."]]}
+]},
+{"h": "Diálogo", "b": [
+{"t": "note", "x": "Una conversación con lo visto en esta lección. Escúchala entera y luego frase a frase."},
+{"t": "dialog", "lines": [["A", "今天星期几？", "Jīntiān xīngqī jǐ?", "¿Qué día de la semana es hoy?"], ["B", "今天星期五。", "Jīntiān xīngqīwǔ.", "Hoy es viernes."], ["A", "明天你去学校吗？", "Míngtiān nǐ qù xuéxiào ma?", "¿Mañana vas a la escuela?"], ["B", "不去，明天星期六。", "Bú qù, míngtiān xīngqīliù.", "No voy: mañana es sábado. (lit. «no ir, mañana sábado»)"], ["A", "周末你去哪儿？", "Zhōumò nǐ qù nǎr?", "¿Adónde vas el fin de semana?"], ["B", "我去公园。", "Wǒ qù gōngyuán.", "Voy al parque."]]}
+]}
+],
+"practice": [
+{"k": "pick", "q": "«Hoy es viernes»", "opts": [["今天星期五。", "Jīntiān xīngqīwǔ."], ["今天五星期。", "Jīntiān wǔ xīngqī."], ["星期五今天。", "Xīngqīwǔ jīntiān."]], "why": "星期 + número, y el día del que hablas va primero."},
+{"k": "pick", "q": "El domingo se dice…", "opts": [["星期天", "xīngqītiān"], ["星期七", "xīngqīqī"], ["星期零", "xīngqīlíng"]], "why": "Los números van del lunes (1) al sábado (6); el domingo es 星期天 o 星期日."},
+{"k": "pick", "q": "¿Qué día oyes?", "say": "星期三", "opts": ["miércoles", "martes", "jueves", "sábado"], "why": "星期 + 三: el tercer día, miércoles."},
+{"k": "pick", "q": "¿Qué día oyes?", "say": "星期一", "opts": ["lunes", "martes", "domingo", "viernes"]},
+{"k": "pick", "q": "¿Qué día oyes?", "say": "星期天", "opts": ["domingo", "lunes", "sábado", "fin de semana"]},
+{"k": "pick", "q": "¿Qué día oyes?", "say": "昨天", "opts": ["ayer", "mañana", "hoy", "pasado mañana"]},
+{"k": "pick", "q": "¿Qué día oyes?", "say": "后天", "opts": ["pasado mañana", "anteayer", "mañana", "hoy"]},
+{"k": "pick", "q": "¿Qué día oyes?", "say": "前天", "opts": ["anteayer", "pasado mañana", "ayer", "cada día"]},
+{"k": "pick", "q": "¿Qué oyes?", "say": "周末", "opts": ["fin de semana", "semana", "domingo", "cada día"]},
+{"k": "pick", "q": "¿Qué oyes?", "say": "每天", "opts": ["cada día", "hoy", "mañana", "ayer"]},
+{"k": "build", "from": "¿Qué día de la semana es hoy?", "to": "今天星期几？", "reading": "Jīntiān xīngqī jǐ?", "tiles": [["今天", "jīntiān"], ["星期", "xīngqī"], ["几", "jǐ"]], "extra": [["吗", "ma"]]},
+{"k": "build", "from": "Hoy es viernes.", "to": "今天星期五。", "reading": "Jīntiān xīngqīwǔ.", "tiles": [["今天", "jīntiān"], ["星期五", "xīngqīwǔ"]], "extra": [["星期四", "xīngqīsì"]]},
+{"k": "build", "from": "¿Mañana vas a la escuela?", "to": "明天你去学校吗？", "reading": "Míngtiān nǐ qù xuéxiào ma?", "tiles": [["明天", "míngtiān"], ["你", "nǐ"], ["去", "qù"], ["学校", "xuéxiào"], ["吗", "ma"]], "extra": [["在", "zài"]], "alt": ["你明天去学校吗"]}
+]
+}

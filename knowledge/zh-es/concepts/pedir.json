@@ -1,0 +1,48 @@
+{
+"id": "pedir", "key": ["要", "yào", "querer"], "title": "Contar y pedir: clasificadores y 要",
+"sum": "Cuántos de cada cosa con los clasificadores, y cómo pedir en una tienda o un restaurante.",
+"audio": true,
+"secs": [
+{"h": "El clasificador 个 ge", "b": [
+{"t": "note", "x": "**número + clasificador + sustantivo**. 个 es el general: personas y muchas cosas. Con clasificador, el 2 es **两**."},
+{"t": "ex", "items": [["一个人", "yí ge rén", "una persona"], ["两个苹果", "liǎng ge píngguǒ", "dos manzanas"], ["三个学生", "sān ge xuéshēng", "tres estudiantes"], ["四个鸡蛋", "sì ge jīdàn", "cuatro huevos"]]},
+{"t": "warn", "x": "一 también cambia de tono: **yí** delante de un 4.º tono (一个 yí ge) y **yì** delante de los demás (一杯 yì bēi). Solo, al contar o dentro de un número como 十一, se queda en **yī**."}
+]},
+{"h": "Clasificadores de comida y bebida", "b": [
+{"t": "note", "x": "个 no sirve para todo: lo que va en un recipiente se cuenta con el recipiente."},
+{"t": "vocab", "items": [["杯", "bēi", "vaso, taza"], ["瓶", "píng", "botella"], ["碗", "wǎn", "cuenco"], ["盘", "pán", "plato"]]},
+{"t": "note", "x": "número + recipiente + lo que contiene:"},
+{"t": "ex", "items": [["一杯水", "yì bēi shuǐ", "un vaso de agua"], ["两杯咖啡", "liǎng bēi kāfēi", "dos tazas de café"], ["一瓶啤酒", "yì píng píjiǔ", "una botella de cerveza"], ["一碗米饭", "yì wǎn mǐfàn", "un cuenco de arroz"]]},
+{"t": "wrong", "good": ["一杯水", "yì bēi shuǐ", "un vaso de agua"], "bad": ["一个水", "el agua no se cuenta con 个"]}
+]},
+{"h": "Pedir: 要 yào", "b": [
+{"t": "note", "x": "Para pedir algo en una tienda o en un restaurante se usa **要 yào**, «querer». Delante de 要 (4.º tono), 不 suena **bú**."},
+{"t": "vocab", "items": [["要", "yào", "querer"], ["不要", "bú yào", "no querer"]]},
+{"t": "note", "x": "Va como cualquier verbo, con lo que pides detrás:"},
+{"t": "ex", "items": [["我要一杯咖啡。", "Wǒ yào yì bēi kāfēi.", "Quiero una taza de café."], ["你要什么？", "Nǐ yào shénme?", "¿Qué quieres? (lit. «¿tú quieres qué?»)"], ["我不要肉。", "Wǒ bú yào ròu.", "No quiero carne."]]}
+]},
+{"h": "Este, ese y cuántos", "b": [
+{"t": "note", "x": "Con **这** o **那** + clasificador señalas una cosa concreta; con **几** + clasificador preguntas cuántas."},
+{"t": "ex", "items": [["这个苹果很好吃。", "Zhège píngguǒ hěn hǎochī.", "Esta manzana está muy rica."], ["这杯茶很好喝。", "Zhè bēi chá hěn hǎohē.", "Este té está muy rico. (lit. «esta taza de té muy buena de beber»)"], ["那瓶啤酒", "nà píng píjiǔ", "esa botella de cerveza"], ["你吃几个苹果？", "Nǐ chī jǐ ge píngguǒ?", "¿Cuántas manzanas comes?"], ["我喝一杯水。", "Wǒ hē yì bēi shuǐ.", "Bebo un vaso de agua."]]}
+]},
+{"h": "Diálogo", "b": [
+{"t": "note", "x": "Una conversación con lo visto en esta lección. Escúchala entera y luego frase a frase."},
+{"t": "dialog", "lines": [["A", "你要什么？", "Nǐ yào shénme?", "¿Qué quieres?"], ["B", "我要一杯咖啡。你呢？", "Wǒ yào yì bēi kāfēi. Nǐ ne?", "Quiero una taza de café. ¿Y tú?"], ["A", "我要一杯茶和一碗米饭。", "Wǒ yào yì bēi chá hé yì wǎn mǐfàn.", "Quiero una taza de té y un cuenco de arroz."], ["B", "你要肉吗？", "Nǐ yào ròu ma?", "¿Quieres carne?"], ["A", "不要，我不吃肉。", "Bú yào, wǒ bù chī ròu.", "No quiero, no como carne."]]}
+]}
+],
+"practice": [
+{"k": "build", "from": "Bebo un vaso de agua.", "to": "我喝一杯水。", "reading": "Wǒ hē yì bēi shuǐ.", "tiles": [["我", "wǒ"], ["喝", "hē"], ["一", "yī"], ["杯", "bēi"], ["水", "shuǐ"]], "extra": [["个", "ge"]]},
+{"k": "build", "from": "Como dos manzanas.", "to": "我吃两个苹果。", "reading": "Wǒ chī liǎng ge píngguǒ.", "tiles": [["我", "wǒ"], ["吃", "chī"], ["两", "liǎng"], ["个", "ge"], ["苹果", "píngguǒ"]], "extra": [["二", "èr"]]},
+{"k": "build", "from": "Quiero una taza de café.", "to": "我要一杯咖啡。", "reading": "Wǒ yào yì bēi kāfēi.", "tiles": [["我", "wǒ"], ["要", "yào"], ["一", "yī"], ["杯", "bēi"], ["咖啡", "kāfēi"]], "extra": [["个", "ge"]]},
+{"k": "build", "from": "¿Qué quieres?", "to": "你要什么？", "reading": "Nǐ yào shénme?", "tiles": [["你", "nǐ"], ["要", "yào"], ["什么", "shénme"]], "extra": [["吗", "ma"]]},
+{"k": "pick", "q": "«Una botella de cerveza»", "opts": [["一瓶啤酒", "yì píng píjiǔ"], ["一个啤酒", "yí ge píjiǔ"], ["一碗啤酒", "yì wǎn píjiǔ"]], "why": "瓶 es el clasificador de botella."},
+{"k": "pick", "q": "«Dos tazas de café»", "opts": [["两杯咖啡", "liǎng bēi kāfēi"], ["二杯咖啡", "èr bēi kāfēi"], ["两个咖啡", "liǎng ge kāfēi"]], "why": "Con clasificador, 两; y el café se cuenta por tazas, 杯."},
+{"k": "pick", "q": "«Un cuenco de arroz»", "opts": [["一碗米饭", "yì wǎn mǐfàn"], ["一杯米饭", "yì bēi mǐfàn"], ["一个米饭", "yí ge mǐfàn"]], "why": "碗 es el cuenco."},
+{"k": "pick", "q": "«Esta manzana está muy rica»", "opts": [["这个苹果很好吃。", "Zhège píngguǒ hěn hǎochī."], ["这个苹果很好喝。", "Zhège píngguǒ hěn hǎohē."], ["这苹果个很好吃。", "Zhè píngguǒ ge hěn hǎochī."]], "why": "这 + clasificador + cosa, y 好吃 para lo que se come."},
+{"k": "pick", "q": "一个 se pronuncia…", "say": "一个", "opts": ["yí ge", "yī ge", "yì ge"], "why": "一 delante de 个 (4.º tono en origen) se dice yí."},
+{"k": "pick", "q": "一杯 se pronuncia…", "say": "一杯", "opts": ["yì bēi", "yī bēi", "yí bēi"], "why": "一 delante de un 1.er tono se dice yì."},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "我不要肉。", "opts": ["No quiero carne.", "No como carne.", "Quiero carne.", "No tengo carne."], "why": "要 es «querer»; 吃 sería «comer» y 有, «tener»."},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "你要什么？", "opts": ["¿Qué quieres?", "¿Qué comes?", "¿Qué bebes?", "¿Qué es esto?"]},
+{"k": "pick", "q": "¿Qué oyes?", "say": "三个学生", "opts": ["tres estudiantes", "tres profesores", "dos estudiantes", "trece estudiantes"]}
+]
+}

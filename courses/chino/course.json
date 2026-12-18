@@ -1,0 +1,15 @@
+{
+"title": "Chino desde cero",
+"knowledge": "zh-es",
+"store": "zh",
+"review": {"key": ["复习", "fùxí", "repasar"], "title": "Repaso general", "sum": "Ejercicios mezclados de todas las lecciones. Ideal para comprobar qué se te ha quedado."},
+"units": [
+{"id": "primeros-pasos", "title": "Primeros pasos", "concepts": ["sonidos", "tonos", "saludos", "pronombres"]},
+{"id": "los-numeros", "title": "Números", "concepts": ["numeros", "numeros-grandes"]},
+{"id": "presentarse", "title": "Presentarse", "concepts": ["nombre", "paises", "edad"]},
+{"id": "la-familia", "title": "La familia", "concepts": ["familia", "tener"]},
+{"id": "comer-y-beber", "title": "Comer y beber", "concepts": ["comida", "pedir"]},
+{"id": "lugares", "title": "Lugares", "concepts": ["donde", "ir-venir"]},
+{"id": "el-tiempo", "title": "El tiempo", "concepts": ["hora", "dias", "rutina"]}
+]
+}

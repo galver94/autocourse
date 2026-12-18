@@ -1,0 +1,9 @@
+{
+"title": "从零开始学西班牙语",
+"knowledge": "es-zh",
+"store": "es",
+"review": {"key": ["repasar", "", "复习"], "title": "总复习", "sum": "所有课的混合练习，看看哪些已经记住了。"},
+"units": [
+{"id": "nombres", "title": "名词和冠词", "concepts": ["genero", "plural", "articulos"]}
+]
+}

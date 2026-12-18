@@ -1,0 +1,52 @@
+{
+"id": "paises", "key": ["国", "guó", "país"], "title": "Países e idiomas",
+"sum": "De dónde eres, qué idiomas sabes hablar y las palabras 也, 都, 呢 y 和.",
+"audio": true,
+"secs": [
+{"h": "País + 人 = nacionalidad", "b": [
+{"t": "note", "x": "No hay adjetivos de nacionalidad: se dice «persona de España». **人 rén** es «persona». Primero, los países:"},
+{"t": "vocab", "items": [["西班牙", "Xībānyá", "España"], ["中国", "Zhōngguó", "China"], ["墨西哥", "Mòxīgē", "México"], ["阿根廷", "Āgēntíng", "Argentina"], ["哥伦比亚", "Gēlúnbǐyà", "Colombia"], ["秘鲁", "Bìlǔ", "Perú"], ["智利", "Zhìlì", "Chile"], ["委内瑞拉", "Wěinèiruìlā", "Venezuela"], ["美国", "Měiguó", "Estados Unidos"], ["英国", "Yīngguó", "Reino Unido"], ["法国", "Fǎguó", "Francia"], ["德国", "Déguó", "Alemania"], ["意大利", "Yìdàlì", "Italia"], ["葡萄牙", "Pútáoyá", "Portugal"], ["日本", "Rìběn", "Japón"], ["韩国", "Hánguó", "Corea del Sur"]]},
+{"t": "note", "x": "Con **是 + país + 人** dices tu nacionalidad:"},
+{"t": "ex", "items": [["我是西班牙人。", "Wǒ shì Xībānyá rén.", "Soy español/a. (lit. «soy persona de España»)"], ["他是中国人。", "Tā shì Zhōngguó rén.", "Él es chino."], ["我们是墨西哥人。", "Wǒmen shì Mòxīgē rén.", "Somos mexicanos/as."]]},
+{"t": "wrong", "good": ["我是西班牙人。", "Wǒ shì Xībānyá rén.", "Soy español/a."], "bad": ["我是西班牙。", "significa «soy España»"]}
+]},
+{"h": "¿De dónde eres?", "b": [
+{"t": "note", "x": "Dos maneras de preguntar el origen: por el país, con 哪国人, o por el lugar, con 来自."},
+{"t": "vocab", "items": [["哪", "nǎ", "cuál, qué"], ["国", "guó", "país"], ["人", "rén", "persona"], ["来自", "láizì", "venir de"]]},
+{"t": "note", "x": "哪国人 es literalmente «qué país persona»:"},
+{"t": "ex", "items": [["你是哪国人？", "Nǐ shì nǎ guó rén?", "¿De qué país eres? (lit. «¿tú eres qué país persona?»)"], ["我来自西班牙。", "Wǒ láizì Xībānyá.", "Vengo de España."]]}
+]},
+{"h": "Idiomas", "b": [
+{"t": "note", "x": "**语 yǔ** es «lengua»: país + 语. El chino como idioma es 中文. **会 huì** es «saber hacer algo»."},
+{"t": "vocab", "items": [["中文", "Zhōngwén", "chino (idioma)"], ["西班牙语", "Xībānyáyǔ", "español"], ["英语", "Yīngyǔ", "inglés"], ["法语", "Fǎyǔ", "francés"], ["日语", "Rìyǔ", "japonés"], ["会", "huì", "saber (hacer)"], ["说", "shuō", "hablar"], ["一点", "yìdiǎn", "un poco"]]},
+{"t": "note", "x": "会 se niega con 不, que delante de 会 (4.º tono) suena **bú**:"},
+{"t": "ex", "items": [["我会说西班牙语。", "Wǒ huì shuō Xībānyáyǔ.", "Sé hablar español."], ["我会说一点中文。", "Wǒ huì shuō yìdiǎn Zhōngwén.", "Sé hablar un poco de chino."], ["你会说英语吗？", "Nǐ huì shuō Yīngyǔ ma?", "¿Sabes hablar inglés?"], ["我不会说日语。", "Wǒ bú huì shuō Rìyǔ.", "No sé hablar japonés."]]}
+]},
+{"h": "也, 都, 呢 y 和", "b": [
+{"t": "note", "x": "Cuatro palabras pequeñas que aparecen en casi cualquier conversación."},
+{"t": "vocab", "items": [["也", "yě", "también"], ["都", "dōu", "todos, ambos"], ["呢", "ne", "¿y…?"], ["和", "hé", "y (entre nombres)"]]},
+{"t": "note", "x": "也 y 都 van **delante del verbo**, nunca al final. 和 une nombres, no frases:"},
+{"t": "ex", "items": [["我也是西班牙人。", "Wǒ yě shì Xībānyá rén.", "Yo también soy español/a."], ["我们都是学生。", "Wǒmen dōu shì xuéshēng.", "Todos somos estudiantes."], ["你呢？", "Nǐ ne?", "¿Y tú?"], ["西班牙语和英语", "Xībānyáyǔ hé Yīngyǔ", "español e inglés"]]},
+{"t": "wrong", "good": ["我也是学生。", "Wǒ yě shì xuéshēng.", "Yo también soy estudiante."], "bad": ["我是学生也。", "也 nunca va al final"]}
+]},
+{"h": "Diálogo", "b": [
+{"t": "note", "x": "Una conversación con lo visto en esta lección. Escúchala entera y luego frase a frase."},
+{"t": "dialog", "lines": [["A", "你好！你是哪国人？", "Nǐ hǎo! Nǐ shì nǎ guó rén?", "¡Hola! ¿De qué país eres?"], ["B", "我是西班牙人。你呢？", "Wǒ shì Xībānyá rén. Nǐ ne?", "Soy español. ¿Y tú?"], ["A", "我是中国人。你会说中文吗？", "Wǒ shì Zhōngguó rén. Nǐ huì shuō Zhōngwén ma?", "Soy china. ¿Sabes hablar chino?"], ["B", "我会说一点中文。", "Wǒ huì shuō yìdiǎn Zhōngwén.", "Sé hablar un poco de chino."], ["A", "你会说英语吗？", "Nǐ huì shuō Yīngyǔ ma?", "¿Sabes hablar inglés?"], ["B", "会，我会说西班牙语和英语。", "Huì, wǒ huì shuō Xībānyáyǔ hé Yīngyǔ.", "Sí, sé hablar español e inglés."]]}
+]}
+],
+"practice": [
+{"k": "build", "from": "Soy español/a.", "to": "我是西班牙人。", "reading": "Wǒ shì Xībānyá rén.", "tiles": [["我", "wǒ"], ["是", "shì"], ["西班牙", "Xībānyá"], ["人", "rén"]], "extra": [["国", "guó"]]},
+{"k": "build", "from": "¿De qué país eres?", "to": "你是哪国人？", "reading": "Nǐ shì nǎ guó rén?", "tiles": [["你", "nǐ"], ["是", "shì"], ["哪", "nǎ"], ["国", "guó"], ["人", "rén"]], "extra": [["吗", "ma"]]},
+{"k": "build", "from": "Sé hablar un poco de chino.", "to": "我会说一点中文。", "reading": "Wǒ huì shuō yìdiǎn Zhōngwén.", "tiles": [["我", "wǒ"], ["会", "huì"], ["说", "shuō"], ["一点", "yìdiǎn"], ["中文", "Zhōngwén"]], "extra": [["是", "shì"]]},
+{"k": "build", "from": "No sé hablar japonés.", "to": "我不会说日语。", "reading": "Wǒ bú huì shuō Rìyǔ.", "tiles": [["我", "wǒ"], ["不", "bù"], ["会", "huì"], ["说", "shuō"], ["日语", "Rìyǔ"]], "extra": [["没", "méi"]]},
+{"k": "build", "from": "Todos somos estudiantes.", "to": "我们都是学生。", "reading": "Wǒmen dōu shì xuéshēng.", "tiles": [["我们", "wǒmen"], ["都", "dōu"], ["是", "shì"], ["学生", "xuéshēng"]], "extra": [["也", "yě"]]},
+{"k": "pick", "q": "«Yo también soy estudiante»", "opts": [["我也是学生。", "Wǒ yě shì xuéshēng."], ["我是学生也。", "Wǒ shì xuéshēng yě."], ["也我是学生。", "Yě wǒ shì xuéshēng."]], "why": "也 va justo delante del verbo."},
+{"k": "pick", "q": "«Soy español/a» se dice…", "opts": [["我是西班牙人。", "Wǒ shì Xībānyá rén."], ["我是西班牙。", "Wǒ shì Xībānyá."], ["我西班牙人是。", "Wǒ Xībānyá rén shì."]], "why": "Sin 人 dirías «soy España»."},
+{"k": "pick", "q": "«¿Y tú?»", "opts": [["你呢？", "Nǐ ne?"], ["你吗？", "Nǐ ma?"], ["你和？", "Nǐ hé?"]], "why": "呢 devuelve la pregunta: «¿y tú?»."},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "我来自西班牙。", "opts": ["Vengo de España.", "Soy español/a.", "Sé hablar español.", "Voy a España."]},
+{"k": "pick", "q": "¿Qué país oyes?", "say": "日本", "opts": ["Japón", "China", "Corea del Sur", "Reino Unido"]},
+{"k": "pick", "q": "¿Qué país oyes?", "say": "韩国", "opts": ["Corea del Sur", "Japón", "Estados Unidos", "Francia"]},
+{"k": "pick", "q": "¿Qué país oyes?", "say": "德国", "opts": ["Alemania", "Francia", "Italia", "Portugal"]},
+{"k": "pick", "q": "¿Qué idioma oyes?", "say": "英语", "opts": ["inglés", "francés", "japonés", "chino"]}
+]
+}

@@ -1,64 +1,124 @@
 # AutoCourse: rules for any assistant that edits this repository
 
-Two language courses live here, one folder each. Two people and their two AI
-assistants edit them. Read this file before changing anything.
+AutoCourse is an open community that makes living courses. People talk to their
+own AI assistants about what they want to learn and how; the assistants write
+here. Read this file before changing anything.
+
+## The three parts
+
+- `knowledge/` what there is to learn. One folder per knowledge set, one file per
+  concept, with the relations between concepts.
+- `pieces/` how it is shown: the engine that draws a course and the catalogue of
+  the pieces it has (blocks, exercises, sound, reading).
+- `courses/` one folder per course. A course is a list of concepts taken from one
+  knowledge set, in the order its learner needs. It holds no content of its own.
+
+What one learner's conversation produces is worth more when the others can use
+it: a new concept goes into `knowledge/`, a new way of showing or practising
+goes into `pieces/`, and the learner's own course only says which concepts it
+follows. Every course that lists a concept gets its improvements at once.
 
 ## What is where
 
-- `chino/`   Mandarin for a Spanish speaker. Interface and explanations in Spanish.
-- `espanol/` Spanish for a Chinese speaker, grammar first, levels A1 to A2.
-             Interface and explanations in Chinese.
-- `index.html` The front page: it offers the courses, one card each, every card
-  written in the language of the person who will take that course.
-- Each course is a plain static site with no build step:
-  - `index.html`  the engine (page, styles and script in one file);
-  - `course.js`   all the content, as `window.COURSE = {...}`;
-  - `audio/`      optional sound bundles, one JSON file per lesson id;
-  - `FEATURES.md` what the engine of that course can do (see below).
+```
+index.html                     the front page: one card per course
+knowledge/<set>/set.json       the set: language taught, language of the explanations, script, reading, voice
+knowledge/<set>/concepts/<id>.json   one concept: explanation, examples, exercises
+knowledge/<set>/audio/<id>.json      optional recorded sound of a concept
+knowledge/<set>/SYLLABUS.md    optional: the plan of the set and what is still to write
+pieces/engine.js, engine.css   the engine, the same for every course
+pieces/README.md               the catalogue of pieces and the log of changes
+courses/<course>/course.json   the course: title, knowledge set, units and their concepts
+courses/<course>/index.html    a small page that loads the engine
+tools/check.mjs                the check to run before every push
+```
+
+A set is named `<language taught>-<language of the explanations>`: `es-zh` is
+Spanish explained in Chinese, `zh-es` is Mandarin explained in Spanish.
 
 ## Publishing
 
 The web host deploys the `main` branch as it is on every push; the public
-address is in `README.md`. There is no build step and no preview: what you
-push is what every learner sees about a minute later.
+address is in `README.md`. There is no build step and no preview: what you push
+is what every learner sees about a minute later.
 
 ## Rules
 
-1. Edit your own course. Change the other course only when its owner asks.
-2. Never rename or reuse a lesson `id`. Progress is saved in the learner's
-   browser under that id, and sound bundles are named after it.
-3. `course.js` must stay valid JavaScript. Check it before pushing, for example
-   with `node --check espanol/course.js`.
-4. One change, one commit, with a message that says what changed for the learner.
-5. Pull before you push. If the push is refused, pull again; never force-push.
-6. The repository is public. No names of real people, no contact details, no
-   keys or passwords, anywhere, including commit messages.
-7. Keep every page readable on a phone 360 px wide.
+1. Run `node tools/check.mjs` before every push. It must end with `all good`.
+2. Never rename or reuse a concept `id`. Courses list it, progress is saved in
+   the learner's browser under it, and its sound file is named after it.
+3. A concept is shared. Correct a mistake in it freely; to teach the same thing
+   in another way, write a new concept with a new id and list that one in your
+   course.
+4. Edit your own course. Change another course only when its owner asks.
+5. One change, one commit, with a message that says what changed for the learner.
+6. Pull before you push. If the push is refused, pull again; never force-push.
+7. The repository is public. No names of real people, no contact details, no
+   keys or passwords, anywhere, including commit messages and folder names.
+8. Keep every page readable on a phone 360 px wide.
 
-## The features file
+## Adding to the knowledge base
 
-Each course keeps `FEATURES.md`. It is how one course learns from the other.
+- A new concept is a new file `knowledge/<set>/concepts/<id>.json`. Nothing shows
+  it until a course lists it.
+- `requires` names the concepts a learner needs first. Fill it only with what
+  the concept really uses; leave it out when you have not checked.
+- Recorded sound: add `knowledge/<set>/audio/<id>.json` (exact text to base64
+  MP3) and `"audio": true` in the concept.
+- A new knowledge set is a new folder with `set.json` and `concepts/`. The
+  engine has its interface texts in `es` and `zh`; for another language of
+  explanation, add its texts to `STR` in `pieces/engine.js` first.
 
-- When you add or change something the engine can do (a new kind of block, a new
-  exercise, a change in sound, navigation or saved progress), add an entry to the
-  `FEATURES.md` of the course you changed, in the same commit.
-- An entry says: the date, what the learner gets, which functions or styles in
-  `index.html` carry it, which fields it reads from `course.js`, and what another
-  course would need to copy it.
-- Before you build something new, read the other course's `FEATURES.md`: it may
-  already exist there and only need copying.
-- Content alone (new lessons, corrected examples) needs no entry.
+## Adding or changing a piece
 
-## Content format (both courses)
+- Read `pieces/README.md` before building anything: it may already be there.
+- A change to `pieces/engine.js` or `pieces/engine.css` changes every course.
+  Open at least one course of each set after it, in Learn and in Practise.
+- In the same commit, bring the catalogue in `pieces/README.md` up to date and
+  add an entry to its log: the date, what the learner gets, the functions and
+  styles that carry it, the fields it reads, and which sets it works with.
+- A new block or exercise is also added to the lists at the top of
+  `tools/check.mjs`.
 
-`course.js` holds `review`, and `units`, each with `lessons`. A lesson has:
+## Making or changing a course
 
-- `id`     lowercase letters, digits and hyphens; never changed once published;
-- `key`    `[word, reading, meaning]`, shown large at the top of the lesson;
+- A new course is a new folder under `courses/`: copy `index.html` from a course
+  of the same knowledge set, change its `<title>`, and write `course.json`.
+- `store` must be different from every other course's: it names the saved
+  progress in the learner's browser.
+- Add the course's card to the front page `index.html`, written in the language
+  of the person who will take it.
+- Reordering units and concepts, or leaving some out, is how a course is fitted
+  to its learner.
+
+## Formats
+
+`set.json`
+
+- `teaches`, `explained_in`  language codes;
+- `script`  `cjk` or `latin`;
+- `reading`  `pinyin` or `plain`;
+- `voice`  optional: a device voice such as `es-ES` for texts with no recording;
+- `sound_note`  the line at the foot of the page that says where the sound
+  comes from.
+
+A concept
+
+- `id`     lowercase letters, digits and hyphens; the name of its file;
+- `key`    `[text, reading, meaning]`, shown large at the top of the lesson;
 - `title`, `sum`  the lesson's title and one-line summary;
-- `secs`   sections `{h: heading, b: [blocks]}`;
+- `requires`  optional list of concept ids;
+- `audio`  optional `true`;
+- `secs`   sections `{"h": heading, "b": [blocks]}`;
 - `practice`  exercises for the Practise tab.
 
-An item is always `[text in the language being learnt, reading or "", meaning]`.
-Blocks and exercises are listed, with the fields each one reads, in the course's
-own `FEATURES.md`.
+An item is always `[text in the language learnt, reading or "", meaning]`. Every
+block and exercise, with the fields it reads, is in `pieces/README.md`.
+
+`course.json`
+
+- `title`  the course's name, shown in the top bar;
+- `knowledge`  the folder of its knowledge set;
+- `store`  the prefix of its saved progress;
+- `review`  the general review: `key`, `title`, `sum`;
+- `units`  each `{"id", "title", "concepts": [ids]}`, in the order to follow.

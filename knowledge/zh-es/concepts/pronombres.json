@@ -1,0 +1,48 @@
+{
+"id": "pronombres", "key": ["是", "shì", "ser"], "title": "Pronombres y 是",
+"sum": "Quién es quién, el verbo «ser», negar con 不 y preguntar con 吗.",
+"audio": true,
+"secs": [
+{"h": "Pronombres", "b": [
+{"t": "note", "x": "Los pronombres personales. Para el plural se añade **们 men** al singular."},
+{"t": "vocab", "items": [["我", "wǒ", "yo"], ["你", "nǐ", "tú"], ["您", "nín", "usted"], ["他", "tā", "él"], ["她", "tā", "ella"], ["我们", "wǒmen", "nosotros/as"], ["你们", "nǐmen", "vosotros/as, ustedes"], ["他们", "tāmen", "ellos"], ["她们", "tāmen", "ellas"]]},
+{"t": "warn", "x": "他 y 她 suenan igual, **tā**: solo cambia la escritura (她 lleva 女, «mujer»). 您 es el usted de cortesía."}
+]},
+{"h": "El verbo 是 shì, «ser»", "b": [
+{"t": "note", "x": "El chino no conjuga: 是 vale para soy, eres, es, somos… y nunca cambia."},
+{"t": "vocab", "items": [["是", "shì", "ser"], ["学生", "xuéshēng", "estudiante"], ["老师", "lǎoshī", "profesor/a"]]},
+{"t": "note", "x": "El orden es siempre **sujeto + 是 + información**:"},
+{"t": "ex", "items": [["我是学生。", "Wǒ shì xuéshēng.", "Soy estudiante."], ["你是老师。", "Nǐ shì lǎoshī.", "Eres profesor/a."], ["他是学生。", "Tā shì xuéshēng.", "Él es estudiante."], ["我们是学生。", "Wǒmen shì xuéshēng.", "Somos estudiantes."]]}
+]},
+{"h": "Negar con 不 bù", "b": [
+{"t": "note", "x": "不 va **delante del verbo**. Delante de un 4.º tono se pronuncia **bú**: 是 es 4.º tono, así que 不是 suena **bú shì**."},
+{"t": "ex", "items": [["我不是老师。", "Wǒ bú shì lǎoshī.", "No soy profesor/a."], ["她不是学生。", "Tā bú shì xuéshēng.", "Ella no es estudiante."]]},
+{"t": "wrong", "good": ["我不是老师。", "Wǒ bú shì lǎoshī.", "No soy profesor/a."], "bad": ["我是不老师。", "不 va delante del verbo, no detrás"]}
+]},
+{"h": "Preguntar con 吗 ma", "b": [
+{"t": "note", "x": "Para una pregunta de sí o no, añade **吗 al final**. El orden de la frase no cambia, y para contestar «sí» se repite el verbo."},
+{"t": "ex", "items": [["你是学生吗？", "Nǐ shì xuéshēng ma?", "¿Eres estudiante?"], ["是，我是学生。", "Shì, wǒ shì xuéshēng.", "Sí, soy estudiante."], ["不是，我不是学生。", "Bú shì, wǒ bú shì xuéshēng.", "No, no soy estudiante."], ["你好吗？", "Nǐ hǎo ma?", "¿Qué tal estás? (lit. «¿tú bien?»)"]]}
+]},
+{"h": "Diálogo", "b": [
+{"t": "note", "x": "Una conversación con lo visto en esta lección. Escúchala entera y luego frase a frase."},
+{"t": "dialog", "lines": [["A", "你好！我是Ana。", "Nǐ hǎo! Wǒ shì Ana.", "¡Hola! Soy Ana."], ["B", "你好！你是学生吗？", "Nǐ hǎo! Nǐ shì xuéshēng ma?", "¡Hola! ¿Eres estudiante?"], ["A", "是，我是学生。", "Shì, wǒ shì xuéshēng.", "Sí, soy estudiante."], ["B", "我不是学生，我是老师。", "Wǒ bú shì xuéshēng, wǒ shì lǎoshī.", "Yo no soy estudiante, soy profesor."], ["A", "再见！", "Zàijiàn!", "¡Adiós!"], ["B", "再见！", "Zàijiàn!", "¡Adiós!"]]}
+]}
+],
+"practice": [
+{"k": "pick", "q": "不是 se pronuncia…", "say": "不是", "opts": ["bú shì", "bù shì", "bǔ shì", "bū shì"], "why": "不 delante de un 4.º tono se dice bú."},
+{"k": "pick", "q": "¿Cómo se escribe «ella»?", "opts": [["她", "tā"], ["他", "tā"], ["你", "nǐ"], ["我们", "wǒmen"]], "why": "她 y 他 suenan igual; 她 lleva 女, «mujer»."},
+{"k": "pick", "q": "«Nosotros»", "opts": [["我们", "wǒmen"], ["你们", "nǐmen"], ["他们", "tāmen"]], "why": "我 + 们: yo en plural."},
+{"k": "pick", "q": "¿Qué significa?", "say": "他们", "opts": ["ellos", "nosotros/as", "vosotros/as, ustedes", "él"]},
+{"k": "pick", "q": "¿Qué significa?", "say": "你们", "opts": ["vosotros/as, ustedes", "nosotros/as", "ellos", "tú"]},
+{"k": "pick", "q": "¿Qué significa?", "say": "老师", "opts": ["profesor/a", "estudiante", "usted", "él"]},
+{"k": "pick", "q": "Para preguntar «¿Eres estudiante?» a partir de 你是学生 …", "say": "你是学生吗？", "opts": ["añades 吗 al final", "pones 吗 al principio", "cambias el orden de las palabras", "pones 不 delante"], "why": "吗 al final convierte la frase en pregunta de sí o no."},
+{"k": "pick", "q": "Te preguntan 你是学生吗？ Para decir «sí» respondes…", "opts": [["是", "shì"], ["吗", "ma"], ["不是", "bú shì"]], "why": "Para decir «sí» se repite el verbo."},
+{"k": "pick", "q": "«No soy estudiante»", "opts": [["我不是学生。", "Wǒ bú shì xuéshēng."], ["我是不学生。", "Wǒ shì bù xuéshēng."], ["不我是学生。", "Bù wǒ shì xuéshēng."]], "why": "不 va justo delante del verbo."},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "我不是老师。", "opts": ["No soy profesor/a.", "Soy profesor/a.", "¿Eres profesor/a?", "No eres profesor/a."]},
+{"k": "build", "from": "Soy estudiante.", "to": "我是学生。", "reading": "Wǒ shì xuéshēng.", "tiles": [["我", "wǒ"], ["是", "shì"], ["学生", "xuéshēng"]], "extra": [["你", "nǐ"]]},
+{"k": "build", "from": "¿Eres profesor/a?", "to": "你是老师吗？", "reading": "Nǐ shì lǎoshī ma?", "tiles": [["你", "nǐ"], ["是", "shì"], ["老师", "lǎoshī"], ["吗", "ma"]], "extra": [["不", "bù"]]},
+{"k": "build", "from": "No soy profesor/a.", "to": "我不是老师。", "reading": "Wǒ bú shì lǎoshī.", "tiles": [["我", "wǒ"], ["不", "bù"], ["是", "shì"], ["老师", "lǎoshī"]], "extra": [["吗", "ma"]]},
+{"k": "build", "from": "Ella no es estudiante.", "to": "她不是学生。", "reading": "Tā bú shì xuéshēng.", "tiles": [["她", "tā"], ["不", "bù"], ["是", "shì"], ["学生", "xuéshēng"]], "extra": [["他", "tā"]]},
+{"k": "build", "from": "Somos estudiantes.", "to": "我们是学生。", "reading": "Wǒmen shì xuéshēng.", "tiles": [["我们", "wǒmen"], ["是", "shì"], ["学生", "xuéshēng"]], "extra": [["老师", "lǎoshī"]]}
+]
+}

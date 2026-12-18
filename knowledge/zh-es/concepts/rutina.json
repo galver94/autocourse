@@ -1,0 +1,45 @@
+{
+"id": "rutina", "key": ["起床", "qǐchuáng", "levantarse"], "title": "La rutina diaria",
+"sum": "Los verbos de un día normal y cómo decir cuándo haces cada cosa.",
+"audio": true,
+"secs": [
+{"h": "Los verbos del día", "b": [
+{"t": "note", "x": "Los verbos de un día normal, de levantarse a acostarse."},
+{"t": "vocab", "items": [["起床", "qǐchuáng", "levantarse (lit. «levantarse de la cama»)"], ["睡觉", "shuìjiào", "dormir, acostarse"], ["工作", "gōngzuò", "trabajar"], ["上班", "shàngbān", "ir a trabajar, entrar a trabajar"], ["下班", "xiàbān", "salir del trabajo"], ["上课", "shàngkè", "empezar la clase, ir a clase"], ["吃早饭", "chī zǎofàn", "desayunar (lit. «comer la comida de la mañana»)"], ["吃午饭", "chī wǔfàn", "comer a mediodía"], ["吃晚饭", "chī wǎnfàn", "cenar"], ["看书", "kàn shū", "leer (lit. «mirar libro»)"], ["看电视", "kàn diànshì", "ver la tele"], ["做", "zuò", "hacer"]]}
+]},
+{"h": "¿Cuándo? La hora va antes del verbo", "b": [
+{"t": "note", "x": "**sujeto + hora + verbo**. También vale poner la hora delante de todo. Lo que nunca se hace es dejarla al final, como en español."},
+{"t": "ex", "items": [["我早上七点起床。", "Wǒ zǎoshang qī diǎn qǐchuáng.", "Me levanto a las siete de la mañana."], ["你几点睡觉？", "Nǐ jǐ diǎn shuìjiào?", "¿A qué hora te acuestas?"], ["我晚上十一点睡觉。", "Wǒ wǎnshang shíyī diǎn shuìjiào.", "Me acuesto a las once de la noche."], ["他九点上班。", "Tā jiǔ diǎn shàngbān.", "Él entra a trabajar a las nueve."]]},
+{"t": "wrong", "good": ["我七点起床。", "Wǒ qī diǎn qǐchuáng.", "Me levanto a las siete."], "bad": ["我起床七点。", "la hora va antes del verbo"]}
+]},
+{"h": "Día y hora juntos", "b": [
+{"t": "note", "x": "Si dices el día y la hora, primero el día, luego la hora, y todo antes del verbo:"},
+{"t": "ex", "items": [["我每天八点吃早饭。", "Wǒ měitiān bā diǎn chī zǎofàn.", "Desayuno a las ocho todos los días."], ["明天我不上班。", "Míngtiān wǒ bú shàngbān.", "Mañana no voy a trabajar."], ["你明天几点起床？", "Nǐ míngtiān jǐ diǎn qǐchuáng?", "¿A qué hora te levantas mañana?"]]}
+]},
+{"h": "De… a…: 从…到…", "b": [
+{"t": "note", "x": "**从 cóng** es «desde» y **到 dào**, «hasta». Sirven para horas, días y lugares."},
+{"t": "vocab", "items": [["从", "cóng", "desde"], ["到", "dào", "hasta"]]},
+{"t": "note", "x": "Todo el tramo va delante del verbo:"},
+{"t": "ex", "items": [["我从九点到五点工作。", "Wǒ cóng jiǔ diǎn dào wǔ diǎn gōngzuò.", "Trabajo de nueve a cinco. (lit. «yo desde las nueve hasta las cinco trabajo»)"], ["他从早上到晚上学习。", "Tā cóng zǎoshang dào wǎnshang xuéxí.", "Él estudia de la mañana a la noche."], ["我从星期一到星期五工作。", "Wǒ cóng xīngqīyī dào xīngqīwǔ gōngzuò.", "Trabajo de lunes a viernes."], ["周末我不上班。", "Zhōumò wǒ bú shàngbān.", "El fin de semana no voy a trabajar."]]}
+]},
+{"h": "Diálogo", "b": [
+{"t": "note", "x": "Una conversación con lo visto en esta lección. Escúchala entera y luego frase a frase."},
+{"t": "dialog", "lines": [["A", "现在几点？", "Xiànzài jǐ diǎn?", "¿Qué hora es ahora?"], ["B", "现在八点半。", "Xiànzài bā diǎn bàn.", "Ahora son las ocho y media."], ["A", "你每天几点起床？", "Nǐ měitiān jǐ diǎn qǐchuáng?", "¿A qué hora te levantas cada día?"], ["B", "我早上七点起床，八点吃早饭。", "Wǒ zǎoshang qī diǎn qǐchuáng, bā diǎn chī zǎofàn.", "Me levanto a las siete de la mañana y desayuno a las ocho."], ["A", "你几点上班？", "Nǐ jǐ diǎn shàngbān?", "¿A qué hora entras a trabajar?"], ["B", "九点上班，下午五点下班。", "Jiǔ diǎn shàngbān, xiàwǔ wǔ diǎn xiàbān.", "Entro a trabajar a las nueve y salgo a las cinco de la tarde."], ["A", "晚上你做什么？", "Wǎnshang nǐ zuò shénme?", "¿Qué haces por la noche?"], ["B", "我吃晚饭，看电视，十一点睡觉。", "Wǒ chī wǎnfàn, kàn diànshì, shíyī diǎn shuìjiào.", "Ceno, veo la tele y me acuesto a las once."], ["A", "明天你上班吗？", "Míngtiān nǐ shàngbān ma?", "¿Mañana vas a trabajar?"], ["B", "不上班，明天星期六。", "Bú shàngbān, míngtiān xīngqīliù.", "No voy a trabajar: mañana es sábado. (lit. «no ir a trabajar, mañana sábado»)"]]}
+]}
+],
+"practice": [
+{"k": "pick", "q": "«Me levanto a las siete»", "opts": [["我七点起床。", "Wǒ qī diǎn qǐchuáng."], ["我起床七点。", "Wǒ qǐchuáng qī diǎn."], ["我起床在七点。", "Wǒ qǐchuáng zài qī diǎn."]], "why": "La hora va antes del verbo."},
+{"k": "pick", "q": "«Trabajo de lunes a viernes»", "opts": [["我从星期一到星期五工作。", "Wǒ cóng xīngqīyī dào xīngqīwǔ gōngzuò."], ["我工作从星期一到星期五。", "Wǒ gōngzuò cóng xīngqīyī dào xīngqīwǔ."]], "why": "从…到… va delante del verbo."},
+{"k": "pick", "q": "¿Qué verbo oyes?", "say": "睡觉", "opts": ["dormir, acostarse", "levantarse", "trabajar", "cenar"]},
+{"k": "pick", "q": "¿Qué verbo oyes?", "say": "起床", "opts": ["levantarse", "dormir, acostarse", "trabajar", "desayunar"]},
+{"k": "pick", "q": "¿Qué verbo oyes?", "say": "吃晚饭", "opts": ["cenar", "desayunar", "comer a mediodía", "ver la tele"]},
+{"k": "pick", "q": "¿Qué verbo oyes?", "say": "下班", "opts": ["salir del trabajo", "ir a trabajar, entrar a trabajar", "empezar la clase, ir a clase", "volver"]},
+{"k": "pick", "q": "¿Qué oyes?", "say": "看电视", "opts": ["ver la tele", "leer", "cenar", "dormir, acostarse"]},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "你几点睡觉？", "opts": ["¿A qué hora te acuestas?", "¿A qué hora te levantas?", "¿Qué hora es ahora?", "¿Qué haces por la noche?"]},
+{"k": "build", "from": "Me acuesto a las once.", "to": "我十一点睡觉。", "reading": "Wǒ shíyī diǎn shuìjiào.", "tiles": [["我", "wǒ"], ["十一", "shíyī"], ["点", "diǎn"], ["睡觉", "shuìjiào"]], "extra": [["在", "zài"]], "alt": ["十一点我睡觉"]},
+{"k": "build", "from": "Mañana no voy a trabajar.", "to": "明天我不上班。", "reading": "Míngtiān wǒ bú shàngbān.", "tiles": [["明天", "míngtiān"], ["我", "wǒ"], ["不", "bù"], ["上班", "shàngbān"]], "extra": [["没", "méi"]], "alt": ["我明天不上班"]},
+{"k": "build", "from": "Trabajo de nueve a cinco.", "to": "我从九点到五点工作。", "reading": "Wǒ cóng jiǔ diǎn dào wǔ diǎn gōngzuò.", "tiles": [["我", "wǒ"], ["从", "cóng"], ["九点", "jiǔ diǎn"], ["到", "dào"], ["五点", "wǔ diǎn"], ["工作", "gōngzuò"]], "extra": [["在", "zài"]]},
+{"k": "build", "from": "Desayuno a las ocho todos los días.", "to": "我每天八点吃早饭。", "reading": "Wǒ měitiān bā diǎn chī zǎofàn.", "tiles": [["我", "wǒ"], ["每天", "měitiān"], ["八点", "bā diǎn"], ["吃早饭", "chī zǎofàn"]], "extra": [["在", "zài"]], "alt": ["每天我八点吃早饭"]},
+{"k": "build", "from": "Él entra a trabajar a las nueve.", "to": "他九点上班。", "reading": "Tā jiǔ diǎn shàngbān.", "tiles": [["他", "tā"], ["九点", "jiǔ diǎn"], ["上班", "shàngbān"]], "extra": [["下班", "xiàbān"]]}
+]
+}

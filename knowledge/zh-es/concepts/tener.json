@@ -1,0 +1,48 @@
+{
+"id": "tener", "key": ["有", "yǒu", "tener, haber"], "title": "Tener y haber: 有 y 没有",
+"sum": "Decir lo que tienes y lo que hay, negarlo con 没有 y preguntar cuántos.",
+"audio": true,
+"secs": [
+{"h": "Tener: 有 yǒu", "b": [
+{"t": "note", "x": "**有 yǒu** es «tener». Para decir cuántos, número + clasificador: 一个, 两个… (个 es el clasificador general)."},
+{"t": "vocab", "items": [["有", "yǒu", "tener, haber"]]},
+{"t": "note", "x": "Lo que tienes va detrás de 有:"},
+{"t": "ex", "items": [["我有一个哥哥。", "Wǒ yǒu yí ge gēge.", "Tengo un hermano mayor."], ["你有孩子吗？", "Nǐ yǒu háizi ma?", "¿Tienes hijos?"], ["他有两个女儿。", "Tā yǒu liǎng ge nǚ'ér.", "Él tiene dos hijas."]]}
+]},
+{"h": "No tener: 没有 méiyǒu", "b": [
+{"t": "warn", "x": "有 se niega **siempre con 没**, nunca con 不."},
+{"t": "ex", "items": [["我没有哥哥。", "Wǒ méiyǒu gēge.", "No tengo hermano mayor."], ["他没有孩子。", "Tā méiyǒu háizi.", "Él no tiene hijos."]]},
+{"t": "wrong", "good": ["我没有哥哥。", "Wǒ méiyǒu gēge.", "No tengo hermano mayor."], "bad": ["我不有哥哥。", "有 nunca va con 不"]}
+]},
+{"h": "¿Cuántos? 几 + clasificador", "b": [
+{"t": "note", "x": "Entre el número y el sustantivo va un **clasificador**. 个 es el general; para los miembros de una familia se usa **口 kǒu**, «boca»."},
+{"t": "vocab", "items": [["几", "jǐ", "cuántos"], ["个", "ge", "clasificador general"], ["口", "kǒu", "clasificador de familia (lit. «boca»)"]]},
+{"t": "note", "x": "La respuesta pone el número donde estaba 几:"},
+{"t": "ex", "items": [["你有几个孩子？", "Nǐ yǒu jǐ ge háizi?", "¿Cuántos hijos tienes?"], ["你家有几口人？", "Nǐ jiā yǒu jǐ kǒu rén?", "¿Cuántas personas hay en tu familia?"], ["我家有四口人。", "Wǒ jiā yǒu sì kǒu rén.", "En mi familia hay cuatro personas."]]}
+]},
+{"h": "有 también es «hay»", "b": [
+{"t": "note", "x": "Con un lugar delante, **有** significa «hay», y **没有**, «no hay»."},
+{"t": "vocab", "items": [["这里", "zhèlǐ", "aquí"]]},
+{"t": "note", "x": "El lugar va primero y luego 有:"},
+{"t": "ex", "items": [["这里有老师吗？", "Zhèlǐ yǒu lǎoshī ma?", "¿Hay algún profesor aquí? (lit. «¿aquí hay profesor?»)"], ["没有。", "Méiyǒu.", "No, no hay."]]}
+]},
+{"h": "Diálogo", "b": [
+{"t": "note", "x": "Una conversación con lo visto en esta lección. Escúchala entera y luego frase a frase."},
+{"t": "dialog", "lines": [["A", "你家有几口人？", "Nǐ jiā yǒu jǐ kǒu rén?", "¿Cuántas personas hay en tu familia?"], ["B", "我家有四口人：爸爸、妈妈、哥哥和我。", "Wǒ jiā yǒu sì kǒu rén: bàba, māma, gēge hé wǒ.", "En mi familia hay cuatro personas: papá, mamá, hermano mayor y yo."], ["A", "你有姐姐吗？", "Nǐ yǒu jiějie ma?", "¿Tienes hermana mayor?"], ["B", "没有，我没有姐姐。", "Méiyǒu, wǒ méiyǒu jiějie.", "No, no tengo hermana mayor."], ["A", "你哥哥有孩子吗？", "Nǐ gēge yǒu háizi ma?", "¿Tu hermano mayor tiene hijos?"], ["B", "有，他有一个女儿。", "Yǒu, tā yǒu yí ge nǚ'ér.", "Sí, tiene una hija."]]}
+]}
+],
+"practice": [
+{"k": "build", "from": "No tengo hermano mayor.", "to": "我没有哥哥。", "reading": "Wǒ méiyǒu gēge.", "tiles": [["我", "wǒ"], ["没有", "méiyǒu"], ["哥哥", "gēge"]], "extra": [["不", "bù"]]},
+{"k": "build", "from": "¿Cuántas personas hay en tu familia?", "to": "你家有几口人？", "reading": "Nǐ jiā yǒu jǐ kǒu rén?", "tiles": [["你", "nǐ"], ["家", "jiā"], ["有", "yǒu"], ["几", "jǐ"], ["口", "kǒu"], ["人", "rén"]], "extra": [["吗", "ma"]]},
+{"k": "build", "from": "Él tiene dos hijas.", "to": "他有两个女儿。", "reading": "Tā yǒu liǎng ge nǚ'ér.", "tiles": [["他", "tā"], ["有", "yǒu"], ["两", "liǎng"], ["个", "ge"], ["女儿", "nǚ'ér"]], "extra": [["二", "èr"]]},
+{"k": "build", "from": "¿Tienes hijos?", "to": "你有孩子吗？", "reading": "Nǐ yǒu háizi ma?", "tiles": [["你", "nǐ"], ["有", "yǒu"], ["孩子", "háizi"], ["吗", "ma"]], "extra": [["没", "méi"]]},
+{"k": "build", "from": "Tengo un hermano mayor.", "to": "我有一个哥哥。", "reading": "Wǒ yǒu yí ge gēge.", "tiles": [["我", "wǒ"], ["有", "yǒu"], ["一", "yī"], ["个", "ge"], ["哥哥", "gēge"]], "extra": [["两", "liǎng"]]},
+{"k": "pick", "q": "«No tengo hijos»", "opts": [["我没有孩子。", "Wǒ méiyǒu háizi."], ["我不有孩子。", "Wǒ bù yǒu háizi."], ["我有没孩子。", "Wǒ yǒu méi háizi."]], "why": "有 se niega con 没: 没有."},
+{"k": "pick", "q": "«No tengo hermana mayor»", "opts": [["我没有姐姐。", "Wǒ méiyǒu jiějie."], ["我不有姐姐。", "Wǒ bù yǒu jiějie."], ["我有没姐姐。", "Wǒ yǒu méi jiějie."]], "why": "有 se niega con 没: 没有."},
+{"k": "pick", "q": "«¿Hay algún profesor aquí?»", "opts": [["这里有老师吗？", "Zhèlǐ yǒu lǎoshī ma?"], ["这里是老师吗？", "Zhèlǐ shì lǎoshī ma?"], ["老师这里有吗？", "Lǎoshī zhèlǐ yǒu ma?"]], "why": "Lugar + 有 + lo que hay."},
+{"k": "pick", "q": "你家有几__人？ Lo habitual es…", "opts": [["口", "kǒu"], ["个", "ge"], ["岁", "suì"]], "why": "口 cuenta los miembros de una familia."},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "你有孩子吗？", "opts": ["¿Tienes hijos?", "¿Cuántos hijos tienes?", "¿Tienes hermanos?", "¿Hay niños aquí?"]},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "我家有四口人。", "opts": ["En mi familia hay cuatro personas.", "En mi familia hay diez personas.", "Tengo cuatro hijos.", "Tengo cuatro hermanos."]},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "没有。", "opts": ["No, no hay.", "Sí, hay.", "No pasa nada.", "No soy."]}
+]
+}

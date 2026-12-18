@@ -1,4 +1,4 @@
-# Syllabus of the Spanish course
+# Syllabus of the set `es-zh`: Spanish explained in Chinese
 
 Grammar first, levels A1 to A2. The order follows the grammar inventory of the
 Instituto Cervantes "Plan curricular", levels A1-A2:
@@ -6,9 +6,9 @@ https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gra
 
 Sections 1 to 9 of that inventory were read on 2026-12-18. Sections 10 onwards
 (phrases and sentences) have not been read yet: read them at the source before
-writing lessons on them.
+writing concepts on them.
 
-| Inventory section | What it covers at A1 | Lessons |
+| Inventory section | What it covers at A1 | Concepts |
 | --- | --- | --- |
 | 1. El sustantivo | gender by ending (amigo/amiga, el arbol); plural in -s/-es | `genero`, `plural` (done) |
 | 2. El adjetivo | agreement in gender and number; muy; mas... que, tan... como | to write |
@@ -20,9 +20,9 @@ writing lessons on them.
 | 8. El adverbio | aqui, ahi, alli, ahora, hoy, manana; bien, mal; donde, como, por que | to write |
 | 9. El verbo | present (regular verbs; ser, estar, haber, ir), then the past tenses and the imperative | to write |
 
-Suggested next lessons, so that sentences become possible early: the subject
+Suggested next concepts, so that sentences become possible early: the subject
 pronouns with `ser` (sections 7 and 9), `ser` against `estar`, the regular
 present in -ar, -er, -ir, then adjective agreement (section 2).
 
-A lesson is finished when it has its explanation in Chinese, examples to tap,
+A concept is finished when it has its explanation in Chinese, examples to tap,
 at least one "right and wrong" pair, and ten or more exercises.
