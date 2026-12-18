@@ -1,0 +1,57 @@
+{
+"id": "gustos", "key": ["喜欢", "xǐhuan", "gustar"], "title": "Gustos: 喜欢 y 爱; 非常, 太 y 真",
+"sum": "Decir qué te gusta y qué te encanta, que algo es bonito o suena bien, cuánto, y exclamar «¡qué…!».",
+"audio": true,
+"secs": [
+{"id": "1", "h": "Gustar: 喜欢 xǐhuan", "b": [
+{"t": "note", "x": "**喜欢 xǐhuan** es «gustar», pero va al revés que en español: **a quien le gusta es el sujeto** y se pone delante. «Me gusta el té» es «yo gustar té»."},
+{"t": "vocab", "items": [["喜欢", "xǐhuan", "gustar"]]},
+{"t": "note", "x": "Detrás va lo que te gusta: una cosa, una persona o una acción. Se niega con 不."},
+{"t": "ex", "items": [["我喜欢茶。", "Wǒ xǐhuan chá.", "Me gusta el té. (lit. «yo gustar té»)"], ["我喜欢喝茶。", "Wǒ xǐhuan hē chá.", "Me gusta beber té."], ["你喜欢吃什么？", "Nǐ xǐhuan chī shénme?", "¿Qué te gusta comer?"], ["我不喜欢咖啡。", "Wǒ bù xǐhuan kāfēi.", "No me gusta el café."]]},
+{"t": "wrong", "good": ["我喜欢茶。", "Wǒ xǐhuan chá.", "Me gusta el té."], "bad": ["茶喜欢我。", "significa «al té le gusto yo»"]}
+]},
+{"id": "2", "h": "Querer y encantar: 爱 ài", "b": [
+{"t": "note", "x": "**爱 ài** es «querer, amar» a alguien. Delante de un verbo es «encantar»: lo que haces a menudo y con gusto. Como es 4.º tono, 不爱 suena **bú ài**."},
+{"t": "vocab", "items": [["爱", "ài", "querer, amar; encantar"]]},
+{"t": "note", "x": "Va como 喜欢, con la persona o la acción detrás:"},
+{"t": "ex", "items": [["我爱你。", "Wǒ ài nǐ.", "Te quiero."], ["她爱吃水果。", "Tā ài chī shuǐguǒ.", "A ella le encanta comer fruta."], ["他不爱喝牛奶。", "Tā bú ài hē niúnǎi.", "A él no le gusta beber leche."]]}
+]},
+{"id": "3", "h": "Bonito y que suena bien", "b": [
+{"t": "note", "x": "Ya conoces 好吃 y 好喝. Con el mismo molde, **好看** es «bueno de ver» y **好听**, «bueno de oír». **漂亮 piàoliang**, «bonito», se dice de cosas, lugares, animales y de una mujer guapa."},
+{"t": "vocab", "items": [["好看", "hǎokàn", "bonito, guapo (lit. «bueno de ver»)"], ["好听", "hǎotīng", "que suena bien (lit. «bueno de oír»)"], ["漂亮", "piàoliang", "bonito/a, guapa"]]},
+{"t": "note", "x": "Son adjetivos: van detrás de 很 y **sin 是**."},
+{"t": "ex", "items": [["她的男朋友很好看。", "Tā de nánpéngyou hěn hǎokàn.", "Su novio es muy guapo."], ["你的名字很好听。", "Nǐ de míngzi hěn hǎotīng.", "Tu nombre suena muy bien."]]},
+{"t": "wrong", "good": ["她很漂亮。", "Tā hěn piàoliang.", "Ella es muy guapa."], "bad": ["她是很漂亮。", "con un adjetivo no se pone 是"]}
+]},
+{"id": "4", "h": "Cuánto: 很, 非常, 太 y 真", "b": [
+{"t": "note", "x": "El grado va **delante** del adjetivo, y también delante de 喜欢 y 爱. **很** es el de todos los días; **非常** sube a «muchísimo»; **太** es «demasiado», y **不太** (bú tài), «no mucho»; **真** es «de verdad»."},
+{"t": "vocab", "items": [["非常", "fēicháng", "muchísimo, sumamente"], ["太", "tài", "demasiado"], ["不太", "bú tài", "no mucho, no muy"], ["真", "zhēn", "de verdad, qué"]]},
+{"t": "note", "x": "A diferencia del español, «mucho» nunca va al final:"},
+{"t": "ex", "items": [["我非常喜欢喝茶。", "Wǒ fēicháng xǐhuan hē chá.", "Me gusta muchísimo beber té."], ["我不太喜欢咖啡。", "Wǒ bú tài xǐhuan kāfēi.", "No me gusta mucho el café."]]},
+{"t": "wrong", "good": ["我很喜欢茶。", "Wǒ hěn xǐhuan chá.", "Me gusta mucho el té."], "bad": ["我喜欢很茶。", "很 va delante de 喜欢, no detrás"]}
+]},
+{"id": "5", "h": "Exclamar: 真 y 太…了", "b": [
+{"t": "note", "x": "La exclamación no empieza con un «qué»: el grado sigue delante del adjetivo. Con **真** equivale a «¡qué…!». **太** se cierra con **了 le** al final: con algo malo es «demasiado» y con algo bueno, «¡qué…!». De 了 basta por ahora este molde, **太…了**."},
+{"t": "ex", "items": [["这个苹果真好吃！", "Zhège píngguǒ zhēn hǎochī!", "¡Qué rica está esta manzana!"], ["太好了！", "Tài hǎo le!", "¡Qué bien! (lit. «demasiado bueno»)"], ["这个苹果太大了。", "Zhège píngguǒ tài dà le.", "Esta manzana es demasiado grande."]]}
+]},
+{"id": "6", "h": "Diálogo", "b": [
+{"t": "note", "x": "Una conversación con lo visto en esta lección. Escúchala entera y luego frase a frase."},
+{"t": "dialog", "lines": [["A", "你喜欢猫吗？", "Nǐ xǐhuan māo ma?", "¿Te gustan los gatos?"], ["B", "不太喜欢。我喜欢狗。你呢？", "Bú tài xǐhuan. Wǒ xǐhuan gǒu. Nǐ ne?", "No mucho. Me gustan los perros. ¿Y tú?"], ["A", "我非常喜欢猫。这是我的猫。", "Wǒ fēicháng xǐhuan māo. Zhè shì wǒ de māo.", "A mí me gustan muchísimo los gatos. Este es mi gato."], ["B", "它真漂亮！它爱吃什么？", "Tā zhēn piàoliang! Tā ài chī shénme?", "¡Qué bonito es! ¿Qué le encanta comer?"], ["A", "它爱吃鱼。", "Tā ài chī yú.", "Le encanta comer pescado."], ["B", "太好了！我也爱吃鱼。", "Tài hǎo le! Wǒ yě ài chī yú.", "¡Qué bien! A mí también me encanta comer pescado."]]}
+]}
+],
+"practice": [
+{"k": "pick", "q": "«Me gusta el té»", "opts": [["我喜欢茶。", "Wǒ xǐhuan chá."], ["茶喜欢我。", "Chá xǐhuan wǒ."], ["我茶喜欢。", "Wǒ chá xǐhuan."]], "why": "A quien le gusta es el sujeto y va delante; lo que gusta, detrás."},
+{"k": "pick", "q": "«Me gusta mucho el té»", "opts": [["我很喜欢茶。", "Wǒ hěn xǐhuan chá."], ["我喜欢很茶。", "Wǒ xǐhuan hěn chá."], ["我喜欢茶很。", "Wǒ xǐhuan chá hěn."]], "why": "El grado va delante de 喜欢."},
+{"k": "pick", "q": "«Ella es muy guapa»", "opts": [["她很漂亮。", "Tā hěn piàoliang."], ["她是很漂亮。", "Tā shì hěn piàoliang."], ["她漂亮很。", "Tā piàoliang hěn."]], "why": "Con un adjetivo no se pone 是, y 很 va delante."},
+{"k": "pick", "q": "«Tu nombre suena muy bien»", "opts": [["你的名字很好听。", "Nǐ de míngzi hěn hǎotīng."], ["你的名字很好看。", "Nǐ de míngzi hěn hǎokàn."], ["你的名字很好吃。", "Nǐ de míngzi hěn hǎochī."]], "why": "好听 es «bueno de oír»; 好看, «bueno de ver»; 好吃, «bueno de comer»."},
+{"k": "pick", "q": "不太 se pronuncia…", "say": "不太", "opts": ["bú tài", "bù tài", "bǔ tài"], "why": "不 delante de un 4.º tono (太 tài) se dice bú."},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "我不太喜欢咖啡。", "opts": ["No me gusta mucho el café.", "No me gusta el café.", "Me gusta mucho el café.", "Me gusta muchísimo el café."]},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "这个苹果真好吃！", "opts": ["¡Qué rica está esta manzana!", "Esta manzana es demasiado grande.", "¡Qué bonito es tu gato!", "No me gustan las manzanas."]},
+{"k": "pick", "q": "¿Qué significa?", "say": "漂亮", "opts": ["bonito/a, guapa", "que suena bien", "contento/a", "muchísimo, sumamente"]},
+{"k": "build", "from": "Me gusta beber té.", "to": "我喜欢喝茶。", "reading": "Wǒ xǐhuan hē chá.", "tiles": [["我", "wǒ"], ["喜欢", "xǐhuan"], ["喝", "hē"], ["茶", "chá"]], "extra": [["吃", "chī"]]},
+{"k": "build", "from": "A él no le gusta beber leche.", "to": "他不爱喝牛奶。", "reading": "Tā bú ài hē niúnǎi.", "tiles": [["他", "tā"], ["不", "bù"], ["爱", "ài"], ["喝", "hē"], ["牛奶", "niúnǎi"]], "extra": [["没", "méi"]]},
+{"k": "build", "from": "Me gustan muchísimo los gatos.", "to": "我非常喜欢猫。", "reading": "Wǒ fēicháng xǐhuan māo.", "tiles": [["我", "wǒ"], ["非常", "fēicháng"], ["喜欢", "xǐhuan"], ["猫", "māo"]], "extra": [["不太", "bú tài"]]},
+{"k": "build", "from": "¡Qué bonito es tu gato!", "to": "你的猫真漂亮！", "reading": "Nǐ de māo zhēn piàoliang!", "tiles": [["你", "nǐ"], ["的", "de"], ["猫", "māo"], ["真", "zhēn"], ["漂亮", "piàoliang"]], "extra": [["是", "shì"]]},
+{"k": "build", "from": "¡Qué bien!", "to": "太好了！", "reading": "Tài hǎo le!", "tiles": [["太", "tài"], ["好", "hǎo"], ["了", "le"]], "extra": [["吗", "ma"]]}
+]
+}

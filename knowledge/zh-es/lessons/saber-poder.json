@@ -1,0 +1,50 @@
+{
+"id": "saber-poder", "key": ["能", "néng", "poder"], "title": "Saber y poder: 会, 能 y 可以",
+"sum": "Lo que sabes hacer, lo que puedes hacer y lo que está permitido, y otra manera de preguntar: verbo + 不 + verbo.",
+"audio": true,
+"secs": [
+{"id": "1", "h": "Saber hacer: 会 huì", "b": [
+{"t": "note", "x": "Ya conoces **会 huì** con los idiomas: es «saber hacer» algo que se aprende. Vale igual para conducir o cocinar, y va **delante del verbo**."},
+{"t": "vocab", "items": [["开", "kāi", "conducir (un vehículo); abrir"], ["开车", "kāichē", "conducir (lit. «conducir coche»)"], ["做饭", "zuò fàn", "cocinar (lit. «hacer la comida»)"]]},
+{"t": "note", "x": "Se niega con 不, que delante de 会 suena **bú**:"},
+{"t": "ex", "items": [["我会开车。", "Wǒ huì kāichē.", "Sé conducir."], ["他不会做饭。", "Tā bú huì zuò fàn.", "Él no sabe cocinar."], ["你会做饭吗？", "Nǐ huì zuò fàn ma?", "¿Sabes cocinar?"], ["谁开车？", "Shéi kāichē?", "¿Quién conduce?"], ["我开。", "Wǒ kāi.", "Conduzco yo."]]}
+]},
+{"id": "2", "h": "Poder: 能 néng", "b": [
+{"t": "note", "x": "**能 néng** es «poder»: ser capaz, o que las circunstancias lo permitan (el tiempo, la salud, lo que has bebido)."},
+{"t": "vocab", "items": [["能", "néng", "poder (ser capaz, tener ocasión)"]]},
+{"t": "note", "x": "También va delante del verbo. Se contesta con 能 o con 不能 (bù néng):"},
+{"t": "ex", "items": [["你明天能来吗？", "Nǐ míngtiān néng lái ma?", "¿Puedes venir mañana?"], ["能，我明天不上班。", "Néng, wǒ míngtiān bú shàngbān.", "Sí, mañana no voy a trabajar."], ["我今天不能去学校。", "Wǒ jīntiān bù néng qù xuéxiào.", "Hoy no puedo ir a la escuela."]]},
+{"t": "warn", "x": "«No puedo conducir» se dice de dos maneras que no significan lo mismo: con 不会 es que no sabes; con 不能, que sabes pero ahora no puedes.", "items": [["我不会开车。", "Wǒ bú huì kāichē.", "No sé conducir."], ["我不能开车。", "Wǒ bù néng kāichē.", "No puedo conducir."]]}
+]},
+{"id": "3", "h": "Estar permitido: 可以 kěyǐ", "b": [
+{"t": "note", "x": "**可以 kěyǐ** es «poder» cuando algo está permitido: «se puede», «me dejan». Con 可以…吗？ pides permiso. Son dos 3.os tonos seguidos, así que se oye **kéyǐ**."},
+{"t": "vocab", "items": [["可以", "kěyǐ", "poder (estar permitido)"]]},
+{"t": "note", "x": "Lo prohibido se dice 不可以 o 不能: valen los dos."},
+{"t": "ex", "items": [["我可以喝水吗？", "Wǒ kěyǐ hē shuǐ ma?", "¿Puedo beber agua?"], ["可以。", "Kěyǐ.", "Sí, puedes."], ["这儿可以开车吗？", "Zhèr kěyǐ kāichē ma?", "¿Aquí se puede conducir?"], ["不可以，这儿不能开车。", "Bù kěyǐ, zhèr bù néng kāichē.", "No, aquí no se puede conducir."]]}
+]},
+{"id": "4", "h": "Preguntar con verbo + 不 + verbo", "b": [
+{"t": "note", "x": "Otra pregunta de sí o no: el verbo **en afirmativo y en negativo, seguidos**, y sin 吗. En medio, 不 pierde el tono: **bu**. Con 有 es **有没有**. De un verbo de dos sílabas se suele repetir solo la primera: 可不可以. Se contesta con el verbo, o con 不 y el verbo."},
+{"t": "ex", "items": [["你会不会开车？", "Nǐ huì bu huì kāichē?", "¿Sabes conducir? (lit. «¿tú sabes no sabes conducir?»)"], ["他是不是老师？", "Tā shì bu shì lǎoshī?", "¿Él es profesor?"], ["你明天能不能来？", "Nǐ míngtiān néng bu néng lái?", "¿Puedes venir mañana?"], ["你有没有孩子？", "Nǐ yǒu méiyǒu háizi?", "¿Tienes hijos?"], ["我可不可以去？", "Wǒ kě bu kěyǐ qù?", "¿Puedo ir?"]]},
+{"t": "wrong", "good": ["你会不会开车？", "Nǐ huì bu huì kāichē?", "¿Sabes conducir?"], "bad": ["你会不会开车吗？", "ya es una pregunta: no lleva 吗"]}
+]},
+{"id": "5", "h": "Diálogo", "b": [
+{"t": "note", "x": "Una conversación con lo visto en esta lección. Escúchala entera y luego frase a frase."},
+{"t": "dialog", "lines": [["A", "明天你能不能来我家？", "Míngtiān nǐ néng bu néng lái wǒ jiā?", "¿Puedes venir mañana a mi casa?"], ["B", "能，明天我不上班。", "Néng, míngtiān wǒ bú shàngbān.", "Sí, mañana no voy a trabajar."], ["A", "太好了！你会不会做饭？", "Tài hǎo le! Nǐ huì bu huì zuò fàn?", "¡Qué bien! ¿Sabes cocinar?"], ["B", "会，我很喜欢做饭。", "Huì, wǒ hěn xǐhuan zuò fàn.", "Sí, me gusta mucho cocinar."], ["A", "我们可以喝啤酒吗？", "Wǒmen kěyǐ hē píjiǔ ma?", "¿Podemos beber cerveza?"], ["B", "你可以。我开车，不能喝啤酒。", "Nǐ kěyǐ. Wǒ kāichē, bù néng hē píjiǔ.", "Tú sí. Yo conduzco: no puedo beber cerveza."]]}
+]}
+],
+"practice": [
+{"k": "pick", "q": "«No sé conducir»", "opts": [["我不会开车。", "Wǒ bú huì kāichē."], ["我会不开车。", "Wǒ huì bù kāichē."], ["我不开车会。", "Wǒ bù kāichē huì."]], "why": "不 va delante de 会, y 会 delante del verbo."},
+{"k": "pick", "q": "Sabes conducir, pero hoy has bebido cerveza. Dices…", "opts": [["我今天不能开车。", "Wǒ jīntiān bù néng kāichē."], ["我今天不会开车。", "Wǒ jīntiān bú huì kāichē."]], "why": "会 es saber hacerlo; 能, poder hacerlo hoy."},
+{"k": "pick", "q": "Pides permiso para beber agua:", "opts": [["我可以喝水吗？", "Wǒ kěyǐ hē shuǐ ma?"], ["我会喝水吗？", "Wǒ huì hē shuǐ ma?"], ["我可以吗喝水？", "Wǒ kěyǐ ma hē shuǐ?"]], "why": "可以 pide permiso, y 吗 va al final."},
+{"k": "pick", "q": "«¿Sabes conducir?» con verbo + 不 + verbo:", "opts": [["你会不会开车？", "Nǐ huì bu huì kāichē?"], ["你会不会开车吗？", "Nǐ huì bu huì kāichē ma?"], ["你不会会开车？", "Nǐ bú huì huì kāichē?"]], "why": "Verbo + 不 + verbo, y sin 吗."},
+{"k": "pick", "q": "«¿Tienes hijos?» sin 吗:", "opts": [["你有没有孩子？", "Nǐ yǒu méiyǒu háizi?"], ["你有不有孩子？", "Nǐ yǒu bu yǒu háizi?"], ["你没有有孩子？", "Nǐ méiyǒu yǒu háizi?"]], "why": "有 se niega con 没: 有没有."},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "他不会做饭。", "opts": ["Él no sabe cocinar.", "Él no puede cocinar.", "Él no sabe conducir.", "Él sabe cocinar."], "why": "不会: no sabe. «No puede» sería 不能."},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "你明天能来吗？", "opts": ["¿Puedes venir mañana?", "¿Puedo ir?", "¿Sabes conducir?", "¿Puedo beber agua?"]},
+{"k": "pick", "q": "¿Qué significa?", "say": "做饭", "opts": ["cocinar", "conducir", "comer", "trabajar"]},
+{"k": "build", "from": "Hoy no puedo ir a la escuela.", "to": "我今天不能去学校。", "reading": "Wǒ jīntiān bù néng qù xuéxiào.", "tiles": [["我", "wǒ"], ["今天", "jīntiān"], ["不", "bù"], ["能", "néng"], ["去", "qù"], ["学校", "xuéxiào"]], "extra": [["会", "huì"]], "alt": ["今天我不能去学校"]},
+{"k": "build", "from": "¿Puedo beber agua?", "to": "我可以喝水吗？", "reading": "Wǒ kěyǐ hē shuǐ ma?", "tiles": [["我", "wǒ"], ["可以", "kěyǐ"], ["喝", "hē"], ["水", "shuǐ"], ["吗", "ma"]], "extra": [["会", "huì"]]},
+{"k": "build", "from": "¿Sabes conducir?", "to": "你会不会开车？", "reading": "Nǐ huì bu huì kāichē?", "tiles": [["你", "nǐ"], ["会", "huì"], ["不", "bù"], ["会", "huì"], ["开车", "kāichē"]], "extra": [["没", "méi"]]},
+{"k": "build", "from": "¿Él es profesor?", "to": "他是不是老师？", "reading": "Tā shì bu shì lǎoshī?", "tiles": [["他", "tā"], ["是", "shì"], ["不", "bù"], ["是", "shì"], ["老师", "lǎoshī"]], "extra": [["没", "méi"]]},
+{"k": "build", "from": "¿Aquí se puede conducir?", "to": "这儿可以开车吗？", "reading": "Zhèr kěyǐ kāichē ma?", "tiles": [["这儿", "zhèr"], ["可以", "kěyǐ"], ["开车", "kāichē"], ["吗", "ma"]], "extra": [["会", "huì"]]}
+]
+}

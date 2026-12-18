@@ -10,7 +10,7 @@ source on the date given; nothing is an estimate.
 |---|---|---|
 | Course | `courses/chino/` | `courses/espanol/` |
 | Knowledge set | `knowledge/zh-es/` | `knowledge/es-zh/` |
-| Lessons (concepts) | 27, in 11 units | 13, in 4 units |
+| Lessons | 27, in 11 units | 13, in 4 units |
 | Exercises | 362 | 401 |
 | Recorded clips | 1141 in 27 bundles, plus the number pieces in `nums.json` | 1249 in 13 bundles |
 | Voices | Yunxi (narration, speaker A), Xiaoxiao (speaker B) | Alvaro (narration, speaker A), Elvira (speaker B) |
@@ -73,14 +73,14 @@ same day it was recorded like the Mandarin course.
 The two courses were two copies of one page, each with its own `course.js`.
 They became:
 
-- `knowledge/<set>/concepts/<id>.json`, one file per lesson, cut out of the two
+- `knowledge/<set>/lessons/<id>.json`, one file per lesson, cut out of the two
   `course.js` by a script that also renamed the fields of the sentence-building
   exercise (`es`, `zh`, `py` became `from`, `to`, `reading`) and compared the
   result with the original, field by field;
 - `pieces/engine.js` and `engine.css`, built from the Mandarin page by counted
   replacements (each replacement had to match an exact number of times, or the
   build stopped), with the interface texts in Spanish and Chinese;
-- `courses/<course>/course.json`, which only lists concepts.
+- `courses/<course>/course.json`, which only lists lessons.
 
 The check was a comparison of the old site and the new one, lesson by lesson,
 in a browser 393 px wide with the random order fixed:
@@ -97,10 +97,10 @@ in a browser 393 px wide with the random order fixed:
 
 ### `tools/check.mjs` (Node, no packages)
 
-The format check, for every set and every course: each concept has the fields
-the engine reads, each block and exercise is one the engine has, a concept with
-`"audio": true` has its bundle, `requires` names concepts that exist, and each
-course lists concepts that exist, once. It prints the counts and ends with
+The format check, for every set and every course: each lesson has the fields
+the engine reads, each block and exercise is one the engine has, a lesson with
+`"audio": true` has its bundle, `requires` names lessons that exist, and each
+course lists lessons that exist, once. It prints the counts and ends with
 `all good`, or lists the problems and exits with 1.
 
 ### `tools/check_zh_es.py` (Python, no packages)
@@ -161,7 +161,7 @@ broke seven rules.
 
 ### `tools/record_audio.py` (Python: `edge-tts`, and `ffmpeg` on the PATH)
 
-`python tools/record_audio.py <set>` records every text a concept plays that is
+`python tools/record_audio.py <set>` records every text a lesson plays that is
 not in its bundle yet; `--again` records everything anew. Voices and speed are
 in the set's `set.json` under `"record"`. Each clip is trimmed to 0.08 s of
 silence before the voice and 0.14 s after, and saved as a 24 kHz mono MP3 at
@@ -189,7 +189,7 @@ the same file byte for byte.
 
 ### Used once, not kept
 
-- The script that split the two `course.js` into concept files.
+- The script that split the two `course.js` into lesson files.
 - The script that built the engine from the Mandarin page.
 - The script that carried the writing check over.
 
@@ -209,7 +209,7 @@ Before anything is published it is opened in a browser driven by a script:
   with the device voice never called);
 - the font host hanging for 6 s: the front page and both courses showed in
   under 0.2 s;
-- one concept missing: the course opens with the others; the course file
+- one lesson missing: the course opens with the others; the course file
   missing: the page says so and offers to retry.
 
 After publishing, the served files are compared with the commit.

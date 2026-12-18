@@ -1,0 +1,56 @@
+{
+"id": "cosas", "key": ["东西", "dōngxi", "cosa"], "title": "Las cosas y sus clasificadores: 本, 件, 只 y 些",
+"sum": "Nombrar objetos, contarlos con su clasificador, decir «estos» y «esos» y preguntar «¿cuál?».",
+"audio": true,
+"secs": [
+{"id": "1", "h": "Cosas de cada día", "b": [
+{"t": "note", "x": "Objetos que tienes a mano. **东西** es «cosa» en general, y **穿** es llevar puesta una prenda o ponérsela."},
+{"t": "vocab", "items": [["东西", "dōngxi", "cosa"], ["书", "shū", "libro"], ["杯子", "bēizi", "vaso, taza"], ["电脑", "diànnǎo", "ordenador (lit. «cerebro eléctrico»)"], ["衣服", "yīfu", "ropa, prenda"], ["穿", "chuān", "llevar puesto, ponerse (ropa)"]]},
+{"t": "note", "x": "Van en la frase como cualquier otro sustantivo o verbo:"},
+{"t": "ex", "items": [["这是什么东西？", "Zhè shì shénme dōngxi?", "¿Qué cosa es esto?"], ["她穿我的衣服。", "Tā chuān wǒ de yīfu.", "Ella lleva mi ropa."]]},
+{"t": "warn", "x": "**杯** a secas cuenta lo que hay dentro: 一杯水, «un vaso de agua». El objeto es **杯子**, y se cuenta con 个:", "items": [["一个杯子", "yí ge bēizi", "un vaso"]]}
+]},
+{"id": "2", "h": "Un clasificador para cada cosa", "b": [
+{"t": "note", "x": "Ya conoces 个 y los recipientes (杯, 瓶, 碗). Otras cosas tienen un clasificador propio, que se aprende con la palabra: **本** para los libros, **件** para la ropa y **只** para muchos animales."},
+{"t": "vocab", "items": [["本", "běn", "clasificador de libros"], ["件", "jiàn", "clasificador de prendas de ropa"], ["只", "zhī", "clasificador de muchos animales"]]},
+{"t": "note", "x": "El orden es el de siempre, número + clasificador + cosa, y el clasificador va también detrás de 这, 那 y 几:"},
+{"t": "ex", "items": [["一本书", "yì běn shū", "un libro"], ["两件衣服", "liǎng jiàn yīfu", "dos prendas de ropa"], ["三只猫", "sān zhī māo", "tres gatos"], ["那只狗", "nà zhī gǒu", "ese perro"], ["你有几本中文书？", "Nǐ yǒu jǐ běn Zhōngwén shū?", "¿Cuántos libros en chino tienes?"]]},
+{"t": "wrong", "good": ["一本书", "yì běn shū", "un libro"], "bad": ["一书", "falta el clasificador: entre el número y la cosa siempre va uno"]},
+{"t": "note", "x": "**家**, «casa», es además el clasificador de tiendas, restaurantes y empresas:"},
+{"t": "ex", "items": [["一家商店", "yì jiā shāngdiàn", "una tienda"], ["这家饭馆", "zhè jiā fànguǎn", "este restaurante"]]}
+]},
+{"id": "3", "h": "Este, ese y ¿cuál?: 这个, 那个 y 哪个", "b": [
+{"t": "note", "x": "这个 y 那个 ya los has puesto delante de una cosa (这个苹果). También van **solos**, para señalar sin nombrar. **哪个** pregunta «¿cuál?», en el sitio de la respuesta y sin 吗. Al hablar se oyen también zhèige, nèige y něige."},
+{"t": "vocab", "items": [["这个", "zhège", "este, esta, esto"], ["那个", "nàge", "ese, aquel"], ["哪个", "nǎge", "cuál"]]},
+{"t": "note", "x": "Si la cosa tiene su clasificador, se usa ese en lugar de 个: 哪本书, 哪件衣服. Y con 的 detrás, sin repetir la cosa, 我的 es «el mío» y 谁的, «¿de quién?»:"},
+{"t": "ex", "items": [["你要哪个？", "Nǐ yào nǎge?", "¿Cuál quieres?"], ["我要这个。", "Wǒ yào zhège.", "Quiero este."], ["那个是我的。", "Nàge shì wǒ de.", "Ese es mío."], ["你穿哪件衣服？", "Nǐ chuān nǎ jiàn yīfu?", "¿Qué prenda te pones?"]]},
+{"t": "warn", "x": "**哪** (nǎ, 3.er tono) pregunta y **那** (nà, 4.º tono) señala: solo los separan el tono y, por escrito, el 口 de 哪."}
+]},
+{"id": "4", "h": "Varios a la vez: 些 xiē", "b": [
+{"t": "note", "x": "Los sustantivos chinos no tienen plural, pero **些 xiē** dice «varios» sin contarlos. Ocupa el sitio del clasificador: 这些 es «estos», 那些, «esos», 哪些, «cuáles», y 一些, «algunos» o «algo de»."},
+{"t": "vocab", "items": [["些", "xiē", "unos, varios"], ["这些", "zhèxiē", "estos, estas"], ["那些", "nàxiē", "esos, aquellos"], ["哪些", "nǎxiē", "cuáles"], ["一些", "yìxiē", "algunos, algo de"]]},
+{"t": "note", "x": "Si hay un número, 些 sobra y vuelve el clasificador de la cosa (这三本书):"},
+{"t": "ex", "items": [["那些衣服是谁的？", "Nàxiē yīfu shì shéi de?", "¿De quién es esa ropa?"], ["你要哪些？", "Nǐ yào nǎxiē?", "¿Cuáles quieres?"], ["我要一些水果。", "Wǒ yào yìxiē shuǐguǒ.", "Quiero algo de fruta."], ["这三本书", "zhè sān běn shū", "estos tres libros"]]},
+{"t": "wrong", "good": ["这些书", "zhèxiē shū", "estos libros"], "bad": ["这些本书", "些 ya hace de clasificador: no se añade otro"]}
+]},
+{"id": "5", "h": "Diálogo", "b": [
+{"t": "note", "x": "Una conversación con lo visto en esta lección. Escúchala entera y luego frase a frase."},
+{"t": "dialog", "lines": [["A", "这些东西是谁的？", "Zhèxiē dōngxi shì shéi de?", "¿De quién son estas cosas?"], ["B", "这本书和那件衣服是我的。", "Zhè běn shū hé nà jiàn yīfu shì wǒ de.", "Este libro y esa prenda son míos."], ["A", "哪个杯子是你的？", "Nǎge bēizi shì nǐ de?", "¿Qué vaso es el tuyo?"], ["B", "这个。那个是我姐姐的。", "Zhège. Nàge shì wǒ jiějie de.", "Este. Ese es de mi hermana mayor."], ["A", "那只猫也是你的吗？", "Nà zhī māo yě shì nǐ de ma?", "¿Ese gato también es tuyo?"], ["B", "是，我有两只猫。", "Shì, wǒ yǒu liǎng zhī māo.", "Sí, tengo dos gatos."]]}
+]}
+],
+"practice": [
+{"k": "build", "from": "Tengo dos gatos.", "to": "我有两只猫。", "reading": "Wǒ yǒu liǎng zhī māo.", "tiles": [["我", "wǒ"], ["有", "yǒu"], ["两", "liǎng"], ["只", "zhī"], ["猫", "māo"]], "extra": [["本", "běn"]]},
+{"k": "build", "from": "Quiero esa prenda.", "to": "我要那件衣服。", "reading": "Wǒ yào nà jiàn yīfu.", "tiles": [["我", "wǒ"], ["要", "yào"], ["那", "nà"], ["件", "jiàn"], ["衣服", "yīfu"]], "extra": [["个", "ge"]]},
+{"k": "build", "from": "Estos libros son míos.", "to": "这些书是我的。", "reading": "Zhèxiē shū shì wǒ de.", "tiles": [["这些", "zhèxiē"], ["书", "shū"], ["是", "shì"], ["我", "wǒ"], ["的", "de"]], "extra": [["本", "běn"]]},
+{"k": "build", "from": "¿Qué vaso es el tuyo?", "to": "哪个杯子是你的？", "reading": "Nǎge bēizi shì nǐ de?", "tiles": [["哪个", "nǎge"], ["杯子", "bēizi"], ["是", "shì"], ["你", "nǐ"], ["的", "de"]], "extra": [["吗", "ma"]]},
+{"k": "build", "from": "Ella lleva mi ropa.", "to": "她穿我的衣服。", "reading": "Tā chuān wǒ de yīfu.", "tiles": [["她", "tā"], ["穿", "chuān"], ["我", "wǒ"], ["的", "de"], ["衣服", "yīfu"]], "extra": [["件", "jiàn"]]},
+{"k": "pick", "q": "«Un libro»", "opts": [["一本书", "yì běn shū"], ["一书", "yì shū"], ["一件书", "yí jiàn shū"]], "why": "Entre el número y la cosa va un clasificador, y el de los libros es 本."},
+{"k": "pick", "q": "«Tres prendas de ropa»", "opts": [["三件衣服", "sān jiàn yīfu"], ["三本衣服", "sān běn yīfu"], ["三只衣服", "sān zhī yīfu"]], "why": "件 cuenta la ropa; 本, los libros; 只, los animales."},
+{"k": "pick", "q": "«Un vaso», el objeto", "opts": [["一个杯子", "yí ge bēizi"], ["一杯", "yì bēi"], ["一杯子", "yì bēizi"]], "why": "杯子 es el objeto y se cuenta con 个; 一杯 es «un vaso de» algo."},
+{"k": "pick", "q": "«¿Cuál quieres?»", "opts": [["你要哪个？", "Nǐ yào nǎge?"], ["你要那个？", "Nǐ yào nàge?"], ["你要哪个吗？", "Nǐ yào nǎge ma?"]], "why": "哪个 (3.er tono) pregunta y no lleva 吗; 那个 es «ese»."},
+{"k": "pick", "q": "«Estos tres libros»", "opts": [["这三本书", "zhè sān běn shū"], ["这些三本书", "zhèxiē sān běn shū"], ["这三些书", "zhè sān xiē shū"]], "why": "Con un número no va 些, sino el clasificador de la cosa."},
+{"k": "pick", "q": "一件 se pronuncia…", "say": "一件", "opts": ["yí jiàn", "yī jiàn", "yì jiàn"], "why": "一 delante de un 4.º tono se dice yí."},
+{"k": "pick", "q": "¿Qué oyes?", "say": "那些", "opts": ["esos, aquellos", "cuáles", "estos, estas", "ese, aquel"], "why": "nà, 4.º tono, señala; nǎ, 3.er tono, pregunta."},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "这些东西是谁的？", "opts": ["¿De quién son estas cosas?", "¿Qué son estas cosas?", "¿De quién es esta cosa?", "¿Cuáles son tus cosas?"]}
+]
+}

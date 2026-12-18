@@ -1,0 +1,49 @@
+{
+"id": "genero", "key": ["el / la", "", "阳性 / 阴性"], "title": "名词的阴阳性",
+"sum": "每个西班牙语名词不是阳性就是阴性。怎么看出来，怎么记。",
+"requires": [],
+"audio": true,
+"secs": [
+{"id": "1", "h": "名词有性别", "b": [
+{"t": "note", "x": "中文的名词没有性别。西班牙语里，每个名词不是**阳性**（masculino）就是**阴性**（femenino）。这不只是“男”和“女”：书是阳性，桌子是阴性。"},
+{"t": "note", "x": "性别决定前面的冠词和后面的形容词用哪种形式。所以记一个名词的时候，要连同 **el**（阳性）或 **la**（阴性）一起记。"},
+{"t": "vocab", "items": [["el libro", "", "书（阳性）"], ["la mesa", "", "桌子（阴性）"], ["el chico", "", "男孩"], ["la chica", "", "女孩"]]}
+]},
+{"id": "2", "h": "看词尾：-o 和 -a", "b": [
+{"t": "note", "x": "大多数以 **-o** 结尾的名词是阳性，以 **-a** 结尾的名词是阴性。"},
+{"t": "vocab", "items": [["el vaso", "", "杯子"], ["la casa", "", "房子、家"], ["el gato", "", "猫（公）"], ["la gata", "", "猫（母）"]]},
+{"t": "note", "x": "指人和动物的时候，常常把 -o 换成 -a 就成了阴性。"},
+{"t": "ex", "items": [["el amigo → la amiga", "", "朋友（男）→ 朋友（女）"], ["el chico → la chica", "", "男孩 → 女孩"], ["el hermano → la hermana", "", "兄弟 → 姐妹"]]}
+]},
+{"id": "3", "h": "别的词尾", "b": [
+{"t": "note", "x": "以辅音结尾、指人的阳性名词，加 **-a** 变成阴性。"},
+{"t": "ex", "items": [["el profesor → la profesora", "", "老师（男）→ 老师（女）"], ["el español → la española", "", "西班牙人（男）→ 西班牙人（女）"]]},
+{"t": "note", "x": "以 **-ción**、**-sión**、**-dad** 结尾的名词是阴性。"},
+{"t": "vocab", "items": [["la canción", "", "歌"], ["la televisión", "", "电视"], ["la ciudad", "", "城市"], ["la universidad", "", "大学"]]},
+{"t": "note", "x": "以 **-e** 或别的辅音结尾的名词，阳性阴性都有，只能一个一个记。"},
+{"t": "vocab", "items": [["el café", "", "咖啡"], ["la leche", "", "牛奶"], ["el árbol", "", "树"], ["la flor", "", "花"]]},
+{"t": "note", "x": "以 **-ante**、**-ista** 结尾、指人的名词，男女同形，只换冠词。"},
+{"t": "ex", "items": [["el estudiante / la estudiante", "", "学生（男）/ 学生（女）"], ["el artista / la artista", "", "艺术家（男）/ 艺术家（女）"]]}
+]},
+{"id": "4", "h": "常见的例外", "b": [
+{"t": "warn", "x": "有几个很常用的词不按 -o / -a 的规律，要单独记。", "items": [["el día", "", "天、日子"], ["la mano", "", "手"], ["el mapa", "", "地图"], ["el problema", "", "问题"], ["la foto", "", "照片"]]},
+{"t": "wrong", "good": ["el problema", "", "问题"], "bad": ["la problema", "problema 以 -a 结尾，但它是阳性"]},
+{"t": "wrong", "good": ["la mano", "", "手"], "bad": ["el mano", "mano 以 -o 结尾，但它是阴性"]}
+]}
+],
+"practice": [
+{"k": "pick", "q": "“mesa”（桌子）前面用哪个？", "opts": ["la mesa", "el mesa"], "why": "mesa 以 -a 结尾，是阴性。"},
+{"k": "pick", "q": "“libro”（书）前面用哪个？", "opts": ["el libro", "la libro"], "why": "libro 以 -o 结尾，是阳性。"},
+{"k": "pick", "q": "“朋友（女）”怎么说？", "opts": ["la amiga", "el amigo", "la amigo"], "why": "指人的时候，-o 换成 -a，冠词用 la。"},
+{"k": "pick", "q": "哪一个是阴性名词？", "opts": ["ciudad", "problema", "día"], "why": "以 -dad 结尾的名词是阴性。problema 和 día 是阳性的例外。"},
+{"k": "pick", "q": "“día”（天）前面用哪个？", "opts": ["el día", "la día"], "why": "día 以 -a 结尾，但它是阳性。"},
+{"k": "pick", "q": "“mano”（手）前面用哪个？", "opts": ["la mano", "el mano"], "why": "mano 以 -o 结尾，但它是阴性。"},
+{"k": "pick", "q": "“老师（女）”怎么说？", "opts": ["la profesora", "la profesor", "el profesora"], "why": "profesor 加 -a 变成阴性，冠词用 la。"},
+{"k": "pick", "q": "哪一个是阳性名词？", "opts": ["mapa", "casa", "canción"], "why": "mapa 是阳性的例外。casa 和 canción 是阴性。"},
+{"k": "pick", "q": "“la estudiante” 说的是谁？", "opts": ["女学生", "男学生"], "why": "estudiante 男女同形，冠词 la 说明是女的。"},
+{"k": "pick", "say": "la leche", "q": "你听到的是什么意思？", "opts": ["牛奶", "咖啡", "花"]},
+{"k": "pick", "say": "el árbol", "q": "你听到的是什么意思？", "opts": ["树", "花", "杯子"]},
+{"k": "build", "from": "那个女孩", "to": "la chica", "tiles": ["la", "chica"], "extra": ["el", "chico"]},
+{"k": "build", "from": "那座城市", "to": "la ciudad", "tiles": ["la", "ciudad"], "extra": ["el", "día"]}
+]
+}

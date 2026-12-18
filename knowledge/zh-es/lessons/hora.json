@@ -1,0 +1,41 @@
+{
+"id": "hora", "key": ["点", "diǎn", "hora, en punto"], "title": "La hora",
+"sum": "Qué hora es: en punto, y media, y cuarto, minutos, «menos» y las partes del día.",
+"audio": true,
+"secs": [
+{"id": "1", "h": "¿Qué hora es? 几点", "b": [
+{"t": "note", "x": "**hora + 点 + minutos + 分**. No hay «son las»: se dice «ahora tres punto». Para preguntar, 几点 ocupa el sitio de la hora."},
+{"t": "vocab", "items": [["现在", "xiànzài", "ahora"], ["几点", "jǐ diǎn", "qué hora"], ["点", "diǎn", "hora, en punto"], ["分", "fēn", "minuto"], ["半", "bàn", "media, mitad"], ["刻", "kè", "cuarto de hora"], ["差", "chà", "faltar"]]},
+{"t": "note", "x": "Así se dicen las horas en punto, las medias, los cuartos y los minutos:"},
+{"t": "ex", "items": [["现在几点？", "Xiànzài jǐ diǎn?", "¿Qué hora es ahora?"], ["现在三点。", "Xiànzài sān diǎn.", "Ahora son las tres."], ["现在八点半。", "Xiànzài bā diǎn bàn.", "Ahora son las ocho y media."], ["现在十点十分。", "Xiànzài shí diǎn shí fēn.", "Ahora son las diez y diez."], ["现在两点一刻。", "Xiànzài liǎng diǎn yí kè.", "Ahora son las dos y cuarto."], ["八点零五分", "bā diǎn líng wǔ fēn", "las ocho y cinco"], ["七点四十五分", "qī diǎn sìshíwǔ fēn", "las siete y cuarenta y cinco (7:45)"]]},
+{"t": "note", "x": "Para el «menos» del español se usa **差 chà**, «faltar», delante:"},
+{"t": "ex", "items": [["差一刻八点", "chà yí kè bā diǎn", "las ocho menos cuarto (lit. «falta un cuarto, las ocho»)"], ["差五分十点", "chà wǔ fēn shí diǎn", "las diez menos cinco (lit. «faltan cinco minutos, las diez»)"]]},
+{"t": "warn", "x": "Las dos son **两点 liǎng diǎn**, no 二点: 点 funciona como un clasificador. Las doce sí son 十二点. Del minuto 1 al 9 se añade 零: 八点零五分.", "items": [["两点", "liǎng diǎn", "las dos"], ["十二点", "shí'èr diǎn", "las doce"]]}
+]},
+{"id": "2", "h": "Mañana, tarde y noche", "b": [
+{"t": "note", "x": "Las partes del día. En chino se va siempre de lo grande a lo pequeño, así que la parte del día va **delante** de la hora."},
+{"t": "vocab", "items": [["早上", "zǎoshang", "por la mañana (temprano)"], ["上午", "shàngwǔ", "por la mañana (antes del mediodía)"], ["中午", "zhōngwǔ", "mediodía"], ["下午", "xiàwǔ", "por la tarde"], ["晚上", "wǎnshang", "por la noche"]]},
+{"t": "note", "x": "Primero la parte del día y luego la hora:"},
+{"t": "ex", "items": [["早上七点", "zǎoshang qī diǎn", "las siete de la mañana"], ["下午三点", "xiàwǔ sān diǎn", "las tres de la tarde"], ["晚上十点", "wǎnshang shí diǎn", "las diez de la noche"]]}
+]},
+{"id": "3", "h": "Diálogo", "b": [
+{"t": "note", "x": "Una conversación con lo visto en esta lección. Escúchala entera y luego frase a frase."},
+{"t": "dialog", "lines": [["A", "现在几点？", "Xiànzài jǐ diǎn?", "¿Qué hora es ahora?"], ["B", "现在七点四十五分。", "Xiànzài qī diǎn sìshíwǔ fēn.", "Ahora son las siete y cuarenta y cinco."], ["A", "早上七点四十五分？", "Zǎoshang qī diǎn sìshíwǔ fēn?", "¿Las siete y cuarenta y cinco de la mañana?"], ["B", "不是，晚上七点四十五分。", "Bú shì, wǎnshang qī diǎn sìshíwǔ fēn.", "No, las siete y cuarenta y cinco de la noche."]]}
+]}
+],
+"practice": [
+{"k": "pick", "q": "¿Qué hora oyes?", "say": "现在三点半。", "opts": ["3:30", "3:15", "2:30", "4:30"], "why": "三点半: tres y media."},
+{"k": "pick", "q": "¿Qué hora oyes?", "say": "现在两点一刻。", "opts": ["2:15", "2:45", "12:15", "2:30"], "why": "一刻 es un cuarto: dos y cuarto."},
+{"k": "pick", "q": "¿Qué hora oyes?", "say": "现在十点十分。", "opts": ["10:10", "4:10", "10:04", "10:00"], "why": "shí (2.º tono) es 10; sì (4.º tono) sería 4."},
+{"k": "pick", "q": "¿Qué hora oyes?", "say": "八点零五分", "opts": ["8:05", "8:50", "5:08", "8:15"], "why": "零 marca los minutos del 1 al 9."},
+{"k": "pick", "q": "¿Qué hora oyes?", "say": "差一刻八点", "opts": ["7:45", "8:15", "8:45", "7:15"], "why": "差 es «faltar»: falta un cuarto para las ocho."},
+{"k": "pick", "q": "¿Qué hora oyes?", "say": "差五分十点", "opts": ["9:55", "10:05", "10:55", "5:10"], "why": "Faltan cinco minutos para las diez."},
+{"k": "pick", "q": "«Ahora son las dos» se dice…", "opts": [["现在两点。", "Xiànzài liǎng diǎn."], ["现在二点。", "Xiànzài èr diǎn."]], "why": "Delante de 点, el dos es 两."},
+{"k": "pick", "q": "¿Qué oyes?", "say": "晚上十点", "opts": ["las diez de la noche", "las diez de la mañana", "las cuatro de la tarde", "las diez y diez"]},
+{"k": "pick", "q": "¿Qué parte del día oyes?", "say": "下午", "opts": ["por la tarde", "por la mañana (temprano)", "por la noche", "mediodía"]},
+{"k": "pick", "q": "¿Qué parte del día oyes?", "say": "中午", "opts": ["mediodía", "por la mañana (temprano)", "por la tarde", "por la noche"]},
+{"k": "build", "from": "¿Qué hora es ahora?", "to": "现在几点？", "reading": "Xiànzài jǐ diǎn?", "tiles": [["现在", "xiànzài"], ["几", "jǐ"], ["点", "diǎn"]], "extra": [["吗", "ma"]]},
+{"k": "build", "from": "Ahora son las ocho y media.", "to": "现在八点半。", "reading": "Xiànzài bā diǎn bàn.", "tiles": [["现在", "xiànzài"], ["八", "bā"], ["点", "diǎn"], ["半", "bàn"]], "extra": [["分", "fēn"]]},
+{"k": "build", "from": "las tres de la tarde", "to": "下午三点", "reading": "xiàwǔ sān diǎn", "tiles": [["下午", "xiàwǔ"], ["三", "sān"], ["点", "diǎn"]], "extra": [["上午", "shàngwǔ"]]}
+]
+}

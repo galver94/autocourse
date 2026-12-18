@@ -1,0 +1,45 @@
+{
+"id": "donde", "key": ["在", "zài", "estar en"], "title": "Dónde está: 在 y 哪儿",
+"sum": "Los lugares de la ciudad, decir dónde está algo y preguntar «¿dónde?».",
+"audio": true,
+"secs": [
+{"id": "1", "h": "Lugares", "b": [
+{"t": "note", "x": "Los sitios de la vida diaria. Algunos llevan una pista al final: **馆** es «edificio, local» (饭馆, 图书馆) y **站**, «estación» (地铁站)."},
+{"t": "vocab", "items": [["家", "jiā", "casa"], ["学校", "xuéxiào", "escuela"], ["公司", "gōngsī", "empresa"], ["商店", "shāngdiàn", "tienda"], ["超市", "chāoshì", "supermercado"], ["医院", "yīyuàn", "hospital"], ["饭馆", "fànguǎn", "restaurante (lit. «local de comida»)"], ["公园", "gōngyuán", "parque"], ["银行", "yínháng", "banco"], ["图书馆", "túshūguǎn", "biblioteca (lit. «local de libros»)"], ["电影院", "diànyǐngyuàn", "cine"], ["机场", "jīchǎng", "aeropuerto"], ["地铁站", "dìtiězhàn", "estación de metro"], ["厕所", "cèsuǒ", "baño"]]}
+]},
+{"id": "2", "h": "在 zài, «estar en»", "b": [
+{"t": "note", "x": "**persona + 在 + lugar**. Para decir dónde está algo no se usa 是."},
+{"t": "ex", "items": [["我在家。", "Wǒ zài jiā.", "Estoy en casa."], ["他在学校。", "Tā zài xuéxiào.", "Él está en la escuela."], ["老师在公园。", "Lǎoshī zài gōngyuán.", "El profesor está en el parque."]]},
+{"t": "wrong", "good": ["我在家。", "Wǒ zài jiā.", "Estoy en casa."], "bad": ["我是家。", "significa «soy casa»"]}
+]},
+{"id": "3", "h": "哪儿 nǎr, «dónde»", "b": [
+{"t": "note", "x": "**哪儿** pregunta por el lugar; **这儿** y **那儿** responden. El 儿 se une a la sílaba anterior como una r: nǎr, zhèr, nàr."},
+{"t": "vocab", "items": [["哪儿", "nǎr", "dónde"], ["这儿", "zhèr", "aquí"], ["那儿", "nàr", "allí"], ["哪里", "nǎlǐ", "dónde (más usado en el sur y por escrito)"]]},
+{"t": "note", "x": "Como siempre, la palabra de pregunta va en el sitio de la respuesta:"},
+{"t": "ex", "items": [["你在哪儿？", "Nǐ zài nǎr?", "¿Dónde estás? (lit. «¿tú estás en dónde?»)"], ["厕所在哪儿？", "Cèsuǒ zài nǎr?", "¿Dónde está el baño?"], ["厕所在那儿。", "Cèsuǒ zài nàr.", "El baño está allí."], ["我在这儿。", "Wǒ zài zhèr.", "Estoy aquí."]]}
+]},
+{"id": "4", "h": "Negar: 不在", "b": [
+{"t": "note", "x": "在 es 4.º tono, así que 不在 se dice **bú zài**."},
+{"t": "ex", "items": [["我不在家。", "Wǒ bú zài jiā.", "No estoy en casa."], ["老师不在学校。", "Lǎoshī bú zài xuéxiào.", "El profesor no está en la escuela."]]}
+]},
+{"id": "5", "h": "Diálogo", "b": [
+{"t": "note", "x": "Una conversación con lo visto en esta lección. Escúchala entera y luego frase a frase."},
+{"t": "dialog", "lines": [["A", "你在哪儿？", "Nǐ zài nǎr?", "¿Dónde estás?"], ["B", "我在学校。你呢？", "Wǒ zài xuéxiào. Nǐ ne?", "Estoy en la escuela. ¿Y tú?"], ["A", "我在公园。老师在学校吗？", "Wǒ zài gōngyuán. Lǎoshī zài xuéxiào ma?", "Estoy en el parque. ¿El profesor está en la escuela?"], ["B", "不在，老师在家。", "Bú zài, lǎoshī zài jiā.", "No está, el profesor está en casa."], ["A", "银行在哪儿？", "Yínháng zài nǎr?", "¿Dónde está el banco?"], ["B", "银行在那儿。", "Yínháng zài nàr.", "El banco está allí."]]}
+]}
+],
+"practice": [
+{"k": "build", "from": "Estoy en casa.", "to": "我在家。", "reading": "Wǒ zài jiā.", "tiles": [["我", "wǒ"], ["在", "zài"], ["家", "jiā"]], "extra": [["是", "shì"]]},
+{"k": "build", "from": "¿Dónde está el baño?", "to": "厕所在哪儿？", "reading": "Cèsuǒ zài nǎr?", "tiles": [["厕所", "cèsuǒ"], ["在", "zài"], ["哪儿", "nǎr"]], "extra": [["吗", "ma"]]},
+{"k": "build", "from": "El baño está allí.", "to": "厕所在那儿。", "reading": "Cèsuǒ zài nàr.", "tiles": [["厕所", "cèsuǒ"], ["在", "zài"], ["那儿", "nàr"]], "extra": [["这儿", "zhèr"]]},
+{"k": "pick", "q": "«Estoy en la escuela»", "opts": [["我在学校。", "Wǒ zài xuéxiào."], ["我是学校。", "Wǒ shì xuéxiào."], ["学校我在。", "Xuéxiào wǒ zài."]], "why": "在 es estar en un sitio; 是 es ser."},
+{"k": "pick", "q": "«No estoy en casa»", "opts": [["我不在家。", "Wǒ bú zài jiā."], ["我在不家。", "Wǒ zài bù jiā."], ["不我在家。", "Bù wǒ zài jiā."]], "why": "不 va justo delante de 在."},
+{"k": "pick", "q": "«¿Dónde está el banco?»", "opts": [["银行在哪儿？", "Yínháng zài nǎr?"], ["银行在哪儿吗？", "Yínháng zài nǎr ma?"], ["哪儿银行在？", "Nǎr yínháng zài?"]], "why": "哪儿 va en el sitio de la respuesta y no lleva 吗."},
+{"k": "pick", "q": "不在 se pronuncia…", "say": "不在", "opts": ["bú zài", "bù zài", "bǔ zài"], "why": "在 es 4.º tono, así que 不 pasa a bú."},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "你在哪儿？", "opts": ["¿Dónde estás?", "¿Adónde vas?", "¿Dónde está el baño?", "¿De qué país eres?"]},
+{"k": "pick", "q": "¿Qué significa?", "say": "那儿", "opts": ["allí", "aquí", "dónde", "casa"]},
+{"k": "pick", "q": "¿Qué lugar oyes?", "say": "图书馆", "opts": ["biblioteca", "banco", "hospital", "cine"]},
+{"k": "pick", "q": "¿Qué lugar oyes?", "say": "电影院", "opts": ["cine", "biblioteca", "aeropuerto", "banco"]},
+{"k": "pick", "q": "¿Qué lugar oyes?", "say": "超市", "opts": ["supermercado", "tienda", "escuela", "empresa"]},
+{"k": "pick", "q": "¿Qué lugar oyes?", "say": "医院", "opts": ["hospital", "escuela", "banco", "parque"]}
+]
+}

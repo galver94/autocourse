@@ -1,0 +1,105 @@
+{
+"id": "tu-usted", "key": ["tú · usted", "", "你 · 您"], "title": "tú 和 usted",
+"sum": "两种“你”和两种“你们”：tú、usted、vosotros、ustedes。动词怎么跟着变，什么时候用哪一个，还有 señor、señora 这些称呼。",
+"say": {"Sr. → señor": "señor", "Sra. → señora": "señora", "D. → don": "don", "D.ª → doña": "doña", "Ud. → usted": "usted", "El Sr. García es profesor.": "El señor García es profesor.", "La Sra. Wang es china.": "La señora Wang es china.", "¿Cómo se llama Ud.?": "¿Cómo se llama usted?"},
+"requires": ["ser-pronombres", "presentarse"],
+"audio": true,
+"secs": [
+{"id": "1", "h": "两种“你”：tú 和 usted", "b": [
+{"t": "note", "x": "中文有“你”和“您”，西班牙语也有两个：**tú** 对熟悉的人说，**usted** 对要尊敬的人、不熟悉的人说。"},
+{"t": "note", "x": "不同的地方在动词。中文只换一个字，动词不变：“你是”“您是”。西班牙语的 **usted** 要用 él、ella 的动词形式：tú **eres**，usted **es**。"},
+{"t": "ex", "items": [["Tú eres profesor.", "", "你是老师。"], ["Usted es profesor.", "", "您是老师。"], ["¿Eres español?", "", "你是西班牙人吗？"], ["¿Es usted español?", "", "您是西班牙人吗？"]]},
+{"t": "wrong", "good": ["Usted es profesor.", "", "您是老师。"], "bad": ["Usted eres profesor.", "usted 用 es，不用 eres"]}
+]},
+{"id": "2", "h": "两种“你们”：vosotros 和 ustedes", "b": [
+{"t": "note", "x": "对几个人说话，也分两种。对几个熟人说 **vosotros**，都是女的说 **vosotras**，动词用 **sois**。对几位要尊敬的人说 **ustedes**，动词用 **son**，和 ellos 的形式一样。"},
+{"t": "vocab", "items": [["tú", "", "你（对一个熟人）"], ["usted", "", "您（对一个要尊敬的人）"], ["vosotros / vosotras", "", "你们（对几个熟人）"], ["ustedes", "", "您几位（对几位要尊敬的人）"]]},
+{"t": "note", "x": "比较下面的句子：人一样多，关系不同，代词和动词就都不同。"},
+{"t": "ex", "items": [["Vosotros sois estudiantes.", "", "你们是学生。"], ["Ustedes son estudiantes.", "", "您几位是学生。"], ["¿Sois españoles?", "", "你们是西班牙人吗？"], ["¿Son ustedes españoles?", "", "您几位是西班牙人吗？"]]},
+{"t": "wrong", "good": ["Ustedes son estudiantes.", "", "您几位是学生。"], "bad": ["Ustedes sois estudiantes.", "ustedes 用 son，不用 sois"]}
+]},
+{"id": "3", "h": "llamarse 也跟着变", "b": [
+{"t": "note", "x": "别的动词也一样：usted 借用 él、ella 的形式，ustedes 借用 ellos、ellas 的形式。llamarse 前面的小词也跟着换成 **se**。"},
+{"t": "ex", "items": [["¿Cómo te llamas?", "", "你叫什么名字？"], ["¿Cómo se llama usted?", "", "您叫什么名字？"], ["¿Cómo os llamáis?", "", "你们叫什么名字？"], ["¿Cómo se llaman ustedes?", "", "您几位叫什么名字？"]]},
+{"t": "wrong", "good": ["¿Cómo se llama usted?", "", "您叫什么名字？"], "bad": ["¿Cómo te llamas usted?", "usted 要用 se llama"]},
+{"t": "note", "x": "tú 一般不说出来，**usted** 和 **ustedes** 却常常说出来：一是更客气，二是 es、son、se llama 也可以指“他、他们”，说出来才清楚。在问句里，usted 放在动词后面。反问对方的时候，对熟人用 ¿y tú? 来问，对要尊敬的人用 **¿y usted?** 来问。"},
+{"t": "ex", "items": [["Me llamo Luis, ¿y tú?", "", "我叫 Luis，你呢？"], ["Me llamo Luis García, ¿y usted?", "", "我叫 Luis García，您呢？"], ["Somos estudiantes, ¿y ustedes?", "", "我们是学生，您几位呢？"]]}
+]},
+{"id": "4", "h": "什么时候用哪一个", "b": [
+{"t": "note", "x": "**tú** 和 **vosotros** 用在亲近、平等的关系里：家人、朋友、同学、同事，还有对孩子和年轻人。"},
+{"t": "note", "x": "**usted** 和 **ustedes** 表示尊敬，或者表示关系不近：对不认识的人，特别是年纪比你大的；对地位比你高的人；在正式的场合。拿不准的时候，对年长的陌生人先用 usted。"},
+{"t": "note", "x": "同一个问题，问朋友和问一位不认识的长辈，说法不一样。问候也跟着变：对朋友说 hola，对长辈说 buenos días 更合适。"},
+{"t": "ex", "items": [["Hola, Luis, ¿eres profesor?", "", "你好，Luis，你是老师吗？"], ["Buenos días, ¿es usted profesor?", "", "早上好，您是老师吗？"], ["Hola, ¿sois estudiantes?", "", "你好，你们是学生吗？"], ["Buenas tardes, ¿son ustedes estudiantes?", "", "下午好，您几位是学生吗？"]]},
+{"t": "warn", "x": "各地的习惯不一样。拉丁美洲、西班牙南部的一些地方和加那利群岛不用 vosotros：对几个人说话，不管熟不熟，都用 **ustedes**。在拉丁美洲，对不认识的人、地位或年纪不同的人，更习惯用 usted。拉丁美洲有些地方，比如阿根廷，还用 **vos** 代替 tú，ser 的形式是 **vos sos**。"}
+]},
+{"id": "5", "h": "称呼：señor、señora、don、doña", "b": [
+{"t": "note", "x": "用 usted 的时候，常常用称呼加上**姓**来叫人。称呼放在姓的**前面**，和中文的“王先生”顺序相反。**señores** 是复数，可以指几位先生，也可以指夫妇两人。"},
+{"t": "vocab", "items": [["señor", "", "先生"], ["señora", "", "女士、太太"], ["señores", "", "先生们；夫妇"]]},
+{"t": "note", "x": "直接叫对方的时候，称呼前面不加别的词："},
+{"t": "ex", "items": [["Buenos días, señor García.", "", "早上好，García 先生。"], ["Buenas tardes, señora Wang.", "", "下午好，Wang 女士。"], ["Adiós, señora Wang.", "", "再见，Wang 女士。"]]},
+{"t": "note", "x": "**说到**某位先生、女士，而不是对他本人说话，称呼前面要加冠词：男的加 **el**，女的加 **la**，夫妇加 **los**。问对方“您是不是某某先生”，也要加。"},
+{"t": "ex", "items": [["El señor García es profesor.", "", "García 先生是老师。"], ["La señora Wang es china.", "", "Wang 女士是中国人。"], ["Los señores García son españoles.", "", "García 夫妇是西班牙人。"], ["¿Es usted la señora Wang?", "", "您是 Wang 女士吗？"], ["¿El señor García, por favor?", "", "请问，García 先生在吗？"]]},
+{"t": "wrong", "good": ["Buenos días, señor García.", "", "早上好，García 先生。"], "bad": ["Buenos días, el señor García.", "直接叫对方，不加 el"]},
+{"t": "wrong", "good": ["El señor García es profesor.", "", "García 先生是老师。"], "bad": ["Señor García es profesor.", "说到某位先生，前面要加 el"]},
+{"t": "note", "x": "el、la 是跟着 señor、señora 来的。名字和姓自己前面**不加** el、la："},
+{"t": "ex", "items": [["Luis es profesor.", "", "Luis 是老师。"], ["Ana Wang es china.", "", "Ana Wang 是中国人。"]]},
+{"t": "wrong", "good": ["Luis es profesor.", "", "Luis 是老师。"], "bad": ["El Luis es profesor.", "名字前面不加 el"]},
+{"t": "note", "x": "还有一对更尊敬的称呼，加在**名字**前面，不加在姓前面：男的用 **don**，女的用 **doña**。"},
+{"t": "vocab", "items": [["don", "", "先生（加在名字前面）"], ["doña", "", "女士（加在名字前面）"]]},
+{"t": "note", "x": "don、doña 后面是名字，señor、señora 后面是姓："},
+{"t": "ex", "items": [["Buenos días, don Luis.", "", "早上好，Luis 先生。"], ["Adiós, doña Ana.", "", "再见，Ana 女士。"]]},
+{"t": "wrong", "good": ["don Luis", "", "Luis 先生"], "bad": ["don García", "don 加名字，不加姓"]},
+{"t": "note", "x": "各地的习惯不完全一样：在厄瓜多尔和哥伦比亚，don、doña 后面也可以加姓；在多米尼加，还有 **su merced** 这个称呼。"}
+]},
+{"id": "6", "h": "写法：小写和缩写", "b": [
+{"t": "note", "x": "**usted、señor、señora、don、doña** 写在句子中间的时候，第一个字母**小写**。"},
+{"t": "ex", "items": [["Perdón, ¿cómo se llama usted?", "", "对不起，您叫什么名字？"], ["Buenas noches, señor García.", "", "晚上好，García 先生。"]]},
+{"t": "note", "x": "这些称呼常常写成缩写。缩写后面有一个**句点**，第一个字母要**大写**，虽然完整的词是小写的。"},
+{"t": "ex", "items": [["Sr. → señor", "", "先生"], ["Sra. → señora", "", "女士、太太"], ["D. → don", "", "先生（加在名字前面）"], ["D.ª → doña", "", "女士（加在名字前面）"], ["Ud. → usted", "", "您"]]},
+{"t": "note", "x": "缩写只是写法，读的时候要读出完整的词。señora 还可以缩写成 **Sr.ª**，usted 还有另一个缩写 **Vd.**，看到了要认识。"},
+{"t": "ex", "items": [["El Sr. García es profesor.", "", "García 先生是老师。"], ["La Sra. Wang es china.", "", "Wang 女士是中国人。"], ["¿Cómo se llama Ud.?", "", "您叫什么名字？"]]},
+{"t": "wrong", "good": ["El Sr. García es profesor.", "", "García 先生是老师。"], "bad": ["El sr García es profesor.", "缩写要大写，后面要有句点"]},
+{"t": "note", "x": "别的缩写也用句点：**tfno.**（teléfono，电话）、**ej.**（ejemplo，例子）、**pág.**（página，页）。少数用斜线，像 **c/**（calle，街）。这些词本来是小写的，缩写也小写；只有称呼的缩写一定大写。"}
+]},
+{"id": "7", "h": "客气话：por favor", "b": [
+{"t": "note", "x": "不管用 tú 还是 usted，问别人问题、请别人帮忙的时候，加上 **por favor**（请）都更客气。它可以放在句子的开头，也可以放在最后，用逗号隔开。"},
+{"t": "ex", "items": [["Por favor, ¿cómo se llama usted?", "", "请问，您叫什么名字？"], ["¿Cómo te llamas, por favor?", "", "请问，你叫什么名字？"]]}
+]},
+{"id": "8", "h": "对话", "b": [
+{"t": "note", "x": "用这一课学过的内容组成的一段对话。先整段听一遍，再一句一句听。"},
+{"t": "dialog", "lines": [["A", "Buenos días. ¿Es usted la señora Wang?", "", "早上好。您是 Wang 女士吗？"], ["B", "Sí, soy yo. ¿Y usted? ¿Cómo se llama?", "", "是的，是我。您呢？您叫什么名字？"], ["A", "Me llamo Luis García. Encantado.", "", "我叫 Luis García。幸会。"], ["B", "Encantada, señor García. ¿Es usted profesor?", "", "幸会，García 先生。您是老师吗？"], ["A", "Sí, soy profesor. ¿Y usted?", "", "是的，我是老师。您呢？"], ["B", "Yo soy estudiante.", "", "我是学生。"], ["A", "Adiós, señora Wang. Hasta el lunes.", "", "再见，Wang 女士。星期一见。"], ["B", "Hasta el lunes, señor García.", "", "星期一见，García 先生。"]]}
+]}
+],
+"practice": [
+{"k": "pick", "say": "¿Eres Ana?", "q": "说话的人用的是哪一种“你”？", "opts": ["tú", "usted", "vosotros", "ustedes"], "why": "eres 是 tú 的形式。"},
+{"k": "pick", "say": "¿Es usted el señor García?", "q": "这句话是对谁说的？", "opts": ["一位要尊敬的人", "一个朋友", "几个朋友", "几位要尊敬的人"], "why": "es usted 是“您”的说法。"},
+{"k": "pick", "say": "¿Cómo os llamáis?", "q": "这句话是对谁说的？", "opts": ["几个熟人", "一位长辈", "一个朋友", "几位长辈"], "why": "os llamáis 是 vosotros 的形式。"},
+{"k": "pick", "say": "¿Son ustedes estudiantes?", "q": "说话的人用的是哪一种“你们”？", "opts": ["ustedes", "vosotros"], "why": "son ustedes 是对几位要尊敬的人说的。"},
+{"k": "pick", "q": "对好朋友说“你是学生吗？”，用哪一句？", "opts": ["¿Eres estudiante?", "¿Es usted estudiante?", "¿Son ustedes estudiantes?"], "why": "对熟人用 tú，动词是 eres。"},
+{"k": "pick", "q": "对一位不认识的老先生说“您是老师吗？”，用哪一句？", "opts": ["¿Es usted profesor?", "¿Eres profesor?", "¿Sois profesores?"], "why": "对年长的陌生人用 usted，动词是 es。"},
+{"k": "pick", "q": "在西班牙，对几个同学说“你们是学生吗？”，用哪一句？", "opts": ["¿Sois estudiantes?", "¿Son ustedes estudiantes?", "¿Eres estudiante?"], "why": "对几个熟人，在西班牙用 vosotros 的形式 sois。"},
+{"k": "pick", "q": "对两位年长的客人说“您几位是西班牙人吗？”，用哪一句？", "opts": ["¿Son ustedes españoles?", "¿Sois españoles?", "¿Es usted español?"], "why": "对几位要尊敬的人用 ustedes，动词是 son。"},
+{"k": "pick", "q": "“Usted ___ profesora.” 填哪一个？", "opts": ["es", "eres", "sois"], "why": "usted 用 él、ella 的形式。"},
+{"k": "pick", "q": "“Ustedes ___ profesores.” 填哪一个？", "opts": ["son", "sois", "es"], "why": "ustedes 用 ellos、ellas 的形式。"},
+{"k": "pick", "q": "“¿Cómo ___ usted?” 填哪一个？", "opts": ["se llama", "te llamas", "os llamáis"], "why": "usted 用 se llama。"},
+{"k": "pick", "q": "“¿Cómo ___ ustedes?” 填哪一个？", "opts": ["se llaman", "os llamáis", "se llama"], "why": "ustedes 用 se llaman。"},
+{"k": "pick", "q": "你对老师说了自己的名字，想反过来问他。说什么？", "opts": ["¿Y usted?", "¿Y tú?", "¿Y vosotros?"], "why": "¿y usted? 是对要尊敬的人说的，¿y tú? 是对熟人说的。"},
+{"k": "pick", "q": "在墨西哥，对几个好朋友说“你们”，用哪一个？", "opts": ["ustedes", "vosotros"], "why": "拉丁美洲不用 vosotros，对谁都用 ustedes。"},
+{"k": "pick", "q": "“García 先生”怎么说？", "opts": ["señor García", "García señor", "don García"], "why": "称呼放在姓的前面；don 加名字，不加姓。"},
+{"k": "pick", "q": "当面跟 Wang 女士打招呼，怎么说？", "opts": ["Buenos días, señora Wang.", "Buenos días, la señora Wang."], "why": "直接叫对方，不加冠词 la。"},
+{"k": "pick", "q": "“García 先生是老师。”怎么说？", "opts": ["El señor García es profesor.", "Señor García es profesor.", "El señor García eres profesor."], "why": "说到某位先生，前面加 el；动词用 es。"},
+{"k": "pick", "q": "don 后面加什么？", "opts": ["名字：don Luis", "姓：don García"], "why": "don、doña 加名字，señor、señora 加姓。"},
+{"k": "pick", "q": "“Sra.” 是哪个词的缩写？", "opts": ["señora", "señor", "usted", "doña"], "why": "Sr. 是 señor，Sra. 是 señora。"},
+{"k": "pick", "q": "usted 的缩写是哪一个？", "opts": ["Ud.", "Sr.", "D."], "why": "Ud. 是 usted，Sr. 是 señor，D. 是 don。"},
+{"k": "pick", "q": "哪一个写得对？", "opts": ["Buenos días, Sr. García.", "Buenos días, sr. García.", "Buenos días, Sr García."], "why": "称呼的缩写要大写，后面要有句点。"},
+{"k": "pick", "q": "哪一个写得对？", "opts": ["¿Cómo se llama usted?", "¿Cómo se llama Usted?"], "why": "usted 写完整的时候小写。"},
+{"k": "pick", "q": "“Luis 是老师。”怎么说？", "opts": ["Luis es profesor.", "El Luis es profesor."], "why": "名字前面不加 el；前面有 señor 才加。"},
+{"k": "build", "from": "您是 Wang 女士吗？", "to": "¿Es usted la señora Wang?", "tiles": ["Es", "usted", "la", "señora", "Wang"], "extra": ["Eres", "el"]},
+{"k": "build", "from": "您几位是学生吗？", "to": "¿Son ustedes estudiantes?", "tiles": ["Son", "ustedes", "estudiantes"], "extra": ["Sois", "estudiante"]},
+{"k": "build", "from": "早上好，García 先生。", "to": "Buenos días, señor García.", "tiles": ["Buenos", "días,", "señor", "García"], "extra": ["el", "Buenas"]},
+{"k": "build", "from": "García 先生是老师。", "to": "El señor García es profesor.", "tiles": ["El", "señor", "García", "es", "profesor"], "extra": ["eres", "usted"]},
+{"k": "build", "from": "对不起，您叫什么名字？", "to": "Perdón, ¿cómo se llama usted?", "tiles": ["Perdón,", "¿cómo", "se", "llama", "usted"], "extra": ["te", "llamas"]},
+{"k": "build", "from": "我们是学生，您几位呢？", "to": "Somos estudiantes, ¿y ustedes?", "tiles": ["Somos", "estudiantes,", "¿y", "ustedes"], "extra": ["Sois", "usted"]},
+{"k": "build", "from": "你们是学生，您几位是老师。", "to": "Vosotros sois estudiantes y ustedes son profesores.", "tiles": ["Vosotros", "sois", "estudiantes", "y", "ustedes", "son", "profesores"], "extra": ["somos", "profesor"]}
+]
+}

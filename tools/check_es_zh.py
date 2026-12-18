@@ -61,8 +61,8 @@ def check_pair(where, es, zh):
 def main():
     read = lambda path: json.loads(path.read_text(encoding="utf-8"))
     course = read(ROOT / "courses" / "espanol" / "course.json")
-    order = [i for unit in course["units"] for i in unit["concepts"]]
-    files = {p.stem: p for p in SET.glob("concepts/*.json")}
+    order = [i for unit in course["units"] for i in unit["lessons"]]
+    files = {p.stem: p for p in SET.glob("lessons/*.json")}
     lessons = [read(files[i]) for i in order if i in files] + [read(p) for i, p in sorted(files.items()) if i not in order]
     meanings = defaultdict(set)  # sentence -> meanings seen anywhere
 

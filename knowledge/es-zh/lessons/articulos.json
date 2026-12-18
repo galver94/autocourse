@@ -1,0 +1,100 @@
+{
+"id": "articulos", "key": ["el · un", "", "定冠词 · 不定冠词"], "title": "冠词",
+"sum": "el、la 和 un、una 有什么区别，什么时候合成 al 和 del，什么时候不用冠词，哪些词不能和冠词一起用。",
+"requires": ["genero", "plural"],
+"audio": true,
+"secs": [
+{"id": "1", "h": "两种冠词", "b": [
+{"t": "note", "x": "中文没有冠词。西班牙语的名词前面常常要加一个小词，叫**冠词**，它要和名词的性别、单复数一致。"},
+{"t": "note", "x": "**定冠词**（el、la、los、las）指说话的人和听话的人都知道的那个东西，像“这个、那个”。**不定冠词**（un、una、unos、unas）指第一次提到的、不确定的一个，像“一个、某个”。"}
+]},
+{"id": "2", "h": "定冠词：el、la、los、las", "b": [
+{"t": "note", "x": "定冠词有四个形式。用哪一个，要看后面的名词是阳性还是阴性，是单数还是复数。"},
+{"t": "vocab", "items": [["el", "", "阳性单数"], ["la", "", "阴性单数"], ["los", "", "阳性复数"], ["las", "", "阴性复数"]]},
+{"t": "note", "x": "下面每句话里带定冠词的名词，都是听的人已经知道的那一个、那一些："},
+{"t": "ex", "items": [["La casa es grande.", "", "那座房子很大。"], ["El café está caliente.", "", "咖啡是热的。"], ["Los niños están en el parque.", "", "孩子们在公园里。"], ["Las flores son bonitas.", "", "那些花很漂亮。"]]}
+]},
+{"id": "3", "h": "不定冠词：un、una、unos、unas", "b": [
+{"t": "note", "x": "不定冠词也有四个形式，同样跟着名词的性别和单复数变。单数的意思是“一个”，复数的意思是“一些”。"},
+{"t": "vocab", "items": [["un", "", "阳性单数：一个"], ["una", "", "阴性单数：一个"], ["unos", "", "阳性复数：一些"], ["unas", "", "阴性复数：一些"]]},
+{"t": "note", "x": "第一次提到一样东西，听的人还不知道是哪一个，就用不定冠词："},
+{"t": "ex", "items": [["Tengo un libro.", "", "我有一本书。"], ["Hay una farmacia cerca.", "", "附近有一家药店。"], ["Tengo unos amigos en China.", "", "我在中国有一些朋友。"], ["Compro unas flores.", "", "我买一些花。"]]},
+{"t": "note", "x": "第一次提到用 **un / una**，再提到同一个东西就用 **el / la**。"},
+{"t": "ex", "items": [["Tengo un perro. El perro se llama Coco.", "", "我有一只狗。这只狗叫 Coco。"]]}
+]},
+{"id": "4", "h": "al 和 del", "b": [
+{"t": "note", "x": "介词 **a**（到）和 **de**（……的、从）碰到 **el**，要合成一个词：**a + el = al**，**de + el = del**。碰到 la、los、las 不合并。"},
+{"t": "ex", "items": [["Voy al parque.", "", "我去公园。"], ["Voy a la playa.", "", "我去海滩。"], ["El libro del profesor.", "", "（男）老师的书。"], ["La casa de la profesora.", "", "（女）老师的房子。"]]},
+{"t": "wrong", "good": ["Voy al cine.", "", "我去电影院。"], "bad": ["Voy a el cine.", "a + el 一定要合成 al"]}
+]},
+{"id": "5", "h": "不用冠词的时候", "b": [
+{"t": "note", "x": "说职业、身份，或者说数量不确定的东西，常常不加冠词。"},
+{"t": "ex", "items": [["Soy profesora.", "", "我是老师。"], ["Bebo agua.", "", "我喝水。"], ["Hay árboles.", "", "有树。"], ["No tengo dinero.", "", "我没有钱。"]]},
+{"t": "wrong", "good": ["Soy estudiante.", "", "我是学生。"], "bad": ["Soy una estudiante.", "说职业、身份，一般不加 un / una"]},
+{"t": "note", "x": "人的名字前面不加冠词。国家的名字前面不加 un、una。"},
+{"t": "ex", "items": [["Ana es estudiante.", "", "Ana 是学生。"], ["España es grande.", "", "西班牙很大。"]]},
+{"t": "wrong", "good": ["Ana es estudiante.", "", "Ana 是学生。"], "bad": ["La Ana es estudiante.", "人名前面不加冠词"]},
+{"t": "note", "x": "动词 **saber**（会、懂）后面说语言，语言的名字前面不加冠词。"},
+{"t": "ex", "items": [["Luis sabe inglés.", "", "Luis 会英语。"]]},
+{"t": "wrong", "good": ["Luis sabe inglés.", "", "Luis 会英语。"], "bad": ["Luis sabe el inglés.", "saber 后面的语言不加冠词"]}
+]},
+{"id": "6", "h": "hay 和 está 后面", "b": [
+{"t": "note", "x": "**hay**（有）用来告诉别人有一样东西，这是第一次提到。所以它后面用 un、una，数量不确定的东西不加冠词，**不用** el、la。"},
+{"t": "ex", "items": [["Hay un parque cerca.", "", "附近有一个公园。"], ["Hay una mesa.", "", "有一张桌子。"], ["Hay árboles en el parque.", "", "公园里有树。"], ["No hay leche.", "", "没有牛奶。"]]},
+{"t": "wrong", "good": ["Hay una mesa.", "", "有一张桌子。"], "bad": ["Hay la mesa.", "hay 后面不用 el、la"]},
+{"t": "note", "x": "说一样已经知道的东西在哪里，用 **está**（在）。这时候名词前面用 el、la。"},
+{"t": "ex", "items": [["La farmacia está cerca.", "", "那家药店在附近。"], ["El perro está en el parque.", "", "那只狗在公园里。"]]}
+]},
+{"id": "7", "h": "me gusta 后面要有定冠词", "b": [
+{"t": "note", "x": "说“我喜欢……”，用 **me gusta**。喜欢的是这一类东西，中文什么词都不加，西班牙语却**一定要加定冠词**。"},
+{"t": "ex", "items": [["Me gusta el café.", "", "我喜欢咖啡。"], ["Me gusta la playa.", "", "我喜欢海滩。"]]},
+{"t": "wrong", "good": ["Me gusta el café.", "", "我喜欢咖啡。"], "bad": ["Me gusta café.", "me gusta 后面的名词要加 el 或者 la"]}
+]},
+{"id": "8", "h": "冠词和别的小词", "b": [
+{"t": "note", "x": "冠词总是放在名词这一组词的**最前面**。**otro**（另一个）可以跟在定冠词后面，但是它前面不能加 un、una。"},
+{"t": "ex", "items": [["la otra chica", "", "另外那个女孩"], ["otro libro", "", "另一本书"], ["otra casa", "", "另一座房子"]]},
+{"t": "wrong", "good": ["la otra chica", "", "另外那个女孩"], "bad": ["otra la chica", "冠词放在最前面"]},
+{"t": "wrong", "good": ["otro amigo", "", "另一个朋友"], "bad": ["un otro amigo", "otro 前面不加 un"]},
+{"t": "note", "x": "名词前面已经有 **mi**（我的）、**este**（这个）这样的词，就不再加冠词。"},
+{"t": "ex", "items": [["mi hermana", "", "我的姐妹"], ["este libro", "", "这本书"], ["este amigo", "", "这个朋友"]]},
+{"t": "wrong", "good": ["mi hermana", "", "我的姐妹"], "bad": ["la mi hermana", "有了 mi，就不加 la"]},
+{"t": "wrong", "good": ["este libro", "", "这本书"], "bad": ["el este libro", "有了 este，就不加 el"]},
+{"t": "wrong", "good": ["este amigo", "", "这个朋友"], "bad": ["este un amigo", "有了 este，就不加 un"]}
+]},
+{"id": "9", "h": "对话", "b": [
+{"t": "note", "x": "用这一课学过的内容组成的一段对话。先整段听一遍，再一句一句听。"},
+{"t": "dialog", "lines": [["A", "Hola, Ana. Tengo un perro.", "", "你好，Ana。我有一只狗。"], ["B", "¿Un perro? ¿Cómo se llama?", "", "一只狗？它叫什么名字？"], ["A", "Se llama Coco. El perro es grande.", "", "它叫 Coco。这只狗很大。"], ["B", "Hay un parque cerca.", "", "附近有一个公园。"], ["A", "Sí, voy al parque. ¿Y tú?", "", "是的，我去公园。你呢？"], ["B", "Yo voy a la playa.", "", "我去海滩。"], ["A", "Adiós, Ana. Hasta mañana.", "", "再见，Ana。明天见。"], ["B", "Hasta mañana, Luis.", "", "明天见，Luis。"]]}
+]}
+],
+"practice": [
+{"k": "pick", "q": "“___ casa es grande.”（那座房子很大。）", "opts": ["La", "El", "Las"], "why": "casa 是阴性单数，用 la。"},
+{"k": "pick", "q": "“Tengo ___ libro.”（我有一本书。）", "opts": ["un", "una", "unos"], "why": "libro 是阳性单数，第一次提到，用 un。"},
+{"k": "pick", "q": "“Voy ___ parque.”（我去公园。）", "opts": ["al", "a el", "a la"], "why": "a + el 合成 al。"},
+{"k": "pick", "q": "“El libro ___ profesor.”（老师的书。）", "opts": ["del", "de el", "de la"], "why": "de + el 合成 del。"},
+{"k": "pick", "q": "“Voy ___ playa.”（我去海滩。）", "opts": ["a la", "al", "a el"], "why": "playa 是阴性，a 和 la 不合并。"},
+{"k": "pick", "q": "“我是学生。”怎么说？", "opts": ["Soy estudiante.", "Soy un estudiante.", "Soy el estudiante."], "why": "说职业、身份，一般不加冠词。"},
+{"k": "pick", "q": "“___ flores son bonitas.”（那些花很漂亮。）", "opts": ["Las", "Los", "La"], "why": "flores 是阴性复数，用 las。"},
+{"k": "pick", "q": "“Compro ___ flores.”（我买一些花。）", "opts": ["unas", "unos", "una"], "why": "flores 是阴性复数，“一些”用 unas。"},
+{"k": "pick", "say": "una farmacia", "q": "你听到的是什么意思？", "opts": ["一家药店", "那家药店", "一些药店"]},
+{"k": "pick", "say": "unos amigos", "q": "你听到的是什么意思？", "opts": ["一些朋友", "那些朋友", "一个朋友"]},
+{"k": "pick", "say": "Voy a la playa.", "q": "你听到的是什么意思？", "opts": ["我去海滩。", "我去公园。", "我去电影院。"]},
+{"k": "pick", "q": "“Tengo un perro. ___ perro se llama Coco.” 填哪一个？", "opts": ["El", "Un", "La"], "why": "再提到同一只狗，用 el。"},
+{"k": "pick", "q": "“Ana 是学生。”怎么说？", "opts": ["Ana es estudiante.", "La Ana es estudiante.", "Una Ana es estudiante."], "why": "人名前面不加冠词。"},
+{"k": "pick", "q": "“附近有一家药店。”怎么说？", "opts": ["Hay una farmacia cerca.", "Hay la farmacia cerca."], "why": "hay 后面用 un、una，不用 el、la。"},
+{"k": "pick", "q": "“没有牛奶。”怎么说？", "opts": ["No hay leche.", "No hay la leche."], "why": "数量不确定的东西，hay 后面不加冠词。"},
+{"k": "pick", "q": "“La farmacia ___ cerca.”（那家药店在附近。）", "opts": ["está", "hay"], "why": "说已经知道的东西在哪里，用 está。"},
+{"k": "pick", "q": "“我喜欢咖啡。”怎么说？", "opts": ["Me gusta el café.", "Me gusta café.", "Me gusta la café."], "why": "me gusta 后面的名词要加定冠词；café 是阳性，用 el。"},
+{"k": "pick", "q": "“另一个朋友”怎么说？", "opts": ["otro amigo", "un otro amigo", "otro un amigo"], "why": "otro 前面不加 un。"},
+{"k": "pick", "q": "“我的姐妹”怎么说？", "opts": ["mi hermana", "la mi hermana", "mi la hermana"], "why": "有了 mi，就不再加冠词。"},
+{"k": "pick", "q": "“这本书”怎么说？", "opts": ["este libro", "el este libro", "este el libro"], "why": "有了 este，就不再加冠词。"},
+{"k": "pick", "q": "“Luis 会英语。”怎么说？", "opts": ["Luis sabe inglés.", "Luis sabe el inglés."], "why": "saber 后面的语言不加冠词。"},
+{"k": "build", "from": "我有一只狗。", "to": "Tengo un perro.", "tiles": ["Tengo", "un", "perro"], "extra": ["una", "el"]},
+{"k": "build", "from": "我去电影院。", "to": "Voy al cine.", "tiles": ["Voy", "al", "cine"], "extra": ["a", "el"]},
+{"k": "build", "from": "孩子们在公园里。", "to": "Los niños están en el parque.", "tiles": ["Los", "niños", "están", "en", "el", "parque"], "extra": ["las", "un"]},
+{"k": "build", "from": "这只狗叫 Coco。", "to": "El perro se llama Coco.", "tiles": ["El", "perro", "se", "llama", "Coco"], "extra": ["Un", "la"]},
+{"k": "build", "from": "附近有一家药店。", "to": "Hay una farmacia cerca.", "tiles": ["Hay", "una", "farmacia", "cerca"], "extra": ["la", "un"]},
+{"k": "build", "from": "我喜欢海滩。", "to": "Me gusta la playa.", "tiles": ["Me", "gusta", "la", "playa"], "extra": ["el", "una"]},
+{"k": "build", "from": "那只狗在公园里。", "to": "El perro está en el parque.", "tiles": ["El", "perro", "está", "en", "el", "parque"], "extra": ["un", "hay"]},
+{"k": "build", "from": "（女）老师的房子很大。", "to": "La casa de la profesora es grande.", "tiles": ["La", "casa", "de", "la", "profesora", "es", "grande"], "extra": ["del", "el"]}
+]
+}

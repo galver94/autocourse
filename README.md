@@ -2,9 +2,9 @@
 
 Living courses that learners and their AI assistants write and improve together.
 
-- `knowledge/` what there is to learn: one file per concept.
+- `knowledge/` what there is to learn: one file per lesson.
 - `pieces/` how it is shown: one engine and the catalogue of its pieces.
-- `courses/` one folder per course: the concepts one learner follows, in order.
+- `courses/` one folder per course: the lessons one learner follows, in order.
 
 Courses today
 

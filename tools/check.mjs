@@ -48,32 +48,34 @@ for (const set of folders('knowledge')) {
   if (!['cjk', 'latin'].includes(info.script)) bad(at, '"script" is "cjk" or "latin"');
   if (!['pinyin', 'plain'].includes(info.reading)) bad(at, '"reading" is "pinyin" or "plain"');
   if (!INTERFACE.includes(info.explained_in)) bad(at, `the engine has its texts in ${INTERFACE.join(' and ')} only: add "${info.explained_in}" to STR in pieces/engine.js first`);
-  const concepts = {}, dir = `knowledge/${set}/concepts`;
+  const lessons = {}, dir = `knowledge/${set}/lessons`;
   let exercises = 0;
   for (const f of fs.existsSync(path.join(root, dir)) ? fs.readdirSync(path.join(root, dir)).sort() : []) {
     const file = `${dir}/${f}`, id = f.replace(/\.json$/, '');
     if (!f.endsWith('.json')) { bad(file, 'only .json files belong here'); continue; }
     const c = read(file);
     if (!c) continue;
-    if (!ID.test(id)) bad(file, 'a concept id holds lowercase letters, digits and hyphens only');
+    if (!ID.test(id)) bad(file, 'a lesson id holds lowercase letters, digits and hyphens only');
     if (c.id !== id) bad(file, `"id" must be "${id}", the name of the file`);
     if (!item(c.key)) bad(file, '"key" is [text, reading, meaning]');
     if (!text(c.title) || !text(c.sum)) bad(file, '"title" and "sum" are needed');
-    if (c.requires !== undefined && !(Array.isArray(c.requires) && c.requires.every(text))) bad(file, '"requires" is a list of concept ids');
+    if (c.requires !== undefined && !(Array.isArray(c.requires) && c.requires.every(text))) bad(file, '"requires" is a list of lesson ids');
     if (c.audio && !fs.existsSync(path.join(root, `knowledge/${set}/audio/${id}.json`))) bad(file, `"audio": true but knowledge/${set}/audio/${id}.json is not there`);
     if (!(Array.isArray(c.secs) && c.secs.length)) bad(file, '"secs" needs one section or more');
     for (const [i, s] of (c.secs || []).entries()) {
       if (!text(s.h) || !Array.isArray(s.b)) { bad(file, `section ${i + 1} needs a heading "h" and blocks "b"`); continue; }
+      if (!text(s.id) || !ID.test(s.id)) bad(file, `section ${i + 1} needs an "id" of lowercase letters, digits and hyphens`);
+      else if (c.secs.findIndex(x => x.id === s.id) !== i) bad(file, `section id "${s.id}" is there twice`);
       for (const [j, b] of s.b.entries()) block(b, `${file} section ${i + 1} block ${j + 1}`, info.reading === 'pinyin');
     }
     if (!Array.isArray(c.practice)) bad(file, '"practice" is a list (it may be empty)');
     for (const [i, q] of (c.practice || []).entries()) exercise(q, `${file} exercise ${i + 1}`, info.reading === 'pinyin');
     exercises += (c.practice || []).length;
-    concepts[id] = c;
+    lessons[id] = c;
   }
-  for (const c of Object.values(concepts)) for (const r of c.requires || []) if (!concepts[r]) bad(`${dir}/${c.id}.json`, `requires "${r}", which is not in this set`);
-  sets[set] = concepts;
-  console.log(`knowledge/${set}: ${Object.keys(concepts).length} concepts, ${exercises} exercises`);
+  for (const c of Object.values(lessons)) for (const r of c.requires || []) if (!lessons[r]) bad(`${dir}/${c.id}.json`, `requires "${r}", which is not in this set`);
+  sets[set] = lessons;
+  console.log(`knowledge/${set}: ${Object.keys(lessons).length} lessons, ${exercises} exercises`);
 }
 
 const stores = {};
@@ -94,14 +96,14 @@ for (const course of folders('courses')) {
     if (!ID.test(u.id || '') || !text(u.title)) bad(file, 'every unit needs an "id" and a "title"');
     if (units.has(u.id)) bad(file, `unit "${u.id}" is there twice`);
     units.add(u.id);
-    if (!(Array.isArray(u.concepts) && u.concepts.length)) bad(file, `unit "${u.id}" needs one concept or more`);
-    for (const id of u.concepts || []) {
-      if (!known[id]) bad(file, `concept "${id}" is not in knowledge/${c.knowledge}/concepts`);
-      if (seen.has(id)) bad(file, `concept "${id}" is there twice`);
+    if (!(Array.isArray(u.lessons) && u.lessons.length)) bad(file, `unit "${u.id}" needs one lesson or more`);
+    for (const id of u.lessons || []) {
+      if (!known[id]) bad(file, `lesson "${id}" is not in knowledge/${c.knowledge}/lessons`);
+      if (seen.has(id)) bad(file, `lesson "${id}" is there twice`);
       seen.add(id);
     }
   }
-  console.log(`courses/${course}: ${units.size} units, ${seen.size} concepts from knowledge/${c.knowledge}`);
+  console.log(`courses/${course}: ${units.size} units, ${seen.size} lessons from knowledge/${c.knowledge}`);
 }
 
 if (problems.length) { console.error(`\n${problems.length} problem(s):\n` + problems.map(p => '  ' + p).join('\n')); process.exit(1); }

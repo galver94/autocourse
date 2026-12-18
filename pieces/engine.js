@@ -1,6 +1,6 @@
 /* AutoCourse engine: the page of every course.
    A course page loads this file and nothing else. It reads course.json beside the page (title, units and the
-   concepts each unit holds), then the knowledge set that course names (knowledge/<set>/set.json and one file per
+   lessons each unit holds), then the knowledge set that course names (knowledge/<set>/set.json and one file per
    concept), builds the page and runs it. The pieces it can draw are listed in pieces/README.md. */
 {
 const ROOT=new URL('..',document.currentScript.src).href;
@@ -41,16 +41,16 @@ zh:{lang:'zh-Hans',menu:'课程',menuAria:'课程目录',slow:'慢速',cardAria:
 
 const getJSON=async u=>{const r=await fetch(u);if(!r.ok)throw new Error(`${r.status} ${u}`);return r.json()};
 (async()=>{
-/* the course, its knowledge set and its concepts; a concept that cannot be read is left out and the rest still runs */
+/* the course, its knowledge set and its lessons; a lesson that cannot be read is left out and the rest still runs */
 let C,S,KB;
 try{
   C=await getJSON('course.json');
   KB=`${ROOT}knowledge/${C.knowledge}/`;
   S=await getJSON(KB+'set.json');
-  const ids=C.units.flatMap(u=>u.concepts);
-  const got=await Promise.all(ids.map(id=>getJSON(`${KB}concepts/${id}.json`).catch(e=>(console.warn('concept left out:',id,e),null))));
+  const ids=C.units.flatMap(u=>u.lessons);
+  const got=await Promise.all(ids.map(id=>getJSON(`${KB}lessons/${id}.json`).catch(e=>(console.warn('lesson left out:',id,e),null))));
   const by=Object.fromEntries(ids.map((id,i)=>[id,got[i]]));
-  C.units=C.units.map(u=>({id:u.id,title:u.title,lessons:u.concepts.map(id=>by[id]).filter(Boolean)})).filter(u=>u.lessons.length);
+  C.units=C.units.map(u=>({id:u.id,title:u.title,lessons:u.lessons.map(id=>by[id]).filter(Boolean)})).filter(u=>u.lessons.length);
   if(!C.units.length)throw new Error('no concept could be read');
 }catch(e){
   console.error(e);
@@ -110,13 +110,13 @@ const PY={};
 const vocabOf=l=>l.secs.flatMap(s=>s.b.filter(b=>b.t==='vocab').flatMap(b=>b.items));
 
 /* ELEMENTS AND THE LEARNER'S GRAPH
-   A lesson is a file; a concept is one of its sections; a word is an item of a word list. The relations are read from the lessons:
+   A lesson is a file; a concept is one of its sections, named <lesson id>/<section id>; a word is an item of a word list. The relations are read from the lessons:
    a lesson has concepts, a concept has words. The learner is one more element: for every word, concept and lesson the browser keeps
    how many answers were right and wrong in each skill. The skills: oir (listening), leer (reading), escribir (writing).
    hablar (speaking) is named and stays empty: no exercise can hear the learner yet.
    Kept under <store>-user: {v, skills:{skill:[right,wrong]}, words|concepts|lessons:{id:{skill:[right,wrong], t:last day}}}. */
 const WORDS=new Map();
-L.forEach(l=>{l.practice.forEach(q=>{q.l=l.id});l.secs.forEach((s,i)=>{s.cid=l.id+'/'+(s.id||i+1);s.words=[];
+L.forEach(l=>{l.practice.forEach(q=>{q.l=l.id});l.secs.forEach((s,i)=>{s.cid=l.id+'/'+s.id;s.words=[];
   s.b.filter(b=>b.t==='vocab').forEach(b=>b.items.forEach(it=>{let w=WORDS.get(it[0]);if(!w)WORDS.set(it[0],w={t:it[0],lesson:l.id});s.words.push(it[0])}))})});
 const normW=s=>s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 const WKEYS=[...WORDS.keys()].map(t=>({t,n:CJK?t:normW(t)})).filter(k=>k.n).sort((a,b)=>b.n.length-a.n.length),WMAX=WKEYS.length?WKEYS[0].n.length:0;

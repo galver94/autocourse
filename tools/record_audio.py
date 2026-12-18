@@ -1,6 +1,6 @@
-"""Record the sound of a knowledge set: one bundle per concept, knowledge/<set>/audio/<concept id>.json.
+"""Record the sound of a knowledge set: one bundle per lesson, knowledge/<set>/audio/<lesson id>.json.
 
-  python tools/record_audio.py <set> [concept id ...] [--again]
+  python tools/record_audio.py <set> [lesson id ...] [--again]
 
 Example:  python tools/record_audio.py es-zh
 
@@ -12,7 +12,7 @@ the voice and 0.14 s after, so a tap sounds at once and a dialogue has no gaps.
 
 A bundle maps the exact text the page plays to a base64 MP3. Texts already in a bundle are kept, so a
 run only records what is new; --again records everything anew. Texts no longer used are dropped.
-A concept may say how a text is read aloud:  "say": {"-s / -es": "ese, e ese"}.
+A lesson may say how a text is read aloud:  "say": {"-s / -es": "ese, e ese"}.
 Without it, a slash, a middle dot and an arrow are read as a pause."""
 import asyncio
 import base64
@@ -30,16 +30,16 @@ TRIM = ("silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.08,
         "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.14,areverse")
 
 
-def texts(concept):
-    """Every text the page can play for this concept, in order of appearance."""
+def texts(lesson):
+    """Every text the page can play for this lesson, in order of appearance."""
     out = []
 
     def add(text):
         if isinstance(text, str) and text and text not in out:
             out.append(text)
 
-    add(concept["key"][0])
-    for section in concept["secs"]:
+    add(lesson["key"][0])
+    for section in lesson["secs"]:
         for block in section["b"]:
             for item in block.get("items", []):
                 if block["t"] == "snd":
@@ -54,7 +54,7 @@ def texts(concept):
                 add(block["good"][0])
             for line in block.get("lines", []):
                 add(("B|" if line[0] == "B" else "") + line[1])
-    for q in concept["practice"]:
+    for q in lesson["practice"]:
         add(q.get("say"))
         if q["k"] == "build":
             add(q["to"])
@@ -101,12 +101,12 @@ async def main():
                    if json.loads(p.read_text(encoding="utf-8"))["knowledge"] == set_name]
     (folder / "audio").mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory() as tmp:
-        for path in sorted((folder / "concepts").glob("*.json")):
+        for path in sorted((folder / "lessons").glob("*.json")):
             if only and path.stem not in only:
                 continue
             source = path.read_text(encoding="utf-8")
-            concept = json.loads(source)
-            wanted = texts(concept) + [k for k in review_keys if k not in texts(concept)]
+            lesson = json.loads(source)
+            wanted = texts(lesson) + [k for k in review_keys if k not in texts(lesson)]
             bundle_path = folder / "audio" / f"{path.stem}.json"
             old = json.loads(bundle_path.read_text(encoding="utf-8")) if bundle_path.exists() and not again else {}
             bundle, new = {}, 0
@@ -115,10 +115,10 @@ async def main():
                     bundle[key] = old[key]
                     continue
                 voice = voices["b"] if key.startswith("B|") else voices["a"]
-                bundle[key] = await record(spoken(key, concept.get("say", {})), voice, voices["rate"], pathlib.Path(tmp))
+                bundle[key] = await record(spoken(key, lesson.get("say", {})), voice, voices["rate"], pathlib.Path(tmp))
                 new += 1
             bundle_path.write_text(json.dumps(bundle, ensure_ascii=False), encoding="utf-8", newline="\n")
-            if not concept.get("audio"):
+            if not lesson.get("audio"):
                 if source.count('\n"secs": [') != 1:
                     raise SystemExit(f'{path.name}: add "audio": true by hand')
                 path.write_text(source.replace('\n"secs": [', '\n"audio": true,\n"secs": [', 1), encoding="utf-8", newline="\n")

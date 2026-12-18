@@ -1,9 +1,9 @@
 """Check the Mandarin set explained in Spanish (knowledge/zh-es) against its writing rules.
 
-  python tools/check_zh_es.py [concept id ...]
+  python tools/check_zh_es.py [lesson id ...]
 
 Prints every violation; exit 1 if any. The rules are listed in docs/MAKING.md.
-It reads the lessons in the order of courses/chino/course.json; a concept named on the command line
+It reads the lessons in the order of courses/chino/course.json; a lesson named on the command line
 that is not in the course yet is checked after them. A lesson of the plan (syllabus/lessons.json) must
 hold every word the plan gives it."""
 import json
@@ -37,12 +37,12 @@ def err(where, msg):
 def load_course():
     read = lambda path: json.loads((ROOT / path).read_text(encoding="utf-8"))
     course = read("courses/chino/course.json")
-    extra = [i for i in sys.argv[1:] if not any(i in unit["concepts"] for unit in course["units"])]
+    extra = [i for i in sys.argv[1:] if not any(i in unit["lessons"] for unit in course["units"])]
     if extra:
-        course["units"].append({"id": "not-in-the-course-yet", "title": "-", "concepts": extra})
+        course["units"].append({"id": "not-in-the-course-yet", "title": "-", "lessons": extra})
     course["plan"] = {row["id"]: row for row in read(f"knowledge/{course['knowledge']}/syllabus/lessons.json")}
     for unit in course["units"]:
-        unit["lessons"] = [read(f"knowledge/{course['knowledge']}/concepts/{i}.json") for i in unit["concepts"]]
+        unit["lessons"] = [read(f"knowledge/{course['knowledge']}/lessons/{i}.json") for i in unit["lessons"]]
     return course
 
 

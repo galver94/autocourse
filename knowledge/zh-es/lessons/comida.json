@@ -1,0 +1,50 @@
+{
+"id": "comida", "key": ["吃", "chī", "comer"], "title": "Comida y bebida: 吃 y 喝",
+"sum": "Qué comes y qué bebes, cómo negarlo y cómo decir que algo está rico.",
+"audio": true,
+"secs": [
+{"id": "1", "h": "吃 chī y 喝 hē", "b": [
+{"t": "note", "x": "Los dos verbos de la mesa: **吃** para lo que se come y **喝** para lo que se bebe."},
+{"t": "vocab", "items": [["吃", "chī", "comer"], ["喝", "hē", "beber"]]},
+{"t": "note", "x": "El orden es el de siempre: sujeto + verbo + lo que comes o bebes."},
+{"t": "ex", "items": [["我吃米饭。", "Wǒ chī mǐfàn.", "Como arroz."], ["我喝水。", "Wǒ hē shuǐ.", "Bebo agua."], ["他喝茶。", "Tā hē chá.", "Él bebe té."], ["我们吃水果。", "Wǒmen chī shuǐguǒ.", "Comemos fruta."]]}
+]},
+{"id": "2", "h": "Comida", "b": [
+{"t": "note", "x": "Lo básico de un menú. **肉 ròu** es «carne» y se combina con el animal: 鸡肉, 牛肉, 猪肉."},
+{"t": "vocab", "items": [["米饭", "mǐfàn", "arroz cocido"], ["面条", "miàntiáo", "fideos"], ["面包", "miànbāo", "pan"], ["鸡蛋", "jīdàn", "huevo (de gallina)"], ["肉", "ròu", "carne"], ["鱼", "yú", "pescado, pez"], ["鸡肉", "jīròu", "carne de pollo"], ["牛肉", "niúròu", "carne de vaca"], ["猪肉", "zhūròu", "carne de cerdo"], ["蔬菜", "shūcài", "verdura"], ["水果", "shuǐguǒ", "fruta"], ["苹果", "píngguǒ", "manzana"], ["香蕉", "xiāngjiāo", "plátano"]]}
+]},
+{"id": "3", "h": "Bebida", "b": [
+{"t": "note", "x": "Las bebidas de cada día. Todas van con 喝."},
+{"t": "vocab", "items": [["水", "shuǐ", "agua"], ["茶", "chá", "té"], ["咖啡", "kāfēi", "café"], ["牛奶", "niúnǎi", "leche (de vaca)"], ["果汁", "guǒzhī", "zumo"], ["啤酒", "píjiǔ", "cerveza"], ["可乐", "kělè", "cola"]]}
+]},
+{"id": "4", "h": "Negar y preguntar", "b": [
+{"t": "note", "x": "Para costumbres y el presente, 吃 y 喝 se niegan con **不** (el pasado se niega con 没, lo verás más adelante). Se pregunta con 吗 (sí/no) o con 什么 (¿qué?)."},
+{"t": "ex", "items": [["我不吃肉。", "Wǒ bù chī ròu.", "No como carne."], ["你喝咖啡吗？", "Nǐ hē kāfēi ma?", "¿Bebes café?"], ["你喝什么？", "Nǐ hē shénme?", "¿Qué bebes? (lit. «¿tú bebes qué?»)"], ["我喝茶。", "Wǒ hē chá.", "Bebo té."]]}
+]},
+{"id": "5", "h": "¿Está rico? 好吃 y 好喝", "b": [
+{"t": "note", "x": "**好吃** y **好喝** dicen que algo está rico: literalmente, «bueno de comer» y «bueno de beber»."},
+{"t": "vocab", "items": [["好吃", "hǎochī", "rico, de comida (lit. «bueno de comer»)"], ["好喝", "hǎohē", "rico, de bebida (lit. «bueno de beber»)"]]},
+{"t": "note", "x": "Van detrás de 很, como cualquier adjetivo:"},
+{"t": "ex", "items": [["苹果很好吃。", "Píngguǒ hěn hǎochī.", "Las manzanas están muy ricas. (lit. «manzana muy buena de comer»)"], ["茶很好喝。", "Chá hěn hǎohē.", "El té está muy rico. (lit. «té muy bueno de beber»)"]]}
+]},
+{"id": "6", "h": "Diálogo", "b": [
+{"t": "note", "x": "Una conversación con lo visto en esta lección. Escúchala entera y luego frase a frase."},
+{"t": "dialog", "lines": [["A", "你吃什么？", "Nǐ chī shénme?", "¿Qué comes?"], ["B", "我吃米饭和鱼。", "Wǒ chī mǐfàn hé yú.", "Como arroz y pescado."], ["A", "你喝什么？", "Nǐ hē shénme?", "¿Qué bebes?"], ["B", "我喝茶。你呢？", "Wǒ hē chá. Nǐ ne?", "Bebo té. ¿Y tú?"], ["A", "我喝咖啡。你吃水果吗？", "Wǒ hē kāfēi. Nǐ chī shuǐguǒ ma?", "Bebo café. ¿Comes fruta?"], ["B", "吃，我吃一个苹果。", "Chī, wǒ chī yí ge píngguǒ.", "Sí, como una manzana."]]}
+]}
+],
+"practice": [
+{"k": "build", "from": "No como carne.", "to": "我不吃肉。", "reading": "Wǒ bù chī ròu.", "tiles": [["我", "wǒ"], ["不", "bù"], ["吃", "chī"], ["肉", "ròu"]], "extra": [["没", "méi"]]},
+{"k": "build", "from": "¿Qué bebes?", "to": "你喝什么？", "reading": "Nǐ hē shénme?", "tiles": [["你", "nǐ"], ["喝", "hē"], ["什么", "shénme"]], "extra": [["吗", "ma"]]},
+{"k": "build", "from": "Bebo té.", "to": "我喝茶。", "reading": "Wǒ hē chá.", "tiles": [["我", "wǒ"], ["喝", "hē"], ["茶", "chá"]], "extra": [["吃", "chī"]]},
+{"k": "build", "from": "¿Bebes café?", "to": "你喝咖啡吗？", "reading": "Nǐ hē kāfēi ma?", "tiles": [["你", "nǐ"], ["喝", "hē"], ["咖啡", "kāfēi"], ["吗", "ma"]], "extra": [["什么", "shénme"]]},
+{"k": "pick", "q": "«El té está muy rico»", "opts": [["茶很好喝。", "Chá hěn hǎohē."], ["茶很好吃。", "Chá hěn hǎochī."]], "why": "好喝 para lo que se bebe; 好吃 para lo que se come."},
+{"k": "pick", "q": "«No como pescado»", "opts": [["我不吃鱼。", "Wǒ bù chī yú."], ["我吃不鱼。", "Wǒ chī bù yú."], ["不我吃鱼。", "Bù wǒ chī yú."]], "why": "不 va justo delante del verbo."},
+{"k": "pick", "q": "«No bebo cerveza»", "opts": [["我不喝啤酒。", "Wǒ bù hē píjiǔ."], ["我喝不啤酒。", "Wǒ hē bù píjiǔ."], ["我没喝啤酒。", "Wǒ méi hē píjiǔ."]], "why": "Para costumbres se usa 不; 没喝 hablaría de una vez en el pasado."},
+{"k": "pick", "q": "¿Qué bebida oyes?", "say": "咖啡", "opts": ["café", "té", "leche (de vaca)", "cerveza"]},
+{"k": "pick", "q": "¿Qué bebida oyes?", "say": "牛奶", "opts": ["leche (de vaca)", "zumo", "agua", "cerveza"]},
+{"k": "pick", "q": "¿Qué comida oyes?", "say": "面条", "opts": ["fideos", "pan", "arroz cocido", "huevo (de gallina)"]},
+{"k": "pick", "q": "¿Qué comida oyes?", "say": "鸡蛋", "opts": ["huevo (de gallina)", "carne de pollo", "pan", "carne"]},
+{"k": "pick", "q": "¿Qué comida oyes?", "say": "水果", "opts": ["fruta", "agua", "verdura", "manzana"]},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "你喝咖啡吗？", "opts": ["¿Bebes café?", "¿Qué bebes?", "No bebo café.", "Bebo café."]}
+]
+}

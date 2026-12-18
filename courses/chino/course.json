@@ -4,16 +4,16 @@
 "store": "zh",
 "review": {"key": ["复习", "fùxí", "repasar"], "title": "Repaso general", "sum": "Ejercicios mezclados de todas las lecciones. Ideal para comprobar qué se te ha quedado."},
 "units": [
-{"id": "primeros-pasos", "title": "Primeros pasos", "concepts": ["sonidos", "tonos", "saludos", "pronombres"]},
-{"id": "los-numeros", "title": "Números", "concepts": ["numeros", "numeros-grandes"]},
-{"id": "presentarse", "title": "Presentarse", "concepts": ["nombre", "paises", "edad"]},
-{"id": "la-familia", "title": "La familia", "concepts": ["familia", "tener"]},
-{"id": "comer-y-beber", "title": "Comer y beber", "concepts": ["comida", "pedir"]},
-{"id": "lugares", "title": "Lugares", "concepts": ["donde", "ir-venir"]},
-{"id": "el-tiempo", "title": "El tiempo", "concepts": ["hora", "dias", "rutina"]},
-{"id": "gente-y-gustos", "title": "Gente y gustos", "concepts": ["amigos", "gustos", "saber-poder"]},
-{"id": "fechas-y-telefono", "title": "Fechas y teléfono", "concepts": ["fechas", "telefono"]},
-{"id": "las-cosas", "title": "Las cosas", "concepts": ["cosas", "como-es"]},
-{"id": "lugar-y-clima", "title": "Lugar y clima", "concepts": ["posicion", "clima"]}
+{"id": "primeros-pasos", "title": "Primeros pasos", "lessons": ["sonidos", "tonos", "saludos", "pronombres"]},
+{"id": "los-numeros", "title": "Números", "lessons": ["numeros", "numeros-grandes"]},
+{"id": "presentarse", "title": "Presentarse", "lessons": ["nombre", "paises", "edad"]},
+{"id": "la-familia", "title": "La familia", "lessons": ["familia", "tener"]},
+{"id": "comer-y-beber", "title": "Comer y beber", "lessons": ["comida", "pedir"]},
+{"id": "lugares", "title": "Lugares", "lessons": ["donde", "ir-venir"]},
+{"id": "el-tiempo", "title": "El tiempo", "lessons": ["hora", "dias", "rutina"]},
+{"id": "gente-y-gustos", "title": "Gente y gustos", "lessons": ["amigos", "gustos", "saber-poder"]},
+{"id": "fechas-y-telefono", "title": "Fechas y teléfono", "lessons": ["fechas", "telefono"]},
+{"id": "las-cosas", "title": "Las cosas", "lessons": ["cosas", "como-es"]},
+{"id": "lugar-y-clima", "title": "Lugar y clima", "lessons": ["posicion", "clima"]}
 ]
 }

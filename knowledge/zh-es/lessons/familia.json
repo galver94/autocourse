@@ -1,0 +1,44 @@
+{
+"id": "familia", "key": ["家", "jiā", "familia, casa"], "title": "La familia, 的 y 谁",
+"sum": "Los miembros de la familia, decir «mi» y «tu», y preguntar «¿quién?».",
+"audio": true,
+"secs": [
+{"id": "1", "h": "La familia", "b": [
+{"t": "note", "x": "Cada pariente tiene su propia palabra: hermano mayor y hermano menor no se dicen igual, ni los abuelos de parte de padre y de parte de madre."},
+{"t": "vocab", "items": [["家", "jiā", "familia, casa"], ["父母", "fùmǔ", "padres (padre y madre)"], ["爸爸", "bàba", "papá"], ["妈妈", "māma", "mamá"], ["哥哥", "gēge", "hermano mayor"], ["弟弟", "dìdi", "hermano menor"], ["姐姐", "jiějie", "hermana mayor"], ["妹妹", "mèimei", "hermana menor"], ["兄弟姐妹", "xiōngdì jiěmèi", "hermanos en general (lit. «hermanos mayores y menores, hermanas mayores y menores»)"], ["儿子", "érzi", "hijo"], ["女儿", "nǚ'ér", "hija"], ["孩子", "háizi", "niño/a, hijo/a"], ["丈夫", "zhàngfu", "marido"], ["妻子", "qīzi", "esposa"], ["爷爷", "yéye", "abuelo paterno"], ["奶奶", "nǎinai", "abuela paterna"], ["姥爷", "lǎoye", "abuelo materno"], ["姥姥", "lǎolao", "abuela materna"]]},
+{"t": "warn", "x": "姥爷 y 姥姥 se usan sobre todo en el norte. En el sur, los abuelos maternos son **外公** y **外婆**:", "items": [["外公", "wàigōng", "abuelo materno (sur)"], ["外婆", "wàipó", "abuela materna (sur)"]]}
+]},
+{"id": "2", "h": "Posesivo con 的 de", "b": [
+{"t": "note", "x": "**persona + 的 + cosa**. Con eso tienes mi, tu, su, nuestro… sin cambiar nada más."},
+{"t": "ex", "items": [["我的妈妈", "wǒ de māma", "mi mamá (lit. «de mí mamá»)"], ["你的名字", "nǐ de míngzi", "tu nombre"], ["他的儿子", "tā de érzi", "su hijo (de él)"], ["您的名字", "nín de míngzi", "su nombre (de usted)"], ["我们的家", "wǒmen de jiā", "nuestra casa, nuestra familia"]]},
+{"t": "note", "x": "Con la familia cercana el 的 suele caer, y suena más natural. Las dos formas están bien:"},
+{"t": "ex", "items": [["我妈妈", "wǒ māma", "mi mamá"], ["你爸爸", "nǐ bàba", "tu papá"]]}
+]},
+{"id": "3", "h": "¿Quién? 谁 shéi", "b": [
+{"t": "note", "x": "**谁 shéi** es «quién» (también se oye **shuí**). Como 什么, va en el sitio de la respuesta y no lleva 吗."},
+{"t": "vocab", "items": [["谁", "shéi", "quién"]]},
+{"t": "note", "x": "Pregunta y respuesta tienen el mismo orden:"},
+{"t": "ex", "items": [["他是谁？", "Tā shì shéi?", "¿Quién es él? (lit. «¿él es quién?»)"], ["他是我哥哥。", "Tā shì wǒ gēge.", "Él es mi hermano mayor."], ["谁是老师？", "Shéi shì lǎoshī?", "¿Quién es el profesor? (lit. «¿quién es profesor?»)"]]}
+]},
+{"id": "4", "h": "Diálogo", "b": [
+{"t": "note", "x": "Una conversación con lo visto en esta lección. Escúchala entera y luego frase a frase."},
+{"t": "dialog", "lines": [["A", "他是谁？", "Tā shì shéi?", "¿Quién es él?"], ["B", "他是我哥哥。", "Tā shì wǒ gēge.", "Él es mi hermano mayor."], ["A", "她是谁？", "Tā shì shéi?", "¿Quién es ella?"], ["B", "她是我妈妈。", "Tā shì wǒ māma.", "Ella es mi mamá."], ["A", "你妈妈是老师吗？", "Nǐ māma shì lǎoshī ma?", "¿Tu mamá es profesora?"], ["B", "是，我妈妈是老师。", "Shì, wǒ māma shì lǎoshī.", "Sí, mi mamá es profesora."]]}
+]}
+],
+"practice": [
+{"k": "build", "from": "Mi mamá es profesora.", "to": "我的妈妈是老师。", "reading": "Wǒ de māma shì lǎoshī.", "tiles": [["我", "wǒ"], ["的", "de"], ["妈妈", "māma"], ["是", "shì"], ["老师", "lǎoshī"]], "extra": [["有", "yǒu"]], "alt": ["我妈妈是老师"]},
+{"k": "build", "from": "¿Quién es él?", "to": "他是谁？", "reading": "Tā shì shéi?", "tiles": [["他", "tā"], ["是", "shì"], ["谁", "shéi"]], "extra": [["吗", "ma"]]},
+{"k": "build", "from": "Él es mi hermano mayor.", "to": "他是我哥哥。", "reading": "Tā shì wǒ gēge.", "tiles": [["他", "tā"], ["是", "shì"], ["我", "wǒ"], ["哥哥", "gēge"]], "extra": [["谁", "shéi"]]},
+{"k": "pick", "q": "«¿Quién es él?»", "opts": [["他是谁？", "Tā shì shéi?"], ["他是谁吗？", "Tā shì shéi ma?"], ["谁他是？", "Shéi tā shì?"]], "why": "谁 va en el sitio de la respuesta y no lleva 吗."},
+{"k": "pick", "q": "«Mi papá»", "opts": [["我爸爸", "wǒ bàba"], ["爸爸我", "bàba wǒ"], ["我是爸爸", "wǒ shì bàba"]], "why": "Primero de quién es y luego la persona."},
+{"k": "pick", "q": "«Tu nombre»", "opts": [["你的名字", "nǐ de míngzi"], ["名字的你", "míngzi de nǐ"], ["你名字的", "nǐ míngzi de"]], "why": "persona + 的 + cosa."},
+{"k": "pick", "q": "«Su nombre (de usted)»", "opts": [["您的名字", "nín de míngzi"], ["你的名字", "nǐ de míngzi"], ["他的名字", "tā de míngzi"]], "why": "您 es el usted de cortesía."},
+{"k": "pick", "q": "¿Quién es?", "say": "妹妹", "opts": ["hermana menor", "hermana mayor", "hermano menor", "abuela"]},
+{"k": "pick", "q": "¿Quién es?", "say": "姥姥", "opts": ["abuela materna", "abuela paterna", "mamá", "hija"]},
+{"k": "pick", "q": "¿Quién es?", "say": "哥哥", "opts": ["hermano mayor", "hermano menor", "papá", "hijo"]},
+{"k": "pick", "q": "¿Quién es?", "say": "弟弟", "opts": ["hermano menor", "hermano mayor", "hermana menor", "hijo"]},
+{"k": "pick", "q": "¿Quién es?", "say": "女儿", "opts": ["hija", "hijo", "hermana menor", "esposa"]},
+{"k": "pick", "q": "¿Quién es?", "say": "爷爷", "opts": ["abuelo paterno", "abuelo materno", "papá", "hermano mayor"]},
+{"k": "pick", "q": "¿Qué palabra oyes?", "say": "父母", "opts": ["padres", "hermanos", "hijos", "abuelos"]}
+]
+}

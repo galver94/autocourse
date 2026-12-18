@@ -4,9 +4,9 @@
 "store": "es",
 "review": {"key": ["repasar", "", "复习"], "title": "总复习", "sum": "所有课的混合练习，看看哪些已经记住了。"},
 "units": [
-{"id": "sonidos-y-letras", "title": "发音和字母", "concepts": ["alfabeto", "vocales", "consonantes-c-g", "consonantes-r-b", "silaba-acento"]},
-{"id": "primer-contacto", "title": "初次见面", "concepts": ["saludos", "ser-pronombres", "presentarse", "tu-usted"]},
-{"id": "nombres", "title": "名词和冠词", "concepts": ["genero", "plural", "articulos"]},
-{"id": "paises", "title": "国家和国籍", "concepts": ["paises-nacionalidades"]}
+{"id": "sonidos-y-letras", "title": "发音和字母", "lessons": ["alfabeto", "vocales", "consonantes-c-g", "consonantes-r-b", "silaba-acento"]},
+{"id": "primer-contacto", "title": "初次见面", "lessons": ["saludos", "ser-pronombres", "presentarse", "tu-usted"]},
+{"id": "nombres", "title": "名词和冠词", "lessons": ["genero", "plural", "articulos"]},
+{"id": "paises", "title": "国家和国籍", "lessons": ["paises-nacionalidades"]}
 ]
 }

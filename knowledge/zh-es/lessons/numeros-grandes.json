@@ -1,0 +1,42 @@
+{
+"id": "numeros-grandes", "key": ["万", "wàn", "diez mil"], "title": "Centenas, millares, 万 y 亿",
+"sum": "Cien, mil, diez mil y cien millones, cuándo se dice 零, y un conversor para oír cualquier número.",
+"audio": true,
+"secs": [
+{"id": "1", "h": "Centenas y millares: 百 y 千", "b": [
+{"t": "note", "x": "**百 bǎi** es «cien» y **千 qiān** es «mil». Funcionan como 十: cifra + 百, cifra + 千. Delante de 千 el 2 es **两**; delante de 百 se oyen 两百 y 二百, y las dos están bien."},
+{"t": "vocab", "items": [["百", "bǎi", "cien"], ["千", "qiān", "mil"]]},
+{"t": "note", "x": "Si en medio falta una cifra, se dice **零 líng** una sola vez; los ceros del final no se dicen. Tras 百 o 千, el 10 se dice **一十**:"},
+{"t": "ex", "items": [["一百", "yìbǎi", "100"], ["一百一十", "yìbǎi yīshí", "110"], ["一百零五", "yìbǎi líng wǔ", "105"], ["两百", "liǎngbǎi", "200"], ["三百五十六", "sānbǎi wǔshíliù", "356"], ["一千", "yìqiān", "1000"], ["两千零二十六", "liǎngqiān líng èrshíliù", "2026"], ["三千零五", "sānqiān líng wǔ", "3005"], ["九千九百九十九", "jiǔqiān jiǔbǎi jiǔshíjiǔ", "9999"]]},
+{"t": "warn", "x": "Sin 零 el número cambia: 一百零五 es 105, pero 一百五 es la forma corta de 一百五十, 150.", "items": [["一百零五", "yìbǎi líng wǔ", "105"], ["一百五", "yìbǎi wǔ", "150 (forma corta de 一百五十)"]]}
+]},
+{"id": "2", "h": "Los grandes números: 万 y 亿", "b": [
+{"t": "note", "x": "El chino no agrupa de mil en mil sino de **diez mil en diez mil**. 10 000 tiene nombre propio, **万 wàn**, y cien millones también, **亿 yì**."},
+{"t": "vocab", "items": [["万", "wàn", "diez mil"], ["亿", "yì", "cien millones"]]},
+{"t": "note", "x": "Lo que va delante de 万 se lee como un número normal. Por eso un millón son «cien diez miles», 一百万:"},
+{"t": "ex", "items": [["一万", "yíwàn", "10 000 (lit. «un diez mil»)"], ["两万", "liǎngwàn", "20 000"], ["一万五千", "yíwàn wǔqiān", "15 000"], ["十万", "shí wàn", "100 000 (lit. «diez diez miles»)"], ["一百万", "yìbǎi wàn", "1 000 000, un millón (lit. «cien diez miles»)"], ["一千万", "yìqiān wàn", "10 000 000 (lit. «mil diez miles»)"], ["一亿", "yíyì", "100 000 000"]]},
+{"t": "warn", "x": "Tras 万 también va 零 si lo que sigue no llega a mil: 10 050 es 一万零五十.", "items": [["一万零五十", "yíwàn líng wǔshí", "10 050"]]}
+]},
+{"id": "3", "h": "Di cualquier número", "b": [
+{"t": "note", "x": "Escribe un número de 0 a 999 999 999 999 y verás cómo se dice, con su pinyin, sus piezas y su audio. El audio se monta uniendo trozos grabados, así que suena algo más entrecortado que una persona."},
+{"t": "nums"},
+{"t": "warn", "x": "Los teléfonos y los números de habitación se leen **cifra a cifra**, y el 1 suele decirse **幺 yāo** para no confundirlo con el 7.", "items": [["幺", "yāo", "uno (al leer cifra a cifra)"]]}
+]}
+],
+"practice": [
+{"k": "pick", "q": "¿Qué número oyes?", "say": "一百零五", "opts": ["105", "150", "1005", "115"], "why": "零 marca el hueco de las decenas. 150 sería 一百五十."},
+{"k": "pick", "q": "¿Qué número oyes?", "say": "三千零五", "opts": ["3005", "3500", "3050", "305"], "why": "三千 + 零 + 五: faltan centenas y decenas, y se dice un solo 零."},
+{"k": "pick", "q": "¿Qué número oyes?", "say": "一百一十", "opts": ["110", "101", "1100", "111"], "why": "Tras 百, el 10 se dice 一十."},
+{"k": "pick", "q": "¿Qué número oyes?", "say": "两百", "opts": ["200", "2000", "20", "102"]},
+{"k": "pick", "q": "¿Qué número oyes?", "say": "两千零二十六", "opts": ["2026", "2260", "2206", "226"], "why": "两千 + 零 + 二十六."},
+{"k": "pick", "q": "¿Qué número oyes?", "say": "两万", "opts": ["20 000", "2000", "200 000", "200"], "why": "万 es diez mil: dos diez miles."},
+{"k": "pick", "q": "¿Qué número oyes?", "say": "一万五千", "opts": ["15 000", "1500", "150 000", "10 500"], "why": "一万 + 五千: diez mil más cinco mil."},
+{"k": "pick", "q": "¿Qué número oyes?", "say": "一百万", "opts": ["1 000 000", "100 000", "10 000 000", "10 000"], "why": "Cien diez miles: un millón."},
+{"k": "pick", "q": "10 000 se dice…", "opts": [["一万", "yíwàn"], ["十千", "shíqiān"], ["一千", "yìqiān"]], "why": "El chino agrupa de diez mil en diez mil, y esa unidad es 万."},
+{"k": "pick", "q": "105 se dice…", "opts": [["一百零五", "yìbǎi líng wǔ"], ["一百五", "yìbǎi wǔ"], ["一千零五", "yìqiān líng wǔ"]], "why": "Sin 零, 一百五 significa 150."},
+{"k": "pick", "q": "1000 se dice…", "opts": [["一千", "yìqiān"], ["十百", "shíbǎi"], ["一万", "yíwàn"]], "why": "Mil tiene nombre propio: 千."},
+{"k": "pick", "q": "Un número de teléfono se lee…", "opts": ["cifra a cifra", "como un número entero", "de dos en dos"], "why": "Cifra a cifra, y el 1 suele ser 幺 yāo."},
+{"k": "build", "from": "1500", "to": "一千五百", "reading": "yìqiān wǔbǎi", "tiles": [["一千", "yìqiān"], ["五百", "wǔbǎi"]], "extra": [["零", "líng"]]},
+{"k": "build", "from": "356", "to": "三百五十六", "reading": "sānbǎi wǔshíliù", "tiles": [["三百", "sānbǎi"], ["五十", "wǔshí"], ["六", "liù"]], "extra": [["零", "líng"]]}
+]
+}

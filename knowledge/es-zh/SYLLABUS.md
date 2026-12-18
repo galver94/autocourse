@@ -77,7 +77,7 @@ Each is a form that an A1 column uses while Gramática 1 to 9 places it at A2. T
 
 What changed from the first version (106 lessons, 53 and 53):
 
-- Ids use hyphens, never underscores, as the repository's concept ids do (`consonantes-c-g`).
+- Ids use hyphens, never underscores, as the repository's lesson ids do (`consonantes-c-g`).
 - Moved: `presente-irregular`, from A1 to the first place of A2 (section 10.3, point 1). `rutina`, `clima`, `querer-preferir` and `saber-conocer` no longer require it: they require `presente-regular`.
 - Added at A2: `genero-numero-2` (Gramática 1.2 and 1.3, A2 column) and `articulos-2` (Gramática 3.1 to 3.3, A2 column). Those columns had no lesson: the three done lessons are A1.
 - Removed: none.
@@ -95,7 +95,7 @@ What changed from the first version (106 lessons, 53 and 53):
 What the list is and is not:
 
 - The pages read give contents per level and no order of teaching. The order is a proposal of this file, not the PCIC's.
-- One lesson is one concept of the size of the three that exist (they hold 12 or 13 exercises each): a grammar point, or a topic or function that carries its words and forms.
+- One lesson is one lesson file of the size of the three that exist (they hold 12 or 13 exercises each): a grammar point, or a topic or function that carries its words and forms.
 - The order inside A1: sounds and letters; first contact (greetings, `ser`, introductions); the noun group (the three done lessons); the regular present and questions; then the topics, each placed after the grammar it uses. A2 goes the same way: the forms first (irregular present, pronouns, periphrases, the three past tenses), then the topics that need them.
 - Nothing in the pages read is specific to Chinese speakers (section 10.4, point 3). What the plan does for them is keep each contrast in its own lesson, as `genero` does for gender: each sound pair the pronunciation page lists, each agreement, each verb form, `ser` against `estar`, `tú` against `usted`. Which of these is hardest for a Chinese speaker was not read anywhere and is not claimed.
 - "covers" gives the inventory sections a lesson draws on: `F 5.1 A1` is Funciones 5.1, A1 column; `G 9.1.3 A2` is Gramática 9.1.3, A2 column. `P` sections have no level. `D 2.1` is the conversation sample, which has no columns.
