@@ -7,79 +7,71 @@
 <meta name="description" content="两门免费的语言课，从零开始：给说中文的人的西班牙语，给说西班牙语的人的中文。Dos cursos de idiomas gratis, desde cero: español para quien habla chino y chino para quien habla español.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;800&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;800&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
-/* VOICE everyday: a small school's front desk, plain and welcoming
-   IDEA two courses on offer, each presented in the language of the person who will take it
+/* VOICE everyday: the course picker of an app, a question and two big buttons
+   IDEA each course is a picture: the flag of the language learnt, with a speech bubble in the language it is explained in
    COLOUR white paper, black ink, a cinnabar band; the Spanish course in warm yellow, the Chinese one in cinnabar
    TYPE Noto Sans for Spanish, Noto Sans SC for Chinese
-   LAYOUT phone first: a short offer, then one card per course, the Spanish course first */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141211);--ink:light-dark(#1b1715,#f3efec);--mute:light-dark(#6d6460,#a89f9a);--line:light-dark(#e6dfdb,#332d2b);--panel:light-dark(#faf6f3,#1c1918);--band:light-dark(#c3261c,#7d1812);--red:light-dark(#c3261c,#ff6a5e);--sun:light-dark(#9a6200,#f6c436);--sunbg:light-dark(#fff3d1,#3a2e0c);--redbg:light-dark(#fde9e7,#3a1613)}
+   LAYOUT phone first: one question, then the courses side by side, each tile a link; the same parts on the same line in every tile */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141211);--ink:light-dark(#1b1715,#f3efec);--mute:light-dark(#6d6460,#a89f9a);--line:light-dark(#e6dfdb,#332d2b);--panel:light-dark(#faf6f3,#1c1918);--band:light-dark(#c3261c,#7d1812)}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans","Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 "Noto Sans","Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif}
 .top{background:var(--band);color:#fff;padding:14px max(5vw,16px)}
-.top p{margin:0 auto;max-width:960px;font-weight:800;font-size:20px;letter-spacing:.01em}
-main{max-width:960px;margin:auto;padding:clamp(22px,4vw,48px) max(5vw,16px) 28px}
-h1{font-size:clamp(28px,6.4vw,46px);line-height:1.18;margin:0 0 6px;font-weight:800}
-.h1b{display:block;font-size:clamp(19px,4vw,26px);font-weight:600;color:var(--mute);margin-top:4px}
-.offer{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:18px 0 28px}
-.offer li{border:1.5px solid var(--line);border-radius:999px;padding:5px 13px;font-size:14px;font-weight:600}
-.cards{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
-.card{display:flex;flex-direction:column;border:1.5px solid var(--line);border-radius:18px;background:var(--panel);padding:20px}
-.tag{align-self:flex-start;border-radius:999px;padding:3px 12px;font-size:13px;font-weight:800;margin-bottom:12px}
-.es .tag{background:var(--sunbg);color:var(--sun)}
-.zh .tag{background:var(--redbg);color:var(--red)}
-.card h2{margin:0 0 6px;font-size:24px;line-height:1.25}
-.card .d{margin:0 0 12px;color:var(--mute)}
-.card ul{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:6px}
-.card li{padding-left:22px;position:relative}
-.card li::before{content:"";position:absolute;left:2px;top:.62em;width:9px;height:9px;border-radius:50%}
-.es li::before{background:var(--sun)}
-.zh li::before{background:var(--red)}
-.btn{margin-top:auto;display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:999px;font-weight:800;font-size:17px;text-decoration:none;color:#fff;background:var(--band)}
-.es .btn{background:light-dark(#1b1715,#f6c436);color:light-dark(#ffffff,#1b1715)}
-.btn:hover,.btn:focus-visible{outline:3px solid var(--line);outline-offset:2px}
-footer{max-width:960px;margin:auto;padding:0 max(5vw,16px) 40px;color:var(--mute);font-size:14px}
-footer p{margin:0 0 4px}
+.top p{margin:0 auto;max-width:560px;font-weight:800;font-size:20px;letter-spacing:.01em}
+main{max-width:560px;margin:auto;padding:clamp(20px,5vw,40px) max(4vw,14px) 20px}
+h1{font-size:clamp(26px,7.4vw,38px);line-height:1.2;margin:0 0 clamp(18px,5vw,28px);font-weight:800;text-align:center}
+.h1b{display:block;font-size:clamp(17px,4.6vw,22px);font-weight:600;color:var(--mute);margin-top:4px}
+/* five lines shared by every tile: picture, name, language of the explanations, size, button */
+.cards{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(5,auto);column-gap:12px}
+.card{display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:0;justify-items:center;text-align:center;padding:18px 10px 12px;border:1.5px solid var(--line);border-radius:24px;background:var(--panel);color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+.card:hover,.card:focus-visible{border-color:var(--ink);outline:none}
+.card:active{transform:scale(.98)}
+.ico{width:min(100%,136px);aspect-ratio:1;display:block;margin-bottom:10px}
+.ico .halo{fill:var(--panel);stroke:var(--panel);stroke-width:7;stroke-linejoin:round}
+.ico .rim{fill:none;stroke:var(--line);stroke-width:1.5}
+.card b{font-size:clamp(22px,6.4vw,30px);font-weight:800;line-height:1.2}
+.card .in{font-size:15px;font-weight:600;margin-top:4px}
+.card .n{font-size:14px;color:var(--mute);margin-top:2px}
+.go{align-self:end;justify-self:stretch;margin-top:14px;display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:999px;font-weight:800;font-size:17px}
+.es .go{background:light-dark(#1b1715,#f6c436);color:light-dark(#ffffff,#1b1715)}
+.zh .go{background:var(--band);color:#fff}
+footer{max-width:560px;margin:auto;padding:4px max(4vw,14px) 36px;color:var(--mute);font-size:14px;text-align:center}
+footer p{margin:0}
+@media(prefers-reduced-motion:reduce){.card:active{transform:none}}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<polygon id="star" points="0,-1 .2245,-.309 .9511,-.309 .3633,.118 .5878,.809 0,.382 -.5878,.809 -.3633,.118 -.9511,-.309 -.2245,-.309" fill="#ffde00"/>
+<symbol id="flag-es" viewBox="0 0 100 100"><rect width="100" height="100" fill="#f1bf00"/><rect width="100" height="25" fill="#aa151b"/><rect y="75" width="100" height="25" fill="#aa151b"/></symbol>
+<symbol id="flag-zh" viewBox="0 0 100 100"><rect width="100" height="100" fill="#de2910"/><use href="#star" transform="translate(35 37) scale(17)"/><use href="#star" transform="translate(61 19) rotate(24) scale(6)"/><use href="#star" transform="translate(72 31) rotate(46) scale(6)"/><use href="#star" transform="translate(72 47) rotate(0) scale(6)"/><use href="#star" transform="translate(61 59) rotate(24) scale(6)"/></symbol>
+<clipPath id="round"><circle cx="54" cy="54" r="50"/></clipPath>
+<clipPath id="bubble"><rect x="66" y="68" width="50" height="38" rx="12"/></clipPath>
+<path id="bubble-shape" d="M78 68h26a12 12 0 0 1 12 12v14a12 12 0 0 1-12 12H90l-17 13 4-13.3A12 12 0 0 1 66 94V80a12 12 0 0 1 12-12z"/>
+</defs></svg>
 <header class="top"><p>AutoCourse</p></header>
 <main>
-<h1>两门语言课，从零开始<span class="h1b" lang="es">Dos cursos de idiomas, desde cero</span></h1>
-<ul class="offer">
-<li>免费 · <span lang="es">Gratis</span></li>
-<li>手机上就能学 · <span lang="es">En el móvil</span></li>
-<li>点一下就能听 · <span lang="es">Toca y escucha</span></li>
-</ul>
+<h1>你想学什么？<span class="h1b" lang="es">¿Qué quieres aprender?</span></h1>
 <div class="cards">
-<section class="card es">
-<span class="tag">西班牙语 · <span lang="es">Español</span></span>
-<h2>从零开始学西班牙语</h2>
-<p class="d">给说中文的人。每一课都用中文讲解。</p>
-<ul>
-<li>先学语法，从 A1 到 A2</li>
-<li>每个单词和句子都可以点开听</li>
-<li>现在有 3 课、37 道练习，还在不断增加</li>
-</ul>
-<a class="btn" href="courses/espanol/">开始学习 →</a>
-</section>
-<section class="card zh" lang="es">
-<span class="tag">Chino · <span lang="zh-Hans">中文</span></span>
-<h2>Chino desde cero</h2>
-<p class="d">Para quien habla español. Todo explicado en español.</p>
-<ul>
-<li>Sonidos y tonos desde la primera lección</li>
-<li>Cada palabra y cada frase, con audio</li>
-<li>18 lecciones y 243 ejercicios</li>
-</ul>
-<a class="btn" href="courses/chino/">Empezar →</a>
-</section>
+<a class="card es" href="courses/espanol/">
+<svg class="ico" viewBox="0 0 120 120" role="img" aria-label="西班牙语，用中文讲解"><g clip-path="url(#round)"><use href="#flag-es" x="4" y="4" width="100" height="100"/></g><circle class="rim" cx="54" cy="54" r="50"/><use class="halo" href="#bubble-shape"/><use href="#bubble-shape" fill="#de2910"/><g clip-path="url(#bubble)"><use href="#flag-zh" x="66" y="62" width="50" height="50"/></g></svg>
+<b>西班牙语</b>
+<span class="in">用中文讲解</span>
+<span class="n">3 课<br>37 道练习</span>
+<span class="go">开始 →</span>
+</a>
+<a class="card zh" href="courses/chino/" lang="es">
+<svg class="ico" viewBox="0 0 120 120" role="img" aria-label="Chino, explicado en español"><g clip-path="url(#round)"><use href="#flag-zh" x="4" y="4" width="100" height="100"/></g><circle class="rim" cx="54" cy="54" r="50"/><use class="halo" href="#bubble-shape"/><use href="#bubble-shape" fill="#aa151b"/><g clip-path="url(#bubble)"><use href="#flag-es" x="66" y="62" width="50" height="50"/></g></svg>
+<b>Chino</b>
+<span class="in">En español</span>
+<span class="n">18 lecciones<br>243 ejercicios</span>
+<span class="go">Empezar →</span>
+</a>
 </div>
 </main>
 <footer>
-<p>学习进度保存在这个浏览器里。</p>
-<p lang="es">El progreso se guarda en este navegador.</p>
+<p>免费，不用注册 · <span lang="es">Gratis y sin registro</span></p>
 </footer>
 </body>
 </html>
