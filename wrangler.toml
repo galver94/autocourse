@@ -1,0 +1,13 @@
+# The Cloudflare Pages project that serves autocourse.pages.dev: the repository as it is, plus the
+# functions under functions/ (the accounts) with their D1 database.
+name = "autocourse"
+pages_build_output_dir = "."
+compatibility_date = "2026-11-01"
+
+[vars]
+GOOGLE_CLIENT_ID = "local-test-client"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "autocourse"
+database_id = "00000000-0000-0000-0000-000000000000"

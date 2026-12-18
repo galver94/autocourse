@@ -274,3 +274,10 @@ body.drawn{overflow:hidden}
 .skr.off{color:var(--mute)}
 .skr.off b{font-weight:600}
 .sk p{margin:10px 0 0;font-size:14px;color:var(--mute)}
+/* the account row on the course home */
+.acct{margin-top:18px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;font-size:14px;color:var(--mute)}
+.acct:empty{display:none}
+.acct p{margin:0;flex:1 1 100%}
+.acct img{width:32px;height:32px;border-radius:50%}
+.acct span{flex:1}
+#gbtn{min-height:44px}

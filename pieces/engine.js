@@ -20,7 +20,7 @@ es:{lang:'es',menu:'Lecciones',menuAria:'Lecciones del curso',slow:'Audio lento'
   result:'Resultado',toReview:'Para repasar, toca y escucha',back:'Volver a la lección',redo:'Repetir los fallos',again:'Otra ronda',
   best:(a,b)=>`Mejor ronda: ${a} / ${b}`,noRounds:'Aún sin rondas',unit:n=>`Unidad ${n}`,lesson:n=>`Lección ${n}`,unitReview:'Repaso de la unidad',
   kickReview:(n,t)=>`Unidad ${n} · ${t} · Repaso`,kickLesson:(n,t,i,all)=>`Unidad ${n} · ${t} · Lección ${i} de ${all}`,reviewTitle:t=>`Repaso: ${t}`,reviewSum:n=>`Ejercicios mezclados de las ${n} lecciones de esta unidad.`,
-  slowShort:'Lento',quit:'Salir de la ronda',close:'Cerrar',skillsH:'Tus destrezas',skill:{oir:'Escuchar',leer:'Leer',escribir:'Escribir',hablar:'Hablar'},soon:'todavía no',noData:'sin respuestas',
+  slowShort:'Lento',quit:'Salir de la ronda',close:'Cerrar',saveK:'Entra para guardar tu progreso y seguirlo en cualquier dispositivo',hello:n=>`Hola, ${n}. Tu progreso se guarda en tu cuenta.`,logout:'Salir',skillsH:'Tus destrezas',skill:{oir:'Escuchar',leer:'Leer',escribir:'Escribir',hablar:'Hablar'},soon:'todavía no',
   wordsLine:(a,b,c)=>`Palabras: ${a} practicadas de ${b}, ${c} dominadas`,allCourses:'Cursos',resumeK:'Sigue donde lo dejaste',startK:'Empieza aquí',start:'Empezar',
   doneOf:(a,b)=>`${a} de ${b} lecciones`,streak:n=>n===1?'1 día seguido':`${n} días seguidos`,streakNone:'Haz hoy una ronda',days:['L','M','X','J','V','S','D']},
 zh:{lang:'zh-Hans',menu:'课程',menuAria:'课程目录',slow:'慢速',cardAria:'听关键词',modeAria:'模式',learn:'学习',practice:'练习',
@@ -34,7 +34,7 @@ zh:{lang:'zh-Hans',menu:'课程',menuAria:'课程目录',slow:'慢速',cardAria:
   result:'结果',toReview:'点一下，再听一遍',back:'回到课文',redo:'重做错题',again:'再来一轮',
   best:(a,b)=>`最好成绩：${a} / ${b}`,noRounds:'还没有练习',unit:n=>`第 ${n} 单元`,lesson:n=>`第 ${n} 课`,unitReview:'单元复习',
   kickReview:(n,t)=>`第 ${n} 单元 · ${t} · 复习`,kickLesson:(n,t,i,all)=>`第 ${n} 单元 · ${t} · 第 ${i} 课（共 ${all} 课）`,reviewTitle:t=>`复习：${t}`,reviewSum:n=>`本单元 ${n} 课的混合练习。`,
-  slowShort:'慢速',quit:'退出练习',close:'关闭',skillsH:'你的技能',skill:{oir:'听',leer:'读',escribir:'写',hablar:'说'},soon:'暂时没有',noData:'还没有答题',
+  slowShort:'慢速',quit:'退出练习',close:'关闭',saveK:'登录后保存进度，换设备也能接着学',hello:n=>`${n}，你好。进度已保存到你的账号。`,logout:'退出',skillsH:'你的技能',skill:{oir:'听',leer:'读',escribir:'写',hablar:'说'},soon:'暂时没有',
   wordsLine:(a,b,c)=>`单词：练过 ${a} / ${b}，已掌握 ${c}`,allCourses:'全部课程',resumeK:'接着上次学',startK:'从这里开始',start:'开始',
   doneOf:(a,b)=>`已完成 ${a} / ${b} 课`,streak:n=>`连续 ${n} 天`,streakNone:'今天做一轮练习',days:['一','二','三','四','五','六','日']}
 };
@@ -132,19 +132,83 @@ const skillOf=q=>q.k==='build'?'escribir':q.k==='listen'||q.k==='hear'||q.k==='t
 /* what an exercise tests, in the language learnt: the text heard, the sentence built, or the right option with its question */
 const textOf=q=>q.k==='build'?q.to:q.k==='tone'?q.zh:q.it?q.it[0]:q.say||[q.q,...[q.opts[0]].flat()].join(' ');
 const userGraph=()=>store.get(K+'-user',{v:1,skills:{},words:{},concepts:{},lessons:{}});
-function learn(q,ok){
-  const g=userGraph(),sk=skillOf(q),i=ok?0:1,d=day(),ws=wordsIn(textOf(q)),lid=q.l||(ws[0]&&WORDS.get(ws[0]).lesson),l=LB[lid];
-  const bump=(o,k)=>{const e=o[k]||(o[k]={});(e[sk]||(e[sk]=[0,0]))[i]++;e.t=d};
+const emptyGraph=()=>({v:1,skills:{},words:{},concepts:{},lessons:{}});
+function count(g,q,ok,ws,l){
+  const sk=skillOf(q),i=ok?0:1,d=day(),bump=(o,k)=>{const e=o[k]||(o[k]={});(e[sk]||(e[sk]=[0,0]))[i]++;e.t=d};
   (g.skills[sk]||(g.skills[sk]=[0,0]))[i]++;
   ws.forEach(w=>bump(g.words,w));
   if(l){bump(g.lessons,l.id);l.secs.filter(s=>s.words.some(w=>ws.includes(w))).forEach(s=>bump(g.concepts,s.cid))}
-  store.set(K+'-user',g);
 }
+/* an answer goes into the graph and into what the server has not taken yet */
+function learn(q,ok){
+  const ws=wordsIn(textOf(q)),l=LB[q.l||(ws[0]&&WORDS.get(ws[0]).lesson)];
+  for(const k of ['-user','-sync']){const g=store.get(K+k,emptyGraph());count(g,q,ok,ws,l);store.set(K+k,g)}
+  pushSoon();
+}
+
+/* THE ACCOUNT
+   Where the site has its /api (the Cloudflare address) a learner may sign in with Google; the graph and the progress are then kept
+   on the server too and follow the learner to any device. Without an account, or where there is no /api, all works as before.
+   <store>-sync: answers the server has not taken yet. <store>-sending: those on their way. <store>-acct: whose data this browser holds. */
+let ME=null,CID='',GSI=null,syncing=null,syncT=0;
+const OWN=['-user','-sync','-sending','-best','-days','-pos','-acct'];
+const api=async(path,body)=>{const r=await fetch('/api/'+path,body?{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(body)}:{});if(!r.ok)throw new Error(r.status);return r.json()};
+function addGraph(g,p){
+  for(const [s,v] of Object.entries(p.skills||{})){const x=g.skills[s]||(g.skills[s]=[0,0]);x[0]+=v[0];x[1]+=v[1]}
+  for(const k of ['words','concepts','lessons'])for(const [id,e] of Object.entries(p[k]||{})){const t=g[k][id]||(g[k][id]={});
+    for(const [s,v] of Object.entries(e)){if(s==='t'){if(!t.t||v>t.t)t.t=v}else{const x=t[s]||(t[s]=[0,0]);x[0]+=v[0];x[1]+=v[1]}}}
+  return g;
+}
+const ratio=b=>b[0]/b[1];
+function sync(){
+  if(!ME)return Promise.resolve();
+  return syncing||(syncing=(async()=>{
+    /* what is sent leaves the pending pile first, so answers given meanwhile are not sent twice nor lost */
+    const sending=addGraph(store.get(K+'-sending',emptyGraph()),store.get(K+'-sync',emptyGraph()));
+    store.set(K+'-sending',sending);localStorage.removeItem(K+'-sync');
+    const r=await api('graph?store='+K,{inc:sending,best:store.get(K+'-best',{}),days:store.get(K+'-days',[]),pos:store.get(K+'-pos',null)});
+    localStorage.removeItem(K+'-sending');
+    store.set(K+'-user',addGraph(r.graph,store.get(K+'-sync',emptyGraph())));
+    const best=store.get(K+'-best',{});for(const [k,v] of Object.entries(r.best))if(!best[k]||ratio(v)>=ratio(best[k]))best[k]=v;store.set(K+'-best',best);
+    store.set(K+'-days',[...new Set([...r.days,...store.get(K+'-days',[])])].sort().slice(-400));
+    if(!store.get(K+'-pos',null)&&r.pos)store.set(K+'-pos',r.pos);
+  })().finally(()=>{syncing=null}));
+}
+const pushSoon=()=>{if(!ME)return;clearTimeout(syncT);syncT=setTimeout(()=>sync().catch(()=>{}),4000)};
+/* this browser holds one learner's data: another learner signing in starts from the server's, not from what was here */
+async function enter(user){
+  const held=store.get(K+'-acct',null);
+  if(held&&held!==user.id)OWN.forEach(k=>localStorage.removeItem(K+k));
+  ME=user;store.set(K+'-acct',user.id);
+  await sync().catch(()=>{});
+  if(cur.v==='home')renderHome();
+}
+async function account(){
+  let me;try{me=await api('me')}catch{return}
+  CID=me.client_id||'';
+  if(me.user)await enter(me.user);else accountUI();
+}
+const gsi=()=>GSI||(GSI=new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://accounts.google.com/gsi/client?hl='+T.lang;s.async=true;s.onload=ok;s.onerror=no;document.head.append(s)}));
+function accountUI(){
+  const el=$('#acct');if(!el||!CID)return;
+  if(ME){el.innerHTML=`${ME.picture?`<img src="${esc(ME.picture)}" alt="" referrerpolicy="no-referrer">`:''}<span>${esc(T.hello(ME.name||''))}</span><button class="linkb" id="logout">${T.logout}</button>`;return}
+  el.innerHTML=`<p>${T.saveK}</p><div id="gbtn"></div>`;
+  gsi().then(()=>{
+    google.accounts.id.initialize({client_id:CID,callback:async r=>{try{await enter((await api('session',{credential:r.credential})).user)}catch{}}});
+    google.accounts.id.renderButton($('#gbtn'),{theme:'outline',size:'large',shape:'pill',text:'continue_with',locale:T.lang==='zh-Hans'?'zh_CN':T.lang,width:String(Math.min(400,el.clientWidth||320))});
+  }).catch(()=>{el.innerHTML=''});
+}
+async function logout(){
+  await sync().catch(()=>{});
+  try{await api('logout',{})}catch{return}
+  OWN.forEach(k=>localStorage.removeItem(K+k));location.reload();
+}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)sync().catch(()=>{})});
 /* a word counts as known after three right answers, with more right than wrong */
 const known=e=>{const r=SKILLS.reduce((n,s)=>n+(e[s]?e[s][0]:0),0),w=SKILLS.reduce((n,s)=>n+(e[s]?e[s][1]:0),0);return r>=3&&r>w};
 function skillsHTML(){
   const g=userGraph(),ws=Object.values(g.words);if(!Object.keys(g.skills).length)return '';
-  const row=(s,v)=>{const n=v?v[0]+v[1]:0,p=n?Math.round(v[0]/n*100):0;return `<div class="skr${n?'':' off'}"><span>${T.skill[s]}</span><div class="prog"><i style="width:${p}%"></i></div><b>${n?p+' %':s==='hablar'?T.soon:T.noData}</b></div>`};
+  const row=(s,v)=>{const n=v?v[0]+v[1]:0,p=n?Math.round(v[0]/n*100):0;return `<div class="skr${n?'':' off'}"><span>${T.skill[s]}</span><div class="prog"><i style="width:${p}%"></i></div><b>${n?p+' %':s==='hablar'?T.soon:'—'}</b></div>`};
   return `<section class="sk"><h2>${T.skillsH}</h2>${SKILLS.map(s=>row(s,g.skills[s])).join('')}${row('hablar')}<p>${T.wordsLine(ws.length,WORDS.size,ws.filter(known).length)}</p></section>`;
 }
 for(const l of L)for(const s of l.secs)for(const b of s.b)for(const i of [...(b.t==='snd'?b.items.flatMap(r=>r[2]):b.items||[]),...(b.lines||[]).map(x=>x.slice(1))])PY[i[0]]=i[1];
@@ -364,7 +428,7 @@ function renderEnd(){
   const redo=qs.length?`<button class="btn" id="redo">${T.redo}</button>`:'',again=`<button class="btn" id="again">${T.again}</button>`;
   /* the first action is the one to take: on after a good round, the mistakes again after a poor one */
   const acts=(good?[next,redo,again]:[redo||again,redo?again:'',next]).filter(Boolean).map((b,i)=>i?b:b.replace('class="btn"','class="btn pri"')).join('');
-  document.body.classList.add('ended');
+  document.body.classList.add('ended');sync().catch(()=>{});
   $('#practice').innerHTML=`<div class="quiz end"><div class="ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" class="rg"/>${r.score?`<circle cx="60" cy="60" r="52" class="rv" pathLength="100" stroke-dasharray="${r.score/n*100} 100"/>`:''}</svg><p class="score">${r.score}<small> / ${n}</small></p></div><p class="qq">${msg}</p><div class="acts col">${acts}${les?`<button class="linkb" data-mode="learn">${T.back}</button>`:''}</div>${qs.length?`<p class="qk">${T.toReview}</p><div class="exs">${qs.map(fbItem).join('')}</div>`:''}</div>`;
   renderHero();window.scrollTo({top:0});
 }
@@ -399,8 +463,9 @@ function renderHome(){
   const title=nl?nl.title:v.u?T.reviewTitle(v.u.title):T.reviewAll;
   $('#home').innerHTML=`<div class="wrap"><div class="hhead"><h1>${esc(C.title)}</h1><div class="hprog"><div class="prog"><i style="width:${done/L.length*100}%"></i></div><span>${T.doneOf(done,L.length)}</span></div><div class="week">${week}<span class="ws">${streak?T.streak(streak):T.streakNone}</span></div></div>
 <button class="go" data-continue=""><span class="gk">${pos?T.resumeK:T.startK}</span><span class="gt"><span class="hz gn">${nl?nodeOf(nl):REV}</span><span>${nl?`<small>${T.unit(nl.u.n)} · ${T.lesson(nl.n)}</small>`:''}<b>${esc(title)}</b></span></span><span class="gb">${pos?T.cont:T.start}</span></button>
-${skillsHTML()}${pathHTML(nl)}
+${skillsHTML()}<div class="acct" id="acct"></div>${pathHTML(nl)}
 <div class="acts col hall"><button class="btn" data-review="">${T.reviewAll}${bestNum('r')?` · ${bestNum('r')}`:''}</button></div></div>`;
+  accountUI();
 }
 /* the side panel: the same path from inside any lesson, with the open lesson ringed, so that going to another one needs no way back */
 function drawer(open){
@@ -459,6 +524,7 @@ document.addEventListener('click',e=>{
   const t=e.target.closest('button');if(!t)return;
   const d=t.dataset;
   if(t.id==='nav')return drawer(true);
+  if(t.id==='logout')return logout();
   if(t.id==='dclose'||t.id==='dback')return drawer(false);
   if(d.continue!==undefined){const {v,pos}=resume();setView(v,true);if(pos&&pos.s>=0&&modeOf(v)==='learn')requestAnimationFrame(()=>toSec(pos.s,'instant'));return}
   if(d.home!==undefined)return setView({v:'home'},true);
@@ -498,5 +564,6 @@ document.addEventListener('keydown',e=>{
 addEventListener('hashchange',()=>route(false));
 if('scrollRestoration' in history)history.scrollRestoration='manual';  // the page restores the remembered section itself
 route(true);
+account();
 })();
 }
