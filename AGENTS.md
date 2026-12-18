@@ -103,7 +103,7 @@ after the push, as `docs/MAKING.md` describes.
 
 - Read `pieces/README.md` before building anything: it may already be there.
 - A change to `pieces/engine.js` or `pieces/engine.css` changes every course.
-  Open at least one course of each set after it, in Learn and in Practise.
+  Open at least one course of each set after it: a lesson page and a round.
 - In the same commit, bring the catalogue in `pieces/README.md` up to date and
   add an entry to its log: the date, what the learner gets, the functions and
   styles that carry it, the fields it reads, and which sets it works with.
@@ -146,7 +146,7 @@ A lesson
 - `secs`   sections `{"id", "h": heading, "b": [blocks]}`. A section is a concept of the
   lesson: its `id` is fixed like the lesson's (a new section takes an id not used before
   in that lesson), because the learner's graph counts answers under `<lesson id>/<section id>`;
-- `practice`  exercises for the Practise tab.
+- `practice`  exercises of the lesson's round.
 
 An item is always `[text in the language learnt, reading or "", meaning]`. Every
 block and exercise, with the fields it reads, is in `pieces/README.md`.

@@ -443,7 +443,8 @@ function answer(ok){
 /* the summary of a round: right answers, accuracy and time; then the words met, the missed ones in red, and the missed questions */
 function renderEnd(){
   const r=round,n=r.items.length,key=keyOf(cur),best=store.get(K+'-best',{});
-  if(!best[key]||r.score/n>best[key][0]/best[key][1]){best[key]=[r.score,n];store.set(K+'-best',best)}
+  /* a round of repeated mistakes is not a whole round: it does not set the best */
+  if(!r.redo&&(!best[key]||r.score/n>best[key][0]/best[key][1])){best[key]=[r.score,n];store.set(K+'-best',best)}
   const days=store.get(K+'-days',[]),d=day();if(!days.includes(d)){days.push(d);store.set(K+'-days',days.slice(-400))}
   const good=r.score>=n*.75,msg=r.score===n?T.msgPerfect:good?T.msgGood:T.msgAgain;
   const secs=Math.round((Date.now()-r.t0)/1000),time=`${String(Math.floor(secs/60)).padStart(2,'0')}:${String(secs%60).padStart(2,'0')}`;

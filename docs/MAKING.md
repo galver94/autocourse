@@ -199,7 +199,7 @@ The history of the repository holds the before and the after of each.
 
 Before anything is published it is opened in a browser driven by a script:
 
-- at 393 px and 320 px wide, in the light and the dark theme, and the picture
+- at 393 px and 320 px wide, in the dark theme, the only one since 2026-12-18, and the picture
   is looked at before it is shown to anyone;
 - every lesson is opened and a practice round is played in each course, with
   page errors and failed requests counted (none is the bar);
