@@ -9,33 +9,33 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 
 /* interface texts, by the language the knowledge set explains in (set.json "explained_in") */
 const STR={
-es:{lang:'es',menu:'Lecciones',menuAria:'Lecciones del curso',slow:'Audio lento',cardAria:'Escuchar la palabra clave',modeAria:'Modo',learn:'Aprender',practice:'Practicar',
+es:{lang:'es',menu:'Lecciones',menuAria:'Menú',slow:'Audio lento',cardAria:'Escuchar la palabra clave',signIn:'Entrar',
   loading:'Cargando audio…',loadFail:'No se pudo cargar el audio. ',retry:'Reintentar',stillLoading:'El audio aún se está cargando…',noVoice:'Este navegador no puede leer en voz alta.',
-  warn:'<b>Ojo.</b> ',good:'Bien',bad:'Mal',playDialog:'Escuchar el diálogo',next:'Siguiente: ',reviewAll:'Repaso general',toc:'Apartados',
-  gotIt:'¿Lo tienes?',gotItNote:'Haz una ronda de ejercicios con audio: escuchar, distinguir tonos y montar frases.',practiceLesson:n=>`Practicar la lección ${n}`,reviewUnit:'Repasar la unidad',
-  label:{tone:'Escucha y elige el tono',listen:'Escucha y elige el significado',hear:'Escucha y elige lo que oyes'},ask:{tone:'¿Qué tono oyes?',listen:'¿Qué significa?',hear:'¿Qué has oído?'},
-  againAria:'Escuchar otra vez',buildK:'Toca las piezas en orden para traducir',answerAria:'Tu respuesta',clear:'Borrar',check:'Comprobar',pickSay:'Escucha y responde',pickPlain:'Elige la correcta',
+  warn:'<b>Ojo.</b> ',good:'Bien',bad:'Mal',playDialog:'Escuchar el diálogo',next:'Siguiente: ',reviewAll:'Repaso general',
+  practiceLesson:n=>`Practicar la lección ${n}`,reviewUnit:'Repasar la unidad',lessonsPill:'Lecciones',reviewPill:'Repaso',backAria:'Volver',mapAria:'Unidades del curso',
+  label:{tone:'Escucha y elige el tono',listen:'Escucha y elige el significado',hear:'Escucha y elige lo que oyes'},
+  againAria:'Escuchar otra vez',buildK:'Toca las piezas en orden para traducir',answerAria:'Tu respuesta',check:'Comprobar',pickSay:'Escucha y responde',pickPlain:'Elige la correcta',mistakes:'Repaso de fallos',
   right:'¡Correcto!',wrong:'No exactamente',seeResult:'Ver resultado',cont:'Continuar',
   msgPerfect:'¡Perfecto! Puedes pasar a la siguiente.',msgGood:'Muy bien. Repite los fallos y sigue.',msgAgain:'Vuelve a escuchar la lección y haz otra ronda.',
-  result:'Resultado',toReview:'Para repasar, toca y escucha',back:'Volver a la lección',redo:'Repetir los fallos',again:'Otra ronda',
-  best:(a,b)=>`Mejor ronda: ${a} / ${b}`,noRounds:'Aún sin rondas',unit:n=>`Unidad ${n}`,lesson:n=>`Lección ${n}`,unitReview:'Repaso de la unidad',
-  kickReview:(n,t)=>`Unidad ${n} · ${t} · Repaso`,kickLesson:(n,t,i,all)=>`Unidad ${n} · ${t} · Lección ${i} de ${all}`,reviewTitle:t=>`Repaso: ${t}`,reviewSum:n=>`Ejercicios mezclados de las ${n} lecciones de esta unidad.`,
+  statRight:'Aciertos',statAcc:'Precisión',statTime:'Tiempo',summary:'Resumen',sumWords:'Palabras',toReview:'Para repasar, toca y escucha',finish:'Terminar',redo:'Repetir los fallos',again:'Otra ronda',
+  best:(a,b)=>`Mejor ronda: ${a} / ${b}`,noRounds:'Aún sin rondas',lesson:n=>`Lección ${n}`,unitReview:'Repaso de la unidad',
+  kickLesson:(n,t,i,all)=>`Unidad ${n} · ${t} · Lección ${i} de ${all}`,reviewSum:n=>`Ejercicios mezclados de las ${n} lecciones de esta unidad.`,
   slowShort:'Lento',quit:'Salir de la ronda',close:'Cerrar',saveK:'Entra para guardar tu progreso y seguirlo en cualquier dispositivo',hello:n=>`Hola, ${n}. Tu progreso se guarda en tu cuenta.`,logout:'Salir',skillsH:'Tus destrezas',skill:{oir:'Escuchar',leer:'Leer',escribir:'Escribir',hablar:'Hablar'},soon:'todavía no',
-  wordsLine:(a,b,c)=>`Palabras: ${a} practicadas de ${b}, ${c} dominadas`,allCourses:'Cursos',resumeK:'Sigue donde lo dejaste',startK:'Empieza aquí',start:'Empezar',
+  wordsLine:(a,b,c)=>`Palabras: ${a} practicadas de ${b}, ${c} dominadas`,allCourses:'Cursos',
   doneOf:(a,b)=>`${a} de ${b} lecciones`,streak:n=>n===1?'1 día seguido':`${n} días seguidos`,streakNone:'Haz hoy una ronda',days:['L','M','X','J','V','S','D']},
-zh:{lang:'zh-Hans',menu:'课程',menuAria:'课程目录',slow:'慢速',cardAria:'听关键词',modeAria:'模式',learn:'学习',practice:'练习',
+zh:{lang:'zh-Hans',menu:'课程',menuAria:'菜单',slow:'慢速',cardAria:'听关键词',signIn:'登录',
   loading:'正在加载声音…',loadFail:'声音加载失败。',retry:'重试',stillLoading:'声音还在加载…',noVoice:'这个浏览器不能朗读。',
-  warn:'<b>注意。</b>',good:'对',bad:'错',playDialog:'听对话',next:'下一课：',reviewAll:'总复习',toc:'本课内容',
-  gotIt:'学会了吗？',gotItNote:'做一轮练习：听、选、拼句子。',practiceLesson:n=>`练习第 ${n} 课`,reviewUnit:'复习本单元',
-  label:{listen:'听，然后选意思',hear:'听，然后选你听到的'},ask:{listen:'是什么意思？',hear:'你听到了什么？'},
-  againAria:'再听一遍',buildK:'按顺序点词块，翻译这句话',answerAria:'你的答案',clear:'清空',check:'检查',pickSay:'听，然后回答',pickPlain:'选出正确的',
+  warn:'<b>注意。</b>',good:'对',bad:'错',playDialog:'听对话',next:'下一课：',reviewAll:'总复习',
+  practiceLesson:n=>`练习第 ${n} 课`,reviewUnit:'复习本单元',lessonsPill:'课文',reviewPill:'复习',backAria:'返回',mapAria:'课程单元',
+  label:{listen:'听，然后选意思',hear:'听，然后选你听到的'},
+  againAria:'再听一遍',buildK:'按顺序点词块，翻译这句话',answerAria:'你的答案',check:'检查',pickSay:'听，然后回答',pickPlain:'选出正确的',mistakes:'错题重做',
   right:'答对了！',wrong:'不太对',seeResult:'看结果',cont:'继续',
   msgPerfect:'全对！可以学下一课了。',msgGood:'很好。把错题再做一遍，然后继续。',msgAgain:'再看一遍课文，然后再来一轮。',
-  result:'结果',toReview:'点一下，再听一遍',back:'回到课文',redo:'重做错题',again:'再来一轮',
-  best:(a,b)=>`最好成绩：${a} / ${b}`,noRounds:'还没有练习',unit:n=>`第 ${n} 单元`,lesson:n=>`第 ${n} 课`,unitReview:'单元复习',
-  kickReview:(n,t)=>`第 ${n} 单元 · ${t} · 复习`,kickLesson:(n,t,i,all)=>`第 ${n} 单元 · ${t} · 第 ${i} 课（共 ${all} 课）`,reviewTitle:t=>`复习：${t}`,reviewSum:n=>`本单元 ${n} 课的混合练习。`,
+  statRight:'答对',statAcc:'正确率',statTime:'用时',summary:'小结',sumWords:'单词',toReview:'点一下，再听一遍',finish:'完成',redo:'重做错题',again:'再来一轮',
+  best:(a,b)=>`最好成绩：${a} / ${b}`,noRounds:'还没有练习',lesson:n=>`第 ${n} 课`,unitReview:'单元复习',
+  kickLesson:(n,t,i,all)=>`第 ${n} 单元 · ${t} · 第 ${i} 课（共 ${all} 课）`,reviewSum:n=>`本单元 ${n} 课的混合练习。`,
   slowShort:'慢速',quit:'退出练习',close:'关闭',saveK:'登录后保存进度，换设备也能接着学',hello:n=>`${n}，你好。进度已保存到你的账号。`,logout:'退出',skillsH:'你的技能',skill:{oir:'听',leer:'读',escribir:'写',hablar:'说'},soon:'暂时没有',
-  wordsLine:(a,b,c)=>`单词：练过 ${a} / ${b}，已掌握 ${c}`,allCourses:'全部课程',resumeK:'接着上次学',startK:'从这里开始',start:'开始',
+  wordsLine:(a,b,c)=>`单词：练过 ${a} / ${b}，已掌握 ${c}`,allCourses:'全部课程',
   doneOf:(a,b)=>`已完成 ${a} / ${b} 课`,streak:n=>`连续 ${n} 天`,streakNone:'今天做一轮练习',days:['一','二','三','四','五','六','日']}
 };
 
@@ -57,28 +57,37 @@ try{
   document.body.insertAdjacentHTML('afterbegin','<p style="padding:24px;font:16px system-ui">No se pudo cargar el curso. · 课程加载失败。 <button onclick="location.reload()">↻</button></p>');
   return;
 }
-const T=STR[S.explained_in]||STR.es,CJK=S.script==='cjk',K=C.store,REV=CJK?'复习':'↻',JOIN=CJK?'':' ';
-const GRID='<svg aria-hidden="true"><use href="#tzg"/></svg>';
+const T=STR[S.explained_in]||STR.es,CJK=S.script==='cjk',K=C.store,JOIN=CJK?'':' ';
+/* small drawings: the speaker, the way back, the way on, the sign to repeat, the star, the cross, the sound as bars, the list, right and wrong */
+const SVG=(d,w=2.4)=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}" fill="none" stroke="currentColor" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const ICON='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+const CHEV=SVG('M15 5l-7 7 7 7',2.6),ARROW=SVG('M5 12h13M12 5l7 7-7 7'),REDO=SVG('M19.5 12a7.5 7.5 0 1 1-2.6-5.7M17.5 2.5v4.3h-4.3'),STARI='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.5l-5.9 3.2 1.2-6.6L2.5 9.5l6.6-.9z" fill="currentColor"/></svg>';
+const X='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#a3a3a3"/><path d="M8 8l8 8M16 8l-8 8" stroke="#121212" stroke-width="2.6" stroke-linecap="round"/></svg>';
+const WAVE='<svg viewBox="0 0 90 24" aria-hidden="true">'+[6,12,18,10,22,14,8,18,24,12,16,8,20,10,14,22,12,6,16,10,18,8,12].map((h,i)=>`<rect x="${i*4}" y="${12-h/2}" width="2" height="${h}" rx="1" fill="currentColor"/>`).join('')+'</svg>';
+const LIST='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h12M9 12h12M9 18h12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="3.6" cy="6" r="1.7" fill="currentColor"/><circle cx="3.6" cy="12" r="1.7" fill="currentColor"/><circle cx="3.6" cy="18" r="1.7" fill="currentColor"/></svg>';
+const TICK='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M7 12.5l3.3 3.3L17 9" fill="none" stroke="#10261a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const CROSS='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M8 8l8 8M16 8l-8 8" stroke="#2a1010" stroke-width="2.6" stroke-linecap="round"/></svg>';
+/* the flag of the language learnt (set.json "teaches"), round, in the top bar */
+const STAR='0,-1 .2245,-.309 .9511,-.309 .3633,.118 .5878,.809 0,.382 -.5878,.809 -.3633,.118 -.9511,-.309 -.2245,-.309';
+const FLAGS={es:'<rect width="100" height="100" fill="#f1bf00"/><rect width="100" height="25" fill="#aa151b"/><rect y="75" width="100" height="25" fill="#aa151b"/>',
+  zh:`<rect width="100" height="100" fill="#de2910"/>${[[35,37,0,17],[61,19,24,6],[72,31,46,6],[72,47,0,6],[61,59,24,6]].map(([x,y,r,s])=>`<polygon points="${STAR}" fill="#ffde00" transform="translate(${x} ${y}) rotate(${r}) scale(${s})"/>`).join('')}`};
+const FLAG=FLAGS[S.teaches]?`<svg class="flag" viewBox="0 0 100 100" aria-hidden="true">${FLAGS[S.teaches]}</svg>`:'';
 document.documentElement.lang=T.lang;document.title=C.title;document.body.classList.toggle('latin',!CJK);
-document.body.insertAdjacentHTML('afterbegin',`<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="tzg" viewBox="0 0 100 100"><path d="M50 0V100M0 50H100" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4" vector-effect="non-scaling-stroke"/></symbol></svg>
-<header class="top band">
-<div class="wrap bar"><a class="back" id="back" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="backT">${T.menu}</span></a><button id="quit" aria-label="${T.quit}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button><div class="prog"><i id="rprog"></i></div><span class="cnt" id="rcnt"></span><span id="status" role="status"></span><button class="slow" id="slow" aria-pressed="false" aria-label="${T.slow}">${T.slowShort}</button><button id="nav" aria-label="${T.menu}" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button></div>
+/* the page: the top bar (and, during a round, the bar of the round in its place), the menu and the sign-in box that drop from it, and one section per view */
+document.body.insertAdjacentHTML('afterbegin',`<header class="top">
+<div class="bar"><a class="brand" href="../../" aria-label="AutoCourse: ${T.allCourses}">AUTO<b>COURSE</b></a><span class="vr"></span><span class="grow"></span>${FLAG}<span id="acct"></span><button id="nav" aria-label="${T.menuAria}" aria-expanded="false" aria-controls="menu">${LIST}</button></div>
+<div class="rbar"><button id="quit" aria-label="${T.quit}">${X}</button><div class="prog"><i id="rprog"></i></div><span class="cnt" id="rcnt"></span><button class="slow" aria-pressed="false" aria-label="${T.slow}">${T.slowShort}</button></div>
+<p id="status" role="status"></p>
 </header>
-<div id="drawer" hidden><button class="dback" id="dback" aria-label="${T.close}"></button><aside class="dpanel" aria-label="${T.menu}"><div class="dhead"><b>${T.menu}</b><button id="dclose" aria-label="${T.close}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button></div><div id="dbody"></div></aside></div>
+<div id="menu" hidden><button class="mback" aria-label="${T.close}"></button><nav class="mlist" aria-label="${T.menuAria}"></nav></div>
+<div id="signbox" hidden><button class="mback" aria-label="${T.close}"></button><div class="sbox"><p>${T.saveK}</p><div id="gbtn"></div></div></div>
 <main>
-<section class="band" id="home" hidden></section>
-<section class="band" id="heroSec" style="padding-bottom:8px">
-<div class="hero">
-<button id="card" aria-label="${T.cardAria}"><span class="sq">${CJK?GRID:''}<span class="hz" id="cardHz"${CJK?'':` lang="${S.teaches}"`}></span><span class="ico" aria-hidden="true"></span></span><span class="cap" id="cardCap"></span></button>
-<div class="head"><p class="kick" id="kick"></p><h1 id="title">${esc(C.title)}</h1><p id="sum"></p></div>
-<div class="ctl"><div class="seg" role="group" aria-label="${T.modeAria}"><button data-mode="learn" id="mLearn">${T.learn}</button><button data-mode="practice" id="mPrac">${T.practice}</button></div><p class="best" id="best"></p>${S.reading==='pinyin'?`
-<p class="legend">Color del tono: <b class="t1">1.º alto</b><b class="t2">2.º sube</b><b class="t3">3.º baja-sube</b><b class="t4">4.º cae</b><b class="t5">neutro</b></p>`:''}</div>
-</div>
-</section>
-<section class="band" id="learn" style="padding-top:8px"></section>
-<section class="band" id="practice" hidden></section>
+<section id="home" hidden></section>
+<section id="unit" hidden></section>
+<section id="learn" hidden></section>
+<section id="practice" hidden></section>
 </main>
-<footer class="band foot"><div class="wrap">${esc(S.sound_note)}</div></footer>
+<footer class="foot">${esc(S.sound_note)}</footer>
 `);
 
 const U=C.units,L=[];
@@ -88,7 +97,6 @@ const fmt=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
-const ICON='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
 
 /* pinyin: colour each syllable by its tone */
 const V='aāáǎàeēéěèiīíǐìoōóǒòuūúǔùüǖǘǚǜ';
@@ -117,7 +125,7 @@ const vocabOf=l=>l.secs.flatMap(s=>s.b.filter(b=>b.t==='vocab').flatMap(b=>b.ite
    Kept under <store>-user: {v, skills:{skill:[right,wrong]}, words|concepts|lessons:{id:{skill:[right,wrong], t:last day}}}. */
 const WORDS=new Map();
 L.forEach(l=>{l.practice.forEach(q=>{q.l=l.id});l.secs.forEach((s,i)=>{s.cid=l.id+'/'+s.id;s.words=[];
-  s.b.filter(b=>b.t==='vocab').forEach(b=>b.items.forEach(it=>{let w=WORDS.get(it[0]);if(!w)WORDS.set(it[0],w={t:it[0],lesson:l.id});s.words.push(it[0])}))})});
+  s.b.filter(b=>b.t==='vocab').forEach(b=>b.items.forEach(it=>{let w=WORDS.get(it[0]);if(!w)WORDS.set(it[0],w={t:it[0],lesson:l.id,it});s.words.push(it[0])}))})});
 const normW=s=>s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 const WKEYS=[...WORDS.keys()].map(t=>({t,n:CJK?t:normW(t)})).filter(k=>k.n).sort((a,b)=>b.n.length-a.n.length),WMAX=WKEYS.length?WKEYS[0].n.length:0;
 /* the words of the set found in a text: the longest first, each stretch of text counted once */
@@ -139,11 +147,12 @@ function count(g,q,ok,ws,l){
   ws.forEach(w=>bump(g.words,w));
   if(l){bump(g.lessons,l.id);l.secs.filter(s=>s.words.some(w=>ws.includes(w))).forEach(s=>bump(g.concepts,s.cid))}
 }
-/* an answer goes into the graph and into what the server has not taken yet */
+/* an answer goes into the graph and into what the server has not taken yet; it gives back the words it counted */
 function learn(q,ok){
   const ws=wordsIn(textOf(q)),l=LB[q.l||(ws[0]&&WORDS.get(ws[0]).lesson)];
   for(const k of ['-user','-sync']){const g=store.get(K+k,emptyGraph());count(g,q,ok,ws,l);store.set(K+k,g)}
   pushSoon();
+  return ws;
 }
 
 /* THE ACCOUNT
@@ -181,22 +190,21 @@ async function enter(user){
   if(held&&held!==user.id)OWN.forEach(k=>localStorage.removeItem(K+k));
   ME=user;store.set(K+'-acct',user.id);
   await sync().catch(()=>{});
-  if(cur.v==='home')renderHome();
+  signbox(false);accountUI();
+  if(cur.v==='home')renderHome();else if(cur.v==='unit')renderUnit(cur.u);
 }
 async function account(){
   let me;try{me=await api('me')}catch{return}
   CID=me.client_id||'';
   if(me.user)await enter(me.user);else accountUI();
 }
-const gsi=()=>GSI||(GSI=new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://accounts.google.com/gsi/client?hl='+T.lang;s.async=true;s.onload=ok;s.onerror=no;document.head.append(s)}));
+const gsi=()=>GSI||(GSI=new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://accounts.google.com/gsi/client?hl='+T.lang;s.async=true;s.onload=ok;s.onerror=no;document.head.append(s)})
+  .then(()=>google.accounts.id.initialize({client_id:CID,callback:async r=>{try{await enter((await api('session',{credential:r.credential})).user)}catch{}}})));
+/* the account's place in the top bar: a button to sign in (it opens the sign-in box) or the learner's picture; the way out is in the menu */
 function accountUI(){
-  const el=$('#acct');if(!el||!CID)return;
-  if(ME){el.innerHTML=`${ME.picture?`<img src="${esc(ME.picture)}" alt="" referrerpolicy="no-referrer">`:''}<span>${esc(T.hello(ME.name||''))}</span><button class="linkb" id="logout">${T.logout}</button>`;return}
-  el.innerHTML=`<p>${T.saveK}</p><div id="gbtn"></div>`;
-  gsi().then(()=>{
-    google.accounts.id.initialize({client_id:CID,callback:async r=>{try{await enter((await api('session',{credential:r.credential})).user)}catch{}}});
-    google.accounts.id.renderButton($('#gbtn'),{theme:'outline',size:'large',shape:'pill',text:'continue_with',locale:T.lang==='zh-Hans'?'zh_CN':T.lang,width:String(Math.min(400,el.clientWidth||320))});
-  }).catch(()=>{el.innerHTML=''});
+  if(!CID)return;
+  $('#acct').innerHTML=ME?(ME.picture?`<img class="ava" src="${esc(ME.picture)}" alt="${esc(ME.name||'')}" referrerpolicy="no-referrer">`:`<span class="ava">${esc(((ME.name||'').trim()[0]||'?').toUpperCase())}</span>`)
+    :`<button class="sgn" id="signin" aria-expanded="false" aria-controls="signbox"><span>${T.signIn}</span></button>`;
 }
 async function logout(){
   await sync().catch(()=>{});
@@ -209,7 +217,7 @@ const known=e=>{const r=SKILLS.reduce((n,s)=>n+(e[s]?e[s][0]:0),0),w=SKILLS.redu
 function skillsHTML(){
   const g=userGraph(),ws=Object.values(g.words);if(!Object.keys(g.skills).length)return '';
   const row=(s,v)=>{const n=v?v[0]+v[1]:0,p=n?Math.round(v[0]/n*100):0;return `<div class="skr${n?'':' off'}"><span>${T.skill[s]}</span><div class="prog"><i style="width:${p}%"></i></div><b>${n?p+' %':s==='hablar'?T.soon:'—'}</b></div>`};
-  return `<section class="sk"><h2>${T.skillsH}</h2>${SKILLS.map(s=>row(s,g.skills[s])).join('')}${row('hablar')}<p>${T.wordsLine(ws.length,WORDS.size,ws.filter(known).length)}</p></section>`;
+  return `<section class="panel sk"><h2>${T.skillsH}</h2>${SKILLS.map(s=>row(s,g.skills[s])).join('')}${row('hablar')}<p>${T.wordsLine(ws.length,WORDS.size,ws.filter(known).length)}</p></section>`;
 }
 for(const l of L)for(const s of l.secs)for(const b of s.b)for(const i of [...(b.t==='snd'?b.items.flatMap(r=>r[2]):b.items||[]),...(b.lines||[]).map(x=>x.slice(1))])PY[i[0]]=i[1];
 
@@ -218,6 +226,7 @@ for(const l of L)for(const s of l.secs)for(const b of s.b)for(const i of [...(b.
 const AUD={},URLS={},LOADS={},GOT={};
 const st=$('#status'),A=new Audio();
 let slow=store.get(K+'-slow',false),onEl=null,stopPrev=null,dlgTok=0,needTok=0;
+for(const b of document.querySelectorAll('.slow'))b.setAttribute('aria-pressed',slow);
 function load(n){
   if(LOADS[n])return LOADS[n];
   return LOADS[n]=(async()=>{
@@ -356,18 +365,28 @@ const B={
   dialog:b=>`<div><button class="btn pall">${ICON}${T.playDialog}</button><div class="dlg">${b.lines.map(([s,zh,p,es])=>`<button class="it dl" data-k="${esc((s==='B'?'B|':'')+zh)}"><span class="sp s${s}">${s}</span><span><span class="hz">${esc(zh)}</span>${py(p)}<span class="es">${esc(es)}</span></span></button>`).join('')}</div></div>`
 };
 const nextBtn=l=>L[l.n]?`<button class="btn" data-lesson="${L[l.n].id}">${T.next}${esc(L[l.n].title)}</button>`:`<button class="btn" data-review="">${T.reviewAll}</button>`;
+/* a lesson's page: the way back to its unit, the summary in a banner, the key word to hear, the sections numbered, and a bar to practise */
 function renderLearn(l){
-  $('#learn').innerHTML=`<div class="wrap"><nav class="toc" aria-label="${T.toc}">${l.secs.map((s,i)=>`<button data-go="${i}">${esc(s.h)}</button>`).join('')}</nav>${l.secs.map((s,i)=>`<section class="sec" id="sec${i}"><h2>${esc(s.h)}</h2>${s.b.map(b=>B[b.t](b)).join('')}</section>`).join('')}<div class="sec"><h2>${T.gotIt}</h2><p class="note">${T.gotItNote}</p><div class="acts col"><button class="btn pri" data-mode="practice">${T.practiceLesson(l.n)}</button>${l.u.lessons.at(-1)===l?`<button class="btn" data-review="${l.u.id}">${T.reviewUnit}</button>`:''}${nextBtn(l)}</div></div></div>`;
+  const [zh,p,es]=l.key;
+  $('#learn').innerHTML=`<div class="col"><div class="uhd"><button class="chev" data-unit="${l.u.id}" aria-label="${T.backAria}: ${esc(l.u.title)}">${CHEV}</button><h1>${esc(l.title)}</h1><button class="slow" aria-pressed="${slow}" aria-label="${T.slow}">${T.slowShort}</button></div>
+<div class="banner"><small>${esc(T.kickLesson(l.u.n,l.u.title,l.n,L.length))}</small><p>${esc(l.sum)}</p></div>
+<div class="kwbox"><div class="kw"><button class="big" data-play="${esc(zh)}" aria-label="${T.cardAria}">${ICON}</button><button class="bub snd" id="card" data-k="${esc(zh)}">${py(p)}<span class="hz"${CJK?'':` lang="${S.teaches}"`}>${esc(zh)}</span><span class="es">${esc(es)}</span></button></div>
+<p class="best">${bestTxt(l.id)}</p>${S.reading==='pinyin'?`<p class="legend">Color del tono: <b class="t1">1.º alto</b><b class="t2">2.º sube</b><b class="t3">3.º baja-sube</b><b class="t4">4.º cae</b><b class="t5">neutro</b></p>`:''}</div>
+${l.secs.map((s,i)=>`<section class="sec" id="sec${i}"><h2>${i+1}. ${esc(s.h)}</h2>${s.b.map(b=>B[b.t](b)).join('')}</section>`).join('')}
+<div class="sec"><div class="acts col2">${l.u.lessons.at(-1)===l?`<button class="btn" data-review="${l.u.id}">${T.reviewUnit}</button>`:''}${nextBtn(l)}</div></div></div>
+<div class="footbar"><button class="pillb" data-mode="practice">${T.practiceLesson(l.n)}</button></div>`;
   numShow();
 }
 
-/* practice */
+/* practice: the learner chooses, presses the check button, and the answer comes up in a sheet */
 let round=null;
 const distinct=(pool,n,key,ex)=>{const seen=new Set(ex.filter(Boolean)),out=[];for(const x of shuffle(pool)){const ks=key(x).filter(Boolean);if(ks.some(k=>seen.has(k)))continue;ks.forEach(k=>seen.add(k));out.push(x);if(out.length===n)break}return out};
-function startRound(list,gesture){
+function startRound(list,gesture,redo){
   const ls=lessonsOf(cur);
   if(!list){const voc=ls.flatMap(vocabOf),na=voc.length>=4?3:0;list=shuffle([...shuffle(ls.flatMap(l=>l.practice)).slice(0,12-na),...shuffle(ls.flatMap(l=>vocabOf(l).map(x=>[x,l.id]))).slice(0,na).map(([x,lid],i)=>({k:i%2?'hear':'listen',it:x,pool:voc,l:lid}))])}
-  round={items:list,i:0,score:0,wrong:[]};renderQ(gesture);
+  /* words: every word met in the round, false once it was in a missed answer; t0: when the round began */
+  round={items:list,i:0,score:0,wrong:[],words:new Map(),t0:Date.now(),redo:!!redo};
+  document.body.classList.remove('ended');renderQ(gesture);
 }
 function prep(q){
   if(q.k==='tone')return {...q,audio:q.zh,opts:shuffle([1,2,3,4]).map(t=>({t,ok:t===q.tone}))};
@@ -376,19 +395,20 @@ function prep(q){
   if(q.k==='hear')return {...q,audio:q.it[0],opts:shuffle([q.it,...distinct(q.pool,3,x=>[x[0],x[1]],[q.it[0],q.it[1]])].map(x=>({o:[x[0],x[1]],ok:x===q.it})))};
   return {...q,bank:shuffle([...q.tiles,...(q.extra||[])]),placed:[]};
 }
+/* an option is short when a square card holds it: a tone, or a word of a few letters; short options go two by two, long ones in a list */
+const short=(q,o)=>{if(q.k==='tone')return true;const s=Array.isArray(o.o)?o.o[0]:String(o.o);return s.length<=(/[㐀-鿿]/.test(s)?4:11)};
 const optHtml=(q,o)=>q.k==='tone'?`${contour(o.t)}<span>${py(mark(q.base,o.t))}<span class="es">${o.t}.º tono</span></span>`:Array.isArray(o.o)?`<span><span class="hz">${esc(o.o[0])}</span>${py(o.o[1])}</span>`:`<span>${esc(o.o)}</span>`;
 const LABEL=T.label;
-const QQ=T.ask;
 function renderQ(gesture){
   const r=round;if(r.i>=r.items.length)return renderEnd();
-  const q=r.q=prep(r.items[r.i]);r.done=false;
+  const q=r.q=prep(r.items[r.i]);r.done=false;r.sel=null;
   $('#rprog').style.width=`${r.i/r.items.length*100}%`;$('#rcnt').textContent=`${r.i+1} / ${r.items.length}`;
-  const big=q.audio?`<button class="big" data-play="${esc(q.audio)}" aria-label="${T.againAria}">${ICON}</button>`:'';
-  const body=q.k==='build'
-    ?`<p class="qk">${T.buildK}</p><p class="qq">${esc(q.from)}</p><div class="ans" id="ans" aria-label="${T.answerAria}"></div><div class="bank" id="bank"></div><div class="acts" id="bacts"><button class="btn" id="clr">${T.clear}</button><button class="btn pri" id="chk" disabled>${T.check}</button></div>`
-    :`<p class="qk">${q.k==='pick'?(q.say?T.pickSay:T.pickPlain):LABEL[q.k]}</p><p class="qq">${esc(q.k==='pick'?q.q:QQ[q.k])}</p>${big}<div class="opts">${q.opts.map((o,i)=>`<button class="opt" data-o="${i}"><span class="n">${i+1}</span>${optHtml(q,o)}</button>`).join('')}</div>`;
-  $('#practice').innerHTML=`<div class="quiz" id="quiz">${body}<div id="fb"></div></div>`;
-  if(q.k==='build')renderBuild();
+  const build=q.k==='build';
+  const body=build
+    ?`<p class="src">${esc(q.from)}</p><div class="ans" id="ans" aria-label="${T.answerAria}"></div><div class="bank" id="bank"></div>`
+    :`<div class="stim">${q.audio?`<button class="big" data-play="${esc(q.audio)}" aria-label="${T.againAria}">${ICON}</button>`:''}${q.k==='pick'?`<p class="bub${q.audio?' snd':''}">${esc(q.q)}</p>`:`<button class="bub snd wave" data-play="${esc(q.audio)}" aria-label="${T.againAria}">${WAVE}</button>`}</div><div class="opts${q.opts.length%2===0&&q.opts.every(o=>short(q,o))?' g2':''}">${q.opts.map((o,i)=>`<button class="opt" data-o="${i}" aria-pressed="false">${optHtml(q,o)}</button>`).join('')}</div>`;
+  $('#practice').innerHTML=`<div class="quiz" id="quiz">${r.redo?`<p class="mrev">${T.mistakes}</p>`:''}<h2 class="qh">${build?T.buildK:q.k==='pick'?(q.say?T.pickSay:T.pickPlain):LABEL[q.k]}</h2>${body}</div><div class="footbar" id="qbar"><button class="pillb" id="chk" disabled>${T.check}</button></div><div id="fb"></div>`;
+  if(build)renderBuild();
   if(gesture&&q.audio)play(q.audio,$('.big'));
 }
 function renderBuild(){
@@ -405,91 +425,118 @@ function fbItem(q){
   if(q.k==='listen'||q.k==='hear')return it(q.it[0],...q.it);
   if(q.k==='build')return it(q.to,q.to,q.reading||'',q.from);
   const o=q.opts.find(x=>x.ok).o;
-  if(q.say)return it(q.say,q.say,PY[q.say]||'',Array.isArray(o)?'':o);
+  if(q.say)return it(q.say,q.say,PY[q.say]||'',Array.isArray(o)||o===PY[q.say]?'':o);
   if(Array.isArray(o))return it(o[0],o[0],o[1],'');
   return `<p><b>${esc(o)}</b></p>`;
 }
 function answer(ok){
   const r=round,q=r.q;if(r.done)return;r.done=true;
-  if(ok)r.score++;else r.wrong.push(r.items[r.i]);learn(q,ok);
+  if(ok)r.score++;else r.wrong.push(r.items[r.i]);
+  for(const w of learn(q,ok))r.words.set(w,ok&&r.words.get(w)!==false);
   $('#rprog').style.width=`${(r.i+1)/r.items.length*100}%`;
   const last=r.i+1>=r.items.length;
-  $('#fb').innerHTML=`<div class="fb ${ok?'ok':'no'}"><h3>${ok?T.right:T.wrong}</h3>${fbItem(q)}${q.why?`<p>${esc(q.why)}</p>`:''}<div class="acts"><button class="btn pri" id="next">${last?T.seeResult:T.cont}</button></div></div>`;
-  $('#quiz').classList.add('answered');document.documentElement.style.setProperty('--fbh',$('#fb .fb').offsetHeight+24+'px');$('#next').focus({preventScroll:true});
+  $('#qbar').hidden=true;
+  $('#fb').innerHTML=`<div class="fb ${ok?'ok':'no'}"><div class="fbt">${fbItem(q)}${q.why?`<p>${esc(q.why)}</p>`:''}</div><div class="fbb"><p class="fbh">${ok?TICK:CROSS}<b>${ok?T.right:T.wrong}</b></p><button class="pillb" id="next">${last?T.seeResult:T.cont}</button></div></div>`;
+  $('#quiz').classList.add('answered');document.documentElement.style.setProperty('--fbh',$('#fb .fb').offsetHeight+'px');$('#next').focus({preventScroll:true});
   const el=$('#fb [data-k]');if(el)play(el.dataset.k,el);
 }
+/* the summary of a round: right answers, accuracy and time; then the words met, the missed ones in red, and the missed questions */
 function renderEnd(){
   const r=round,n=r.items.length,key=keyOf(cur),best=store.get(K+'-best',{});
   if(!best[key]||r.score/n>best[key][0]/best[key][1]){best[key]=[r.score,n];store.set(K+'-best',best)}
   const days=store.get(K+'-days',[]),d=day();if(!days.includes(d)){days.push(d);store.set(K+'-days',days.slice(-400))}
   const good=r.score>=n*.75,msg=r.score===n?T.msgPerfect:good?T.msgGood:T.msgAgain;
-  const qs=r.wrong.map(prep),les=cur.v==='lesson';
-  const next=les?nextBtn(cur.l):`<button class="btn" data-home="">${T.menu}</button>`;
+  const secs=Math.round((Date.now()-r.t0)/1000),time=`${String(Math.floor(secs/60)).padStart(2,'0')}:${String(secs%60).padStart(2,'0')}`;
+  const qs=r.wrong.map(prep),les=cur.v==='lesson',ws=[...r.words].filter(([w])=>WORDS.has(w));
+  const next=les&&L[cur.l.n]?`<button class="btn" data-lesson="${L[cur.l.n].id}">${T.next}${esc(L[cur.l.n].title)}</button>`:'';
   const redo=qs.length?`<button class="btn" id="redo">${T.redo}</button>`:'',again=`<button class="btn" id="again">${T.again}</button>`;
   /* the first action is the one to take: on after a good round, the mistakes again after a poor one */
   const acts=(good?[next,redo,again]:[redo||again,redo?again:'',next]).filter(Boolean).map((b,i)=>i?b:b.replace('class="btn"','class="btn pri"')).join('');
+  const fin=les?`data-unit="${cur.l.u.id}"`:cur.u?`data-unit="${cur.u.id}"`:'data-home=""';
   document.body.classList.add('ended');sync().catch(()=>{});
-  $('#practice').innerHTML=`<div class="quiz end"><div class="ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" class="rg"/>${r.score?`<circle cx="60" cy="60" r="52" class="rv" pathLength="100" stroke-dasharray="${r.score/n*100} 100"/>`:''}</svg><p class="score">${r.score}<small> / ${n}</small></p></div><p class="qq">${msg}</p><div class="acts col">${acts}${les?`<button class="linkb" data-mode="learn">${T.back}</button>`:''}</div>${qs.length?`<p class="qk">${T.toReview}</p><div class="exs">${qs.map(fbItem).join('')}</div>`:''}</div>`;
-  renderHero();window.scrollTo({top:0});
+  $('#practice').innerHTML=`<div class="quiz end"><div class="hero"><span class="disc">${good?STARI:REDO}</span><p class="msg">${msg}</p></div><div class="stats"><div class="stat b"><b class="score">${r.score} / ${n}</b><span>${T.statRight}</span></div><div class="stat g"><b>${Math.round(r.score/n*100)} %</b><span>${T.statAcc}</span></div><div class="stat r"><b>${time}</b><span>${T.statTime}</span></div></div>
+<div class="acts col2">${acts}</div>
+${ws.length||qs.length?`<h2 class="sumt">${T.summary}</h2>`:''}
+${ws.length?`<div class="sumg w"><p class="sumh"><b>${T.sumWords}</b><span>${ws.length}</span></p>${ws.map(([w,ok])=>{const x=WORDS.get(w).it;return it(x[0],x[0],x[1],x[2],ok?'':'miss')}).join('')}</div>`:''}
+${qs.length?`<div class="sumg m"><p class="sumh"><b>${T.toReview}</b><span>${qs.length}</span></p>${qs.map(fbItem).join('')}</div>`:''}</div>
+<div class="footbar"><button class="pillb" ${fin}>${T.finish}</button></div>`;
+  window.scrollTo({top:0});
 }
 
-/* views and routing: #<lesson>, #<lesson>/practica, #repaso, #repaso/<unit>; the last place is remembered */
+/* views and routing: no link is the course's map; #u/<unit> a unit's page; #<lesson> and #<lesson>/practica a lesson and its round;
+   #repaso and #repaso/<unit> the reviews. The last lesson or review is remembered */
 let cur={v:''};
 const lessonsOf=v=>v.v==='lesson'?[v.l]:v.u?v.u.lessons:L;
 const keyOf=v=>v.v==='lesson'?v.l.id:v.u?'r:'+v.u.id:'r';
-const modeOf=v=>v.v==='review'?'practice':v.mode;
-const viewHash=v=>!v.v||v.v==='home'?'':v.v==='review'?(v.u?'repaso/'+v.u.id:'repaso'):v.l.id+(v.mode==='practice'?'/practica':'');
-const parseHash=h=>{const [a,b]=String(h||'').split('/');return a==='repaso'&&(!b||UB[b])?{v:'review',u:b?UB[b]:null}:LB[a]&&(!b||b==='practica')?{v:'lesson',l:LB[a],mode:b?'practice':'learn'}:null};
+const modeOf=v=>v.v==='home'||v.v==='unit'?v.v:v.v==='review'?'practice':v.mode;
+const viewHash=v=>!v.v||v.v==='home'?'':v.v==='unit'?'u/'+v.u.id:v.v==='review'?(v.u?'repaso/'+v.u.id:'repaso'):v.l.id+(v.mode==='practice'?'/practica':'');
+const parseHash=h=>{const [a,b]=String(h||'').split('/');return a==='u'&&UB[b]?{v:'unit',u:UB[b]}:a==='repaso'&&(!b||UB[b])?{v:'review',u:b?UB[b]:null}:LB[a]&&(!b||b==='practica')?{v:'lesson',l:LB[a],mode:b?'practice':'learn'}:null};
 const bestOf=k=>store.get(K+'-best',{})[k];
 const bestTxt=k=>{const b=bestOf(k);return b?T.best(b[0],b[1]):T.noRounds};
-const keySize=s=>CJK?(s.length>1?'clamp(64px,9vw,104px)':'clamp(110px,15vw,160px)'):s.length<=3?'clamp(72px,11vw,112px)':s.length<=8?'clamp(38px,6vw,60px)':'clamp(26px,4vw,40px)';
 const headH=()=>$('.top').offsetHeight;
 const toSec=(i,behavior)=>{const el=document.getElementById('sec'+i);if(el)window.scrollTo({top:el.getBoundingClientRect().top+scrollY-headH()-12,behavior})};
 
-/* the course's home: the path of units and lessons, what is done, the days practised and where to go on.
-   A lesson is done when its best round reaches three quarters; a day counts when a round is finished. */
+/* the course's home is its map: the units as stations on a trail, the one to go on with glowing; under it the general review,
+   the week and the skills. A lesson is done when its best round reaches three quarters; a day counts when a round is finished. */
 const day=(t=new Date())=>`${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,'0')}-${String(t.getDate()).padStart(2,'0')}`;
 const isDone=k=>{const b=bestOf(k);return !!b&&b[0]>=b[1]*.75};
-const resume=()=>{const pos=store.get(K+'-pos',null),v=parseHash(pos&&pos.h);return v?{v,pos}:{v:{v:'lesson',l:L.find(l=>!isDone(l.id))||L[0],mode:'learn'},pos:null}};
+/* the lesson to go on with: the one last opened while it is not done, else the first not done after it */
+const goOn=()=>{const pos=store.get(K+'-pos',null),v=parseHash(pos&&pos.h),l=v&&v.v==='lesson'?v.l:null;return l&&!isDone(l.id)?l:L.slice(l?l.n:0).find(x=>!isDone(x.id))||L.find(x=>!isDone(x.id))||l||L[0]};
 const bestNum=k=>{const x=bestOf(k);return x?`${x[0]} / ${x[1]}`:''};
 const nodeOf=l=>CJK&&l.key[0].length<=2?esc(l.key[0]):l.n;
-/* the path of units and lessons; `at` is the lesson to ring */
-const pathHTML=at=>U.map(u=>`<section class="hu"><div class="uh"><div><small>${T.unit(u.n)}</small><h2>${esc(u.title)}</h2></div><span class="uc">${u.lessons.filter(l=>isDone(l.id)).length} / ${u.lessons.length}</span></div><ol class="path">${u.lessons.map(l=>`<li><button class="pl${isDone(l.id)?' done':''}${l===at?' next':''}" data-lesson="${l.id}"><span class="node hz">${nodeOf(l)}</span><span class="pt"><small>${T.lesson(l.n)}</small><b>${esc(l.title)}</b></span><span class="pb">${bestNum(l.id)}</span></button></li>`).join('')}<li><button class="pl rev${isDone('r:'+u.id)?' done':''}" data-review="${u.id}"><span class="node hz">${REV}</span><span class="pt"><b>${T.unitReview}</b></span><span class="pb">${bestNum('r:'+u.id)}</span></button></li></ol></section>`).join('');
+const revCard=(u,cls='')=>{const k=u?'r:'+u.id:'r',b=bestOf(k);return `<button class="lc rev${cls}" data-review="${u?u.id:''}"><span class="lci">${REDO}</span><span class="lct"><b>${u?T.unitReview:T.reviewAll}</b><span class="lw">${b?T.best(b[0],b[1]):esc(u?T.reviewSum(u.lessons.length):C.review.sum)}</span></span><span class="lca">${ARROW}</span></button>`};
 function renderHome(){
-  const done=L.filter(l=>isDone(l.id)).length,{v,pos}=resume(),nl=v.v==='lesson'?v.l:null;
+  const done=L.filter(l=>isDone(l.id)).length,at=goOn().u;
   const days=new Set(store.get(K+'-days',[])),now=new Date(),mon=new Date(now);mon.setDate(now.getDate()-(now.getDay()+6)%7);
   let streak=0;for(const t=new Date(now);streak<1000;t.setDate(t.getDate()-1)){if(days.has(day(t)))streak++;else if(day(t)!==day(now))break}
   const week=T.days.map((n,i)=>{const t=new Date(mon);t.setDate(mon.getDate()+i);const k=day(t);return `<span class="wd${days.has(k)?' on':''}${k===day(now)?' today':''}"><i>${days.has(k)?'✓':''}</i>${n}</span>`}).join('');
-  const title=nl?nl.title:v.u?T.reviewTitle(v.u.title):T.reviewAll;
-  $('#home').innerHTML=`<div class="wrap"><div class="hhead"><h1>${esc(C.title)}</h1><div class="hprog"><div class="prog"><i style="width:${done/L.length*100}%"></i></div><span>${T.doneOf(done,L.length)}</span></div><div class="week">${week}<span class="ws">${streak?T.streak(streak):T.streakNone}</span></div></div>
-<button class="go" data-continue=""><span class="gk">${pos?T.resumeK:T.startK}</span><span class="gt"><span class="hz gn">${nl?nodeOf(nl):REV}</span><span>${nl?`<small>${T.unit(nl.u.n)} · ${T.lesson(nl.n)}</small>`:''}<b>${esc(title)}</b></span></span><span class="gb">${pos?T.cont:T.start}</span></button>
-${skillsHTML()}<div class="acct" id="acct"></div>${pathHTML(nl)}
-<div class="acts col hall"><button class="btn" data-review="">${T.reviewAll}${bestNum('r')?` · ${bestNum('r')}`:''}</button></div></div>`;
-  accountUI();
+  $('#home').innerHTML=`<div class="col"><div class="panel map"><div class="chead"><h1>${esc(C.title)}</h1><div class="hprog"><div class="prog"><i style="width:${done/L.length*100}%"></i></div><span>${T.doneOf(done,L.length)}</span></div></div>
+<div class="trailbox"><svg class="trail" aria-hidden="true"><path/></svg><ol aria-label="${T.mapAria}">${U.map((u,i)=>{const d=u.lessons.filter(l=>isDone(l.id)).length;return `<li class="${i%2?'r':'l'}"><button class="un${u===at?' cur':''}${d===u.lessons.length?' done':''}" data-unit="${u.id}"><span class="disc">${u.n}</span><span class="ut"><b>${esc(u.title)}</b><i>${d}/${u.lessons.length}</i></span></button></li>`}).join('')}</ol></div></div>
+${revCard(null)}
+<div class="panel wk"><h2>${streak?T.streak(streak):T.streakNone}</h2><div class="week">${week}</div></div>
+${skillsHTML()}</div>`;
+  drawTrail();
 }
-/* the side panel: the same path from inside any lesson, with the open lesson ringed, so that going to another one needs no way back */
-function drawer(open){
-  const d=$('#drawer');if(d.hidden===!open)return;
-  if(open)$('#dbody').innerHTML=pathHTML(cur.v==='lesson'?cur.l:null)+`<div class="acts col hall"><button class="btn" data-review="">${T.reviewAll}</button></div>`;
-  d.hidden=!open;$('#nav').setAttribute('aria-expanded',open);document.body.classList.toggle('drawn',open);
-  if(open){const at=$('#dbody .pl.next');if(at)at.scrollIntoView({block:'center'});$('#dclose').focus({preventScroll:true})}
+/* the dashed trail from each station to the next: down, across and down again */
+function drawTrail(){
+  const box=$('.trailbox');if(!box||$('#home').hidden)return;
+  const r=box.getBoundingClientRect(),ds=[...box.querySelectorAll('.disc')].map(d=>{const b=d.getBoundingClientRect();return {x:b.left+b.width/2-r.left,t:b.top-r.top,b:b.bottom-r.top}});
+  let p='';
+  for(let i=0;i+1<ds.length;i++){const a=ds[i],z=ds[i+1],y0=a.b+3,y1=z.t-3,ym=(y0+y1)/2,s=z.x>a.x?1:-1,k=Math.max(0,Math.min(16,(y1-y0)/2));
+    p+=`M${a.x} ${y0}V${ym-k}Q${a.x} ${ym} ${a.x+s*k} ${ym}H${z.x-s*k}Q${z.x} ${ym} ${z.x} ${ym+k}V${y1}`}
+  box.querySelector('.trail path').setAttribute('d',p);
 }
-
-function renderHero(){
-  const v=cur,rev=v.v==='review',l=rev?C.review:v.l,u=rev?v.u:v.l.u,[zh,p,es]=l.key;
-  $('#card').dataset.k=zh;$('#cardHz').textContent=zh;$('#cardHz').style.fontSize=keySize(zh);
-  $('#cardCap').innerHTML=`${py(p)}<span class="es">${esc(es)}</span>`;
-  $('#card .ico').innerHTML=ICON;
-  $('#kick').textContent=rev?(u?T.kickReview(u.n,u.title):T.reviewAll):T.kickLesson(u.n,u.title,v.l.n,L.length);
-  $('#title').textContent=rev&&u?T.reviewTitle(u.title):l.title;
-  $('#sum').textContent=rev&&u?T.reviewSum(u.lessons.length):l.sum;
-  $('#mLearn').hidden=rev;
-  $('#mLearn').setAttribute('aria-pressed',!rev&&v.mode==='learn');$('#mPrac').setAttribute('aria-pressed',rev||v.mode==='practice');
-  $('#best').textContent=bestTxt(keyOf(v));
+addEventListener('resize',drawTrail);
+if(document.fonts)document.fonts.ready.then(drawTrail);
+/* a unit's page: its lessons as cards (the one to go on with in amber, a done one with the sign to repeat), then its review */
+function renderUnit(u){
+  const g=goOn(),next=g.u===u?g:u.lessons.find(l=>!isDone(l.id));
+  const words=l=>vocabOf(l).slice(0,5).map(x=>esc(x[0])).join(CJK?' ':' · ');
+  $('#unit').innerHTML=`<div class="col"><div class="uhd"><button class="chev" data-home="" aria-label="${T.backAria}: ${T.menu}">${CHEV}</button><h1>${esc(u.title)}</h1></div>
+<p class="pill amber">${T.lessonsPill}</p>
+${u.lessons.map(l=>{const w=words(l);return `<button class="lc${isDone(l.id)?' done':''}${l===next?' next':''}" data-lesson="${l.id}"><span class="lci hz">${nodeOf(l)}</span><span class="lct"><small>${T.lesson(l.n)}${bestNum(l.id)?` · ${bestNum(l.id)}`:''}</small><b>${esc(l.title)}</b><span class="lw${w?' hz':''}">${w||esc(l.sum)}</span></span><span class="lca">${isDone(l.id)?REDO:ARROW}</span></button>`}).join('')}
+<p class="pill teal">${T.reviewPill}</p>
+${revCard(u)}</div>`;
+}
+/* the menu drops from the top bar: the map, the general review, the other courses, and the way out of the account */
+function menu(open){
+  const m=$('#menu');if(m.hidden===!open)return;
+  if(open){signbox(false);
+    m.querySelector('.mlist').innerHTML=`${ME?`<p class="mhello">${esc(T.hello(ME.name||''))}</p>`:''}<button data-home=""${cur.v!=='review'?' class="on"':''}>${T.menu}</button><button data-review=""${cur.v==='review'?' class="on"':''}>${T.reviewAll}</button><a href="../../">${T.allCourses}</a>${ME?`<button id="logout">${T.logout}</button>`:''}`}
+  m.hidden=!open;$('#nav').setAttribute('aria-expanded',open);document.body.classList.toggle('drawn',open);
+  if(open)m.querySelector('.mlist button').focus({preventScroll:true});
+}
+/* the sign-in box drops the same way; Google draws its own button in it */
+function signbox(open){
+  const b=$('#signbox');if(b.hidden===!open)return;
+  if(open)menu(false);
+  b.hidden=!open;document.body.classList.toggle('drawn',open);
+  const s=$('#signin');if(s)s.setAttribute('aria-expanded',open);
+  if(open)gsi().then(()=>google.accounts.id.renderButton($('#gbtn'),{theme:'outline',size:'large',shape:'pill',text:'continue_with',locale:T.lang==='zh-Hans'?'zh_CN':T.lang,width:String(Math.min(400,$('#gbtn').clientWidth||300))})).catch(()=>{});
 }
 /* where the reader is: the view and the last section whose heading has passed under the bar (-1: above the first) */
 function savePos(){
-  if(!cur.v||cur.v==='home')return;let s=-1;
+  if(!cur.v||cur.v==='home'||cur.v==='unit')return;let s=-1;
   if(modeOf(cur)==='learn'){const y=headH()+40;document.querySelectorAll('#learn .sec[id]').forEach((el,i)=>{if(el.getBoundingClientRect().top<=y)s=i})}
   store.set(K+'-pos',{h:viewHash(cur),s});
 }
@@ -497,67 +544,65 @@ function setView(v,gesture){
   const h=viewHash(v);
   if(location.hash.slice(1)!==h){if(gesture)location.hash=h;else history.replaceState(null,'','#'+h)}
   if(cur.v&&h===viewHash(cur)&&!gesture)return;
-  cur=v;dlgTok++;if(stopPrev)stopPrev();stopNum();drawer(false);
-  const home=v.v==='home',mode=home?'home':modeOf(v);
-  document.body.classList.toggle('practicing',mode==='practice');document.body.classList.remove('ended');
-  $('#home').hidden=!home;$('#heroSec').hidden=home;$('#learn').hidden=mode!=='learn';$('#practice').hidden=mode!=='practice';
-  $('#back').href=home?'../../':'#';$('#backT').textContent=home?T.allCourses:T.menu;
-  if(home){st.textContent='';renderHome();if(gesture)window.scrollTo({top:0});return}
-  renderHero();
+  cur=v;dlgTok++;if(stopPrev)stopPrev();stopNum();menu(false);signbox(false);
+  const mode=modeOf(v);
+  document.body.classList.toggle('practicing',mode==='practice');document.body.classList.toggle('learning',mode==='learn');document.body.classList.remove('ended');
+  for(const k of ['home','unit','learn','practice'])$('#'+k).hidden=k!==mode;
+  if(mode==='home'||mode==='unit'){st.textContent='';if(mode==='home')renderHome();else renderUnit(v.u);if(gesture)window.scrollTo({top:0});return}
   const ready=need(lessonsOf(v).map(l=>l.id));
   if(mode==='learn'){renderLearn(v.l);if(v.l.secs.some(s=>s.b.some(b=>b.t==='nums')))loadNums().catch(()=>{})}
   else{startRound(null,gesture);ready.then(ok=>{if(ok&&!gesture&&round&&round.i===0&&!round.done&&round.q.audio)play(round.q.audio,$('.big'))})}
-  if(gesture)window.scrollTo({top:0,behavior:'smooth'});
+  if(gesture)window.scrollTo({top:0});
   savePos();
 }
-/* a link to a lesson opens it; no link opens the course's home, whose first card leads back to the remembered place */
+/* a link to a lesson opens it; no link opens the course's map */
 function route(first){
   const pos=store.get(K+'-pos',null),v=parseHash(location.hash.slice(1))||{v:'home'};
   setView(v);
-  if(first&&v.v!=='home'&&pos&&pos.h===viewHash(v)&&pos.s>=0){toSec(pos.s,'instant');if(document.fonts)document.fonts.ready.then(()=>toSec(pos.s,'instant'))}
+  if(first&&v.v==='lesson'&&pos&&pos.h===viewHash(v)&&pos.s>=0){toSec(pos.s,'instant');if(document.fonts)document.fonts.ready.then(()=>toSec(pos.s,'instant'))}
 }
 let saveT=0;addEventListener('scroll',()=>{clearTimeout(saveT);saveT=setTimeout(savePos,200)},{passive:true});
-
-$('#slow').setAttribute('aria-pressed',slow);
 
 document.addEventListener('click',e=>{
   const t=e.target.closest('button');if(!t)return;
   const d=t.dataset;
-  if(t.id==='nav')return drawer(true);
+  if(t.id==='nav')return menu($('#menu').hidden);
+  if(t.id==='signin')return signbox($('#signbox').hidden);
+  if(t.classList.contains('mback')){menu(false);return signbox(false)}
   if(t.id==='logout')return logout();
-  if(t.id==='dclose'||t.id==='dback')return drawer(false);
-  if(d.continue!==undefined){const {v,pos}=resume();setView(v,true);if(pos&&pos.s>=0&&modeOf(v)==='learn')requestAnimationFrame(()=>toSec(pos.s,'instant'));return}
   if(d.home!==undefined)return setView({v:'home'},true);
-  if(t.id==='quit')return cur.v==='lesson'?setView({...cur,mode:'learn'},true):setView({v:'home'},true);
-  if(d.lesson)return setView({v:'lesson',l:LB[d.lesson],mode:'learn'},true);
+  if(d.unit)return setView({v:'unit',u:UB[d.unit]},true);
+  if(t.id==='quit')return setView(cur.v==='lesson'?{...cur,mode:'learn'}:cur.u?{v:'unit',u:cur.u}:{v:'home'},true);
+  /* the lesson last read opens at the section where the reader was */
+  if(d.lesson){const v={v:'lesson',l:LB[d.lesson],mode:'learn'},pos=store.get(K+'-pos',null);setView(v,true);if(pos&&pos.h===viewHash(v)&&pos.s>=0)requestAnimationFrame(()=>toSec(pos.s,'instant'));return}
   if(d.review!==undefined)return setView({v:'review',u:d.review?UB[d.review]:null},true);
   if(d.mode)return cur.v==='lesson'&&setView({...cur,mode:d.mode},true);
+  if(t.classList.contains('slow')){slow=!slow;store.set(K+'-slow',slow);for(const b of document.querySelectorAll('.slow'))b.setAttribute('aria-pressed',slow);A.playbackRate=slow?.7:1;return}
   if(d.num){$('#nIn').value=fmtNum(d.num);return playNum(numChunks(toZh(numShow())),$('#nPlay'))}
   if(t.id==='nPlay'){const n=numShow();return n===null?undefined:playNum(numChunks(toZh(n)),t)}
   if(d.k){dlgTok++;return play(d.k,t)}
   if(d.play)return play(d.play,t);
-  if(d.go)return toSec(d.go,'smooth');
   if(t.classList.contains('pall'))return playAll(t);
-  if(d.o&&round&&!round.done){const q=round.q,o=q.opts[+d.o];
-    for(const b of document.querySelectorAll('.opt')){b.disabled=true;const x=q.opts[+b.dataset.o];if(x.ok)b.classList.add('ok');else if(b===t)b.classList.add('no')}
-    return answer(o.ok)}
+  if(d.o&&round&&!round.done){round.sel=+d.o;for(const b of document.querySelectorAll('.opt'))b.setAttribute('aria-pressed',b===t);$('#chk').disabled=false;return}
   if(d.t&&round&&!round.done){const q=round.q,i=+d.t;if(q.placed.includes(i))return;q.placed.push(i);renderBuild();return play(tx(q.bank[i]))}
   if(d.u&&round&&!round.done){round.q.placed.splice(+d.u,1);return renderBuild()}
   switch(t.id){
-    case 'chk':{const q=round.q;const got=q.placed.map(i=>tx(q.bank[i])).join(JOIN),ok=got===q.tiles.map(tx).join(JOIN)||(q.alt||[]).includes(got);for(const b of document.querySelectorAll('.tile'))b.disabled=true;$('#bacts').hidden=true;$('#ans').style.borderColor=ok?'var(--ok)':'var(--bad)';return answer(ok)}
-    case 'clr':round.q.placed=[];return renderBuild();
+    case 'chk':{const q=round.q;if(round.done)return;
+      if(q.k==='build'){const got=q.placed.map(i=>tx(q.bank[i])).join(JOIN),ok=got===q.tiles.map(tx).join(JOIN)||(q.alt||[]).includes(got);for(const b of document.querySelectorAll('.tile'))b.disabled=true;$('#ans').classList.add(ok?'ok':'no');return answer(ok)}
+      if(round.sel===null)return;
+      for(const b of document.querySelectorAll('.opt')){b.disabled=true;const x=q.opts[+b.dataset.o];if(x.ok)b.classList.add('ok');else if(+b.dataset.o===round.sel)b.classList.add('no')}
+      return answer(q.opts[round.sel].ok)}
     case 'next':round.i++;renderQ(true);return window.scrollTo({top:0});
     case 'again':return startRound(null,true);
-    case 'redo':return startRound(shuffle(round.wrong),true);
+    case 'redo':return startRound(shuffle(round.wrong),true,true);
     case 'retry':return need(lessonsOf(cur).map(l=>l.id));
-    case 'slow':slow=!slow;store.set(K+'-slow',slow);t.setAttribute('aria-pressed',slow);A.playbackRate=slow?.7:1;return;
   }
 });
 document.addEventListener('input',e=>{if(e.target.id==='nIn')numShow()});
 document.addEventListener('keydown',e=>{
   if(e.key==='Enter'&&e.target.id==='nIn'){e.preventDefault();return $('#nPlay').click()}
-  if(e.key==='Escape'&&!$('#drawer').hidden){drawer(false);return $('#nav').focus()}
-  if(cur.v==='home'||modeOf(cur)!=='practice'||!round||e.altKey||e.ctrlKey||e.metaKey)return;
+  if(e.key==='Escape'&&!($('#menu').hidden&&$('#signbox').hidden)){menu(false);signbox(false);return $('#nav').focus()}
+  if(modeOf(cur)!=='practice'||!round||e.altKey||e.ctrlKey||e.metaKey)return;
   if(e.key==='Enter'){const b=$('#next')||(!round.done&&$('#chk:not(:disabled)'));if(b){e.preventDefault();b.click()}return}
   const k=+e.key;if(k>=1&&k<=9){const b=$(`.opt[data-o="${k-1}"]`);if(b&&!b.disabled)b.click()}
 });
