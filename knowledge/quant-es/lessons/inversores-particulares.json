@@ -1,0 +1,139 @@
+{
+ "id": "inversores-particulares",
+ "key": [
+  "Presupuesto",
+  "",
+  "Coste anual (%)"
+ ],
+ "title": "Inversores particulares",
+ "sum": "Medir la carga de costes fijos.",
+ "requires": [
+  "derivados-y-criptomonedas"
+ ],
+ "secs": [
+  {
+   "id": "1",
+   "h": "Concepto",
+   "b": [
+    {
+     "t": "note",
+     "x": "Un inversor independiente puede esperar y agrupar órdenes. Con poco capital, mínimos por orden y suscripciones absorben una fracción importante del patrimonio."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "h": "Ejemplo",
+   "b": [
+    {
+     "t": "note",
+     "x": "Capital de 5.000 €. Añade una suscripción anual de 60 € a las comisiones de 1 € por operación. Divide por 5.000 y expresa en porcentaje."
+    },
+    {
+     "t": "note",
+     "x": "**Operaciones anuales** → **Coste anual (%)**. Por ejemplo: Coste anual (%) = 0,02 × 100 + 1,2 = 3,2."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "h": "Regla y trampa",
+   "b": [
+    {
+     "t": "note",
+     "x": "**Regla de investigación:** Incluir costes recurrentes incluso sin señales."
+    },
+    {
+     "t": "warn",
+     "x": "**Trampa:** Excluir suscripciones de la rentabilidad económica."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "h": "Fuente",
+   "b": [
+    {
+     "t": "note",
+     "x": "Trading Is Hazardous to Your Wealth: The Common Stock Investment Performance of Individual Investors (2000). doi:10.1111/0022-1082.00226"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "k": "pick",
+   "q": "Si duplicas capital con igual actividad y tarifas fijas, ¿qué ocurre?",
+   "opts": [
+    "La carga porcentual se divide por dos",
+    "La comisión en euros se duplica",
+    "El coste porcentual no cambia"
+   ],
+   "why": "El numerador permanece fijo. Una mejora bruta pequeña puede desaparecer al imputar infraestructura y operaciones."
+  },
+  {
+   "k": "pick",
+   "q": "Operaciones anuales = 100 → Coste anual (%) = ?",
+   "opts": [
+    "3,2",
+    "0,8",
+    "2",
+    "101,2"
+   ],
+   "why": "Coste anual (%) = 0,02 × 100 + 1,2 = 3,2"
+  },
+  {
+   "k": "pick",
+   "q": "Operaciones anuales = 50 → Coste anual (%) = ?",
+   "opts": [
+    "2,2",
+    "−0,2",
+    "1",
+    "51,2"
+   ],
+   "why": "Coste anual (%) = 0,02 × 50 + 1,2 = 2,2"
+  },
+  {
+   "k": "pick",
+   "q": "Operaciones anuales = 120 → Coste anual (%) = ?",
+   "opts": [
+    "3,6",
+    "1,2",
+    "2,4",
+    "121,2"
+   ],
+   "why": "Coste anual (%) = 0,02 × 120 + 1,2 = 3,6"
+  },
+  {
+   "k": "pick",
+   "q": "Operaciones anuales = 20 → Coste anual (%) = ?",
+   "opts": [
+    "1,6",
+    "−0,8",
+    "0,4",
+    "21,2"
+   ],
+   "why": "Coste anual (%) = 0,02 × 20 + 1,2 = 1,6"
+  },
+  {
+   "k": "pick",
+   "q": "¿Qué regla de investigación sale de esta lección?",
+   "opts": [
+    "Incluir costes recurrentes incluso sin señales",
+    "Permitir fills parciales y saldo pendiente",
+    "Guardar divisa y política de reinversión"
+   ],
+   "why": "Trampa a evitar: Excluir suscripciones de la rentabilidad económica."
+  },
+  {
+   "k": "pick",
+   "q": "¿Cuál es la trampa a evitar en esta lección?",
+   "opts": [
+    "Excluir suscripciones de la rentabilidad económica",
+    "Usar el último precio como fill seguro",
+    "Inferir todas las ventas por diferencia"
+   ],
+   "why": "Regla: Incluir costes recurrentes incluso sin señales."
+  }
+ ]
+}

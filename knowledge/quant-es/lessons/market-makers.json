@@ -1,0 +1,139 @@
+{
+ "id": "market-makers",
+ "key": [
+  "Inventario",
+  "",
+  "Saldo del ciclo (€)"
+ ],
+ "title": "Market makers",
+ "sum": "Descomponer el resultado de proveer liquidez.",
+ "requires": [
+  "fondos-e-inversores-institucionales"
+ ],
+ "secs": [
+  {
+   "id": "1",
+   "h": "Concepto",
+   "b": [
+    {
+     "t": "note",
+     "x": "Un proveedor publica precios de compra y venta. Mantener inventario lo expone a movimientos adversos y a negociar con participantes mejor informados."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "h": "Ejemplo",
+   "b": [
+    {
+     "t": "note",
+     "x": "Compra 100 unidades a 99,90 € y vende a 100,10 €. El margen bruto es 20 €. Resta en euros los costes totales de cobertura."
+    },
+    {
+     "t": "note",
+     "x": "**Coste de cobertura (€)** → **Saldo del ciclo (€)**. Por ejemplo: Saldo del ciclo (€) = −1 × 100 + 20 = −80."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "h": "Regla y trampa",
+   "b": [
+    {
+     "t": "note",
+     "x": "**Regla de investigación:** Actualizar posición con fills reales."
+    },
+    {
+     "t": "warn",
+     "x": "**Trampa:** Contabilizar ventas pendientes como ejecutadas."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "h": "Fuente",
+   "b": [
+    {
+     "t": "note",
+     "x": "Trading Is Hazardous to Your Wealth: The Common Stock Investment Performance of Individual Investors (2000). doi:10.1111/0022-1082.00226"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "k": "pick",
+   "q": "Solo se ejecuta la compra y el precio cae. ¿Ha ganado el spread?",
+   "opts": [
+    "No, conserva inventario expuesto",
+    "Sí, basta con cotizar ambos lados",
+    "Sí, la otra orden es obligatoria para el mercado"
+   ],
+   "why": "Dos cotizaciones no implican dos ejecuciones. La selección adversa puede dejar al proveedor en el lado perdedor."
+  },
+  {
+   "k": "pick",
+   "q": "Coste de cobertura (€) = 100 → Saldo del ciclo (€) = ?",
+   "opts": [
+    "−80",
+    "−120",
+    "−100",
+    "120"
+   ],
+   "why": "Saldo del ciclo (€) = −1 × 100 + 20 = −80"
+  },
+  {
+   "k": "pick",
+   "q": "Coste de cobertura (€) = 50 → Saldo del ciclo (€) = ?",
+   "opts": [
+    "−30",
+    "−70",
+    "−50",
+    "70"
+   ],
+   "why": "Saldo del ciclo (€) = −1 × 50 + 20 = −30"
+  },
+  {
+   "k": "pick",
+   "q": "Coste de cobertura (€) = 120 → Saldo del ciclo (€) = ?",
+   "opts": [
+    "−100",
+    "−140",
+    "−120",
+    "140"
+   ],
+   "why": "Saldo del ciclo (€) = −1 × 120 + 20 = −100"
+  },
+  {
+   "k": "pick",
+   "q": "Coste de cobertura (€) = 20 → Saldo del ciclo (€) = ?",
+   "opts": [
+    "0",
+    "−40",
+    "−20",
+    "40"
+   ],
+   "why": "Saldo del ciclo (€) = −1 × 20 + 20 = 0"
+  },
+  {
+   "k": "pick",
+   "q": "¿Qué regla de investigación sale de esta lección?",
+   "opts": [
+    "Actualizar posición con fills reales",
+    "Conservar tamaños por nivel",
+    "Exigir el registro de cobros además de precios"
+   ],
+   "why": "Trampa a evitar: Contabilizar ventas pendientes como ejecutadas."
+  },
+  {
+   "k": "pick",
+   "q": "¿Cuál es la trampa a evitar en esta lección?",
+   "opts": [
+    "Contabilizar ventas pendientes como ejecutadas",
+    "Rellenar toda la orden al tocar el límite",
+    "Comparar con Price Return en USD"
+   ],
+   "why": "Regla: Actualizar posición con fills reales."
+  }
+ ]
+}

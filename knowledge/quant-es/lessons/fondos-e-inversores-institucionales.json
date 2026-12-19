@@ -1,0 +1,139 @@
+{
+ "id": "fondos-e-inversores-institucionales",
+ "key": [
+  "Capacidad",
+  "",
+  "Uso del presupuesto (%)"
+ ],
+ "title": "Fondos e inversores institucionales",
+ "sum": "Estimar capacidad bajo un límite de participación.",
+ "requires": [
+  "inversores-particulares"
+ ],
+ "secs": [
+  {
+   "id": "1",
+   "h": "Concepto",
+   "b": [
+    {
+     "t": "note",
+     "x": "Un fondo grande puede mover el precio al ejecutar. El volumen diario medio orienta sobre capacidad, aunque se desconoce el volumen real del próximo día."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "h": "Ejemplo",
+   "b": [
+    {
+     "t": "note",
+     "x": "Con volumen medio de 10.000 títulos y participación hipotética del 5 %, el presupuesto diario es 500. Calcula qué porcentaje consumiría tu orden."
+    },
+    {
+     "t": "note",
+     "x": "**Títulos solicitados** → **Uso del presupuesto (%)**. Por ejemplo: Uso del presupuesto (%) = 0,2 × 100 = 20."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "h": "Regla y trampa",
+   "b": [
+    {
+     "t": "note",
+     "x": "**Regla de investigación:** Usar volumen conocido hasta ayer."
+    },
+    {
+     "t": "warn",
+     "x": "**Trampa:** Usar el volumen de cierre futuro."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "h": "Fuente",
+   "b": [
+    {
+     "t": "note",
+     "x": "Trading Is Hazardous to Your Wealth: The Common Stock Investment Performance of Individual Investors (2000). doi:10.1111/0022-1082.00226"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "k": "pick",
+   "q": "Si cae a la mitad el volumen previsto, ¿qué harías con la misma tasa?",
+   "opts": [
+    "Reducir el presupuesto diario a la mitad",
+    "Duplicar los títulos diarios",
+    "Mantenerlo porque el histórico basta"
+   ],
+   "why": "Una tasa fija escala con el volumen. Estimar con el volumen final de la misma sesión antes de operar introduce look-ahead bias."
+  },
+  {
+   "k": "pick",
+   "q": "Títulos solicitados = 100 → Uso del presupuesto (%) = ?",
+   "opts": [
+    "20",
+    "100",
+    "40",
+    "10"
+   ],
+   "why": "Uso del presupuesto (%) = 0,2 × 100 = 20"
+  },
+  {
+   "k": "pick",
+   "q": "Títulos solicitados = 50 → Uso del presupuesto (%) = ?",
+   "opts": [
+    "10",
+    "50",
+    "20",
+    "5"
+   ],
+   "why": "Uso del presupuesto (%) = 0,2 × 50 = 10"
+  },
+  {
+   "k": "pick",
+   "q": "Títulos solicitados = 120 → Uso del presupuesto (%) = ?",
+   "opts": [
+    "24",
+    "120",
+    "48",
+    "12"
+   ],
+   "why": "Uso del presupuesto (%) = 0,2 × 120 = 24"
+  },
+  {
+   "k": "pick",
+   "q": "Títulos solicitados = 20 → Uso del presupuesto (%) = ?",
+   "opts": [
+    "4",
+    "20",
+    "8",
+    "2"
+   ],
+   "why": "Uso del presupuesto (%) = 0,2 × 20 = 4"
+  },
+  {
+   "k": "pick",
+   "q": "¿Qué regla de investigación sale de esta lección?",
+   "opts": [
+    "Usar volumen conocido hasta ayer",
+    "Separar comisión de desviación frente al mid",
+    "Exigir conciliación y aprobación humana"
+   ],
+   "why": "Trampa a evitar: Usar el volumen de cierre futuro."
+  },
+  {
+   "k": "pick",
+   "q": "¿Cuál es la trampa a evitar en esta lección?",
+   "opts": [
+    "Usar el volumen de cierre futuro",
+    "Asignar el primer ask a todo el volumen",
+    "Tratar el split como pérdida realizada"
+   ],
+   "why": "Regla: Usar volumen conocido hasta ayer."
+  }
+ ]
+}

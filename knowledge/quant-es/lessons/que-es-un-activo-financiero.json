@@ -1,0 +1,137 @@
+{
+ "id": "que-es-un-activo-financiero",
+ "key": [
+  "Flujo total",
+  "",
+  "Beneficio bruto (€)"
+ ],
+ "title": "¿Qué es un activo financiero?",
+ "sum": "Separar precio, cobros y beneficio.",
+ "requires": [],
+ "secs": [
+  {
+   "id": "1",
+   "h": "Concepto",
+   "b": [
+    {
+     "t": "note",
+     "x": "Un activo financiero puede representar un derecho contractual de cobro o una participación residual. Su precio hoy refleja expectativas. Una promesa de pago también incorpora riesgo de impago."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "h": "Ejemplo",
+   "b": [
+    {
+     "t": "note",
+     "x": "Compras por 100 € y recibes 3 € durante el año. Al vender, suma el cobro y resta la inversión. Ignora impuestos y gastos en este primer modelo."
+    },
+    {
+     "t": "note",
+     "x": "**Precio de venta (€)** → **Beneficio bruto (€)**. Por ejemplo: Beneficio bruto (€) = 100 − 97 = 3."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "h": "Regla y trampa",
+   "b": [
+    {
+     "t": "note",
+     "x": "**Regla de investigación:** Exigir el registro de cobros además de precios."
+    },
+    {
+     "t": "warn",
+     "x": "**Trampa:** Usar únicamente cierres sin ajustar."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "h": "Fuente",
+   "b": [
+    {
+     "t": "note",
+     "x": "Trading Is Hazardous to Your Wealth: The Common Stock Investment Performance of Individual Investors (2000). doi:10.1111/0022-1082.00226"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "k": "pick",
+   "q": "Si vendes por 98 €, ¿por qué ganas dinero?",
+   "opts": [
+    "El cobro supera la caída del precio",
+    "Toda caída genera un beneficio fiscal",
+    "El precio inicial deja de importar"
+   ],
+   "why": "Pierdes 2 € en precio y cobras 3 €. Mirar solo la cotización oculta parte del retorno."
+  },
+  {
+   "k": "pick",
+   "q": "Precio de venta (€) = 100 → Beneficio bruto (€) = ?",
+   "opts": [
+    "3",
+    "197",
+    "100",
+    "6"
+   ],
+   "why": "Beneficio bruto (€) = 100 − 97 = 3"
+  },
+  {
+   "k": "pick",
+   "q": "Precio de venta (€) = 50 → Beneficio bruto (€) = ?",
+   "opts": [
+    "−47",
+    "147",
+    "50",
+    "−94"
+   ],
+   "why": "Beneficio bruto (€) = 50 − 97 = −47"
+  },
+  {
+   "k": "pick",
+   "q": "Precio de venta (€) = 120 → Beneficio bruto (€) = ?",
+   "opts": [
+    "23",
+    "217",
+    "120",
+    "46"
+   ],
+   "why": "Beneficio bruto (€) = 120 − 97 = 23"
+  },
+  {
+   "k": "pick",
+   "q": "Precio de venta (€) = 20 → Beneficio bruto (€) = ?",
+   "opts": [
+    "−77",
+    "117",
+    "20",
+    "−154"
+   ],
+   "why": "Beneficio bruto (€) = 20 − 97 = −77"
+  },
+  {
+   "k": "pick",
+   "q": "¿Qué regla de investigación sale de esta lección?",
+   "opts": [
+    "Exigir el registro de cobros además de precios",
+    "Actualizar posición con fills reales",
+    "Separar comisión de desviación frente al mid"
+   ],
+   "why": "Trampa a evitar: Usar únicamente cierres sin ajustar."
+  },
+  {
+   "k": "pick",
+   "q": "¿Cuál es la trampa a evitar en esta lección?",
+   "opts": [
+    "Usar únicamente cierres sin ajustar",
+    "Excluir suscripciones de la rentabilidad económica",
+    "Asignar el primer ask a todo el volumen"
+   ],
+   "why": "Regla: Exigir el registro de cobros además de precios."
+  }
+ ]
+}

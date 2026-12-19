@@ -1,0 +1,139 @@
+{
+ "id": "libro-de-ordenes",
+ "key": [
+  "Eventos",
+  "",
+  "Saldo en bid"
+ ],
+ "title": "Libro de órdenes",
+ "sum": "Reconstruir una cola tras eventos.",
+ "requires": [
+  "horarios-y-calendarios"
+ ],
+ "secs": [
+  {
+   "id": "1",
+   "h": "Concepto",
+   "b": [
+    {
+     "t": "note",
+     "x": "Un libro agrega órdenes vivas. Altas, cancelaciones y cruces cambian el saldo. Una instantánea no permite distinguir todas las causas de una caída de volumen."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "h": "Ejemplo",
+   "b": [
+    {
+     "t": "note",
+     "x": "Hay 120 títulos en bid. Entran 40, se ejecutan 10 y se cancelan x. Aplica los eventos en orden, sin órdenes ocultas."
+    },
+    {
+     "t": "note",
+     "x": "**Cancelaciones** → **Saldo en bid**. Por ejemplo: Saldo en bid = −1 × 100 + 150 = 50."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "h": "Regla y trampa",
+   "b": [
+    {
+     "t": "note",
+     "x": "**Regla de investigación:** Verificar secuencias y saldos no negativos."
+    },
+    {
+     "t": "warn",
+     "x": "**Trampa:** Inferir todas las ventas por diferencia."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "h": "Fuente",
+   "b": [
+    {
+     "t": "note",
+     "x": "A Taxonomy of Anomalies and Their Trading Costs (2015). doi:10.1093/rfs/hhv063"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "k": "pick",
+   "q": "Desaparecen 50 títulos sin un trade registrado. ¿Qué puedes concluir?",
+   "opts": [
+    "Una cancelación es posible, hay que comprobar eventos",
+    "Se vendieron 50 seguro",
+    "Alguien compró 50 seguro"
+   ],
+   "why": "La retirada de liquidez no implica negociación. Saltos en la secuencia de mensajes requieren reconstrucción antes de inferir flujo."
+  },
+  {
+   "k": "pick",
+   "q": "Cancelaciones = 100 → Saldo en bid = ?",
+   "opts": [
+    "50",
+    "−250",
+    "−100",
+    "250"
+   ],
+   "why": "Saldo en bid = −1 × 100 + 150 = 50"
+  },
+  {
+   "k": "pick",
+   "q": "Cancelaciones = 50 → Saldo en bid = ?",
+   "opts": [
+    "100",
+    "−200",
+    "−50",
+    "200"
+   ],
+   "why": "Saldo en bid = −1 × 50 + 150 = 100"
+  },
+  {
+   "k": "pick",
+   "q": "Cancelaciones = 120 → Saldo en bid = ?",
+   "opts": [
+    "30",
+    "−270",
+    "−120",
+    "270"
+   ],
+   "why": "Saldo en bid = −1 × 120 + 150 = 30"
+  },
+  {
+   "k": "pick",
+   "q": "Cancelaciones = 20 → Saldo en bid = ?",
+   "opts": [
+    "130",
+    "−170",
+    "−20",
+    "170"
+   ],
+   "why": "Saldo en bid = −1 × 20 + 150 = 130"
+  },
+  {
+   "k": "pick",
+   "q": "¿Qué regla de investigación sale de esta lección?",
+   "opts": [
+    "Verificar secuencias y saldos no negativos",
+    "Guardar fecha y flujo contractual",
+    "Documentar la regla de clasificación"
+   ],
+   "why": "Trampa a evitar: Inferir todas las ventas por diferencia."
+  },
+  {
+   "k": "pick",
+   "q": "¿Cuál es la trampa a evitar en esta lección?",
+   "opts": [
+    "Inferir todas las ventas por diferencia",
+    "Aplicar el total actual a toda la historia",
+    "Contabilizar ventas pendientes como ejecutadas"
+   ],
+   "why": "Regla: Verificar secuencias y saldos no negativos."
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "title": "Quant Academy · Financial Markets",
+ "knowledge": "quant-es",
+ "store": "quant",
+ "review": {
+  "key": [
+   "repasar",
+   "",
+   "Repaso"
+  ],
+  "title": "Repaso general",
+  "sum": "Preguntas mezcladas de todas las lecciones, para ver qué se ha quedado."
+ },
+ "units": [
+  {
+   "id": "activos-e-instrumentos",
+   "title": "Activos e instrumentos",
+   "lessons": [
+    "que-es-un-activo-financiero",
+    "acciones-propiedad-empresarial",
+    "etfs-e-indices",
+    "renta-fija-y-bonos",
+    "derivados-y-criptomonedas"
+   ]
+  },
+  {
+   "id": "participantes-del-mercado",
+   "title": "Participantes del mercado",
+   "lessons": [
+    "inversores-particulares",
+    "fondos-e-inversores-institucionales",
+    "market-makers",
+    "brokers-bolsas-y-custodia",
+    "quien-esta-al-otro-lado-de-una-operacion"
+   ]
+  },
+  {
+   "id": "ordenes-y-liquidez",
+   "title": "Órdenes y liquidez",
+   "lessons": [
+    "bid-ask-y-spread",
+    "market-orders",
+    "limit-orders",
+    "slippage-y-comisiones",
+    "liquidez-y-profundidad"
+   ]
+  },
+  {
+   "id": "estructura-y-ejecucion",
+   "title": "Estructura y ejecución",
+   "lessons": [
+    "horarios-y-calendarios",
+    "libro-de-ordenes",
+    "corporate-actions",
+    "benchmark-s-p-500",
+    "laboratorio-una-operacion-completa"
+   ]
+  }
+ ]
+}

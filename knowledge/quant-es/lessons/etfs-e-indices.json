@@ -1,0 +1,139 @@
+{
+ "id": "etfs-e-indices",
+ "key": [
+  "Vehículo pasivo",
+  "",
+  "Gasto aproximado (€)"
+ ],
+ "title": "ETFs e índices",
+ "sum": "Estimar el coste anual de un fondo.",
+ "requires": [
+  "acciones-propiedad-empresarial"
+ ],
+ "secs": [
+  {
+   "id": "1",
+   "h": "Concepto",
+   "b": [
+    {
+     "t": "note",
+     "x": "Un índice es una regla de cálculo. Un ETF tiene participaciones negociables y puede replicarlo con una cesta o contratos. Su cotización puede desviarse del valor liquidativo."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "h": "Ejemplo",
+   "b": [
+    {
+     "t": "note",
+     "x": "Mantén 5.000 € constantes un año. Cada punto básico de gastos equivale a 0,01 % del patrimonio. Multiplica el saldo por la tasa decimal."
+    },
+    {
+     "t": "note",
+     "x": "**Gastos anuales (pb)** → **Gasto aproximado (€)**. Por ejemplo: Gasto aproximado (€) = 0,5 × 100 = 50."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "h": "Regla y trampa",
+   "b": [
+    {
+     "t": "note",
+     "x": "**Regla de investigación:** Registrar ISIN y política de distribución."
+    },
+    {
+     "t": "warn",
+     "x": "**Trampa:** Enviar una orden al índice teórico."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "h": "Fuente",
+   "b": [
+    {
+     "t": "note",
+     "x": "Trading Is Hazardous to Your Wealth: The Common Stock Investment Performance of Individual Investors (2000). doi:10.1111/0022-1082.00226"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "k": "pick",
+   "q": "Dos fondos siguen el mismo índice. ¿Basta con elegir el menor TER?",
+   "opts": [
+    "También importan spread, impuestos y tracking difference",
+    "Sí, sus retornos son idénticos antes del TER",
+    "El TER cubre el spread del inversor"
+   ],
+   "why": "El TER recoge gastos corrientes. El spread se paga al negociar. Restar el TER otra vez a un NAV publicado neto duplicaría gastos."
+  },
+  {
+   "k": "pick",
+   "q": "Gastos anuales (pb) = 100 → Gasto aproximado (€) = ?",
+   "opts": [
+    "50",
+    "100",
+    "25",
+    "60"
+   ],
+   "why": "Gasto aproximado (€) = 0,5 × 100 = 50"
+  },
+  {
+   "k": "pick",
+   "q": "Gastos anuales (pb) = 50 → Gasto aproximado (€) = ?",
+   "opts": [
+    "25",
+    "50",
+    "12,5",
+    "35"
+   ],
+   "why": "Gasto aproximado (€) = 0,5 × 50 = 25"
+  },
+  {
+   "k": "pick",
+   "q": "Gastos anuales (pb) = 120 → Gasto aproximado (€) = ?",
+   "opts": [
+    "60",
+    "120",
+    "30",
+    "70"
+   ],
+   "why": "Gasto aproximado (€) = 0,5 × 120 = 60"
+  },
+  {
+   "k": "pick",
+   "q": "Gastos anuales (pb) = 20 → Gasto aproximado (€) = ?",
+   "opts": [
+    "10",
+    "20",
+    "5",
+    "0"
+   ],
+   "why": "Gasto aproximado (€) = 0,5 × 20 = 10"
+  },
+  {
+   "k": "pick",
+   "q": "¿Qué regla de investigación sale de esta lección?",
+   "opts": [
+    "Registrar ISIN y política de distribución",
+    "Documentar la regla de clasificación",
+    "Exigir ejecución posterior al cálculo"
+   ],
+   "why": "Trampa a evitar: Enviar una orden al índice teórico."
+  },
+  {
+   "k": "pick",
+   "q": "¿Cuál es la trampa a evitar en esta lección?",
+   "opts": [
+    "Enviar una orden al índice teórico",
+    "Contabilizar ventas pendientes como ejecutadas",
+    "Añadir el spread completo además de la desviación"
+   ],
+   "why": "Regla: Registrar ISIN y política de distribución."
+  }
+ ]
+}

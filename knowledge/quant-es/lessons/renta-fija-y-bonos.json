@@ -1,0 +1,139 @@
+{
+ "id": "renta-fija-y-bonos",
+ "key": [
+  "Vencimientos",
+  "",
+  "Valor actual (€)"
+ ],
+ "title": "Renta fija y bonos",
+ "sum": "Valorar un bono de cupón cero.",
+ "requires": [
+  "etfs-e-indices"
+ ],
+ "secs": [
+  {
+   "id": "1",
+   "h": "Concepto",
+   "b": [
+    {
+     "t": "note",
+     "x": "El bonista presta dinero al emisor. Un flujo fijo futuro vale menos hoy si aumenta la rentabilidad exigida, manteniendo riesgo y vencimiento constantes."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "h": "Ejemplo",
+   "b": [
+    {
+     "t": "note",
+     "x": "Un único pago dentro de un año se descuenta al 4 %. Divide el nominal por 1,04 para hallar el precio teórico sin impago."
+    },
+    {
+     "t": "note",
+     "x": "**Nominal (€)** → **Valor actual (€)**. Por ejemplo: Valor actual (€) = 0,9615 × 104 = 100."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "h": "Regla y trampa",
+   "b": [
+    {
+     "t": "note",
+     "x": "**Regla de investigación:** Guardar fecha y flujo contractual."
+    },
+    {
+     "t": "warn",
+     "x": "**Trampa:** Tratar el nominal como precio de venta garantizado hoy."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "h": "Fuente",
+   "b": [
+    {
+     "t": "note",
+     "x": "Trading Is Hazardous to Your Wealth: The Common Stock Investment Performance of Individual Investors (2000). doi:10.1111/0022-1082.00226"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "k": "pick",
+   "q": "El mercado pasa a exigir 6 %. ¿Qué cambia en el bono existente?",
+   "opts": [
+    "Baja el precio teórico",
+    "Aumenta el nominal",
+    "Sube el precio"
+   ],
+   "why": "Con un denominador mayor el mismo pago vale menos. Vender antes del vencimiento expone a pérdidas incluso sin impago."
+  },
+  {
+   "k": "pick",
+   "q": "Nominal (€) = 104 → Valor actual (€) = ?",
+   "opts": [
+    "100",
+    "104",
+    "200",
+    "50"
+   ],
+   "why": "Valor actual (€) = 0,9615 × 104 = 100"
+  },
+  {
+   "k": "pick",
+   "q": "Nominal (€) = 26 → Valor actual (€) = ?",
+   "opts": [
+    "25",
+    "26",
+    "50",
+    "12,5"
+   ],
+   "why": "Valor actual (€) = 0,9615 × 26 = 25"
+  },
+  {
+   "k": "pick",
+   "q": "Nominal (€) = 52 → Valor actual (€) = ?",
+   "opts": [
+    "50",
+    "52",
+    "100",
+    "25"
+   ],
+   "why": "Valor actual (€) = 0,9615 × 52 = 50"
+  },
+  {
+   "k": "pick",
+   "q": "Nominal (€) = 130 → Valor actual (€) = ?",
+   "opts": [
+    "125",
+    "130",
+    "250",
+    "62,5"
+   ],
+   "why": "Valor actual (€) = 0,9615 × 130 = 125"
+  },
+  {
+   "k": "pick",
+   "q": "¿Qué regla de investigación sale de esta lección?",
+   "opts": [
+    "Guardar fecha y flujo contractual",
+    "Guardar bid y ask simultáneos",
+    "Verificar secuencias y saldos no negativos"
+   ],
+   "why": "Trampa a evitar: Tratar el nominal como precio de venta garantizado hoy."
+  },
+  {
+   "k": "pick",
+   "q": "¿Cuál es la trampa a evitar en esta lección?",
+   "opts": [
+    "Tratar el nominal como precio de venta garantizado hoy",
+    "Sumar cada mensaje recibido",
+    "Extrapolar profundidad infinita"
+   ],
+   "why": "Regla: Guardar fecha y flujo contractual."
+  }
+ ]
+}

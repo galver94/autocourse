@@ -1,0 +1,139 @@
+{
+ "id": "acciones-propiedad-empresarial",
+ "key": [
+  "Capital social",
+  "",
+  "Participación (%)"
+ ],
+ "title": "Acciones: propiedad empresarial",
+ "sum": "Medir la participación tras una ampliación.",
+ "requires": [
+  "que-es-un-activo-financiero"
+ ],
+ "secs": [
+  {
+   "id": "1",
+   "h": "Concepto",
+   "b": [
+    {
+     "t": "note",
+     "x": "Una acción ordinaria representa una fracción de la empresa. En liquidación los acreedores cobran antes. El dividendo depende de una decisión societaria y puede ser cero."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "h": "Ejemplo",
+   "b": [
+    {
+     "t": "note",
+     "x": "Tras emitir acciones, la sociedad tiene 2.000 títulos de la misma clase. Divide tus títulos por el total nuevo y multiplica por 100."
+    },
+    {
+     "t": "note",
+     "x": "**Títulos propios** → **Participación (%)**. Por ejemplo: Participación (%) = 0,05 × 100 = 5."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "h": "Regla y trampa",
+   "b": [
+    {
+     "t": "note",
+     "x": "**Regla de investigación:** Actualizar el total en la fecha efectiva."
+    },
+    {
+     "t": "warn",
+     "x": "**Trampa:** Aplicar el total actual a toda la historia."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "h": "Fuente",
+   "b": [
+    {
+     "t": "note",
+     "x": "Trading Is Hazardous to Your Wealth: The Common Stock Investment Performance of Individual Investors (2000). doi:10.1111/0022-1082.00226"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "k": "pick",
+   "q": "Si se duplica el total y conservas tus títulos, ¿qué ocurre?",
+   "opts": [
+    "Tu porcentaje se reduce a la mitad",
+    "Tu patrimonio necesariamente se reduce a la mitad",
+    "Conservas el porcentaje"
+   ],
+   "why": "La empresa recibe recursos al emitir. La dilución porcentual por sí sola no determina el cambio de valor."
+  },
+  {
+   "k": "pick",
+   "q": "Títulos propios = 100 → Participación (%) = ?",
+   "opts": [
+    "5",
+    "100",
+    "10",
+    "2,5"
+   ],
+   "why": "Participación (%) = 0,05 × 100 = 5"
+  },
+  {
+   "k": "pick",
+   "q": "Títulos propios = 50 → Participación (%) = ?",
+   "opts": [
+    "2,5",
+    "50",
+    "5",
+    "1,25"
+   ],
+   "why": "Participación (%) = 0,05 × 50 = 2,5"
+  },
+  {
+   "k": "pick",
+   "q": "Títulos propios = 120 → Participación (%) = ?",
+   "opts": [
+    "6",
+    "120",
+    "12",
+    "3"
+   ],
+   "why": "Participación (%) = 0,05 × 120 = 6"
+  },
+  {
+   "k": "pick",
+   "q": "Títulos propios = 20 → Participación (%) = ?",
+   "opts": [
+    "1",
+    "20",
+    "2",
+    "0,5"
+   ],
+   "why": "Participación (%) = 0,05 × 20 = 1"
+  },
+  {
+   "k": "pick",
+   "q": "¿Qué regla de investigación sale de esta lección?",
+   "opts": [
+    "Actualizar el total en la fecha efectiva",
+    "Deduplicar por identificador de fill",
+    "Conservar tamaños por nivel"
+   ],
+   "why": "Trampa a evitar: Aplicar el total actual a toda la historia."
+  },
+  {
+   "k": "pick",
+   "q": "¿Cuál es la trampa a evitar en esta lección?",
+   "opts": [
+    "Aplicar el total actual a toda la historia",
+    "Usar el volumen de cierre futuro",
+    "Rellenar toda la orden al tocar el límite"
+   ],
+   "why": "Regla: Actualizar el total en la fecha efectiva."
+  }
+ ]
+}

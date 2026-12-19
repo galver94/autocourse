@@ -1,0 +1,139 @@
+{
+ "id": "horarios-y-calendarios",
+ "key": [
+  "Disponibilidad",
+  "",
+  "Minutos hasta señal"
+ ],
+ "title": "Horarios y calendarios",
+ "sum": "Calcular el instante de disponibilidad de una señal.",
+ "requires": [
+  "liquidez-y-profundidad"
+ ],
+ "secs": [
+  {
+   "id": "1",
+   "h": "Concepto",
+   "b": [
+    {
+     "t": "note",
+     "x": "Cierre, publicación y recepción son eventos distintos. Normaliza a UTC y conserva el huso de la bolsa para festivos y cambios de horario."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "h": "Ejemplo",
+   "b": [
+    {
+     "t": "note",
+     "x": "El cierre ocurre a las 16:00 locales. El proveedor entrega con retraso x y procesas durante 5 minutos. Mide el tiempo desde el cierre."
+    },
+    {
+     "t": "note",
+     "x": "**Retraso (min)** → **Minutos hasta señal**. Por ejemplo: Minutos hasta señal = 100 + 5 = 105."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "h": "Regla y trampa",
+   "b": [
+    {
+     "t": "note",
+     "x": "**Regla de investigación:** Exigir ejecución posterior al cálculo."
+    },
+    {
+     "t": "warn",
+     "x": "**Trampa:** Cruzar por fecha sin hora."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "h": "Fuente",
+   "b": [
+    {
+     "t": "note",
+     "x": "A Taxonomy of Anomalies and Their Trading Costs (2015). doi:10.1093/rfs/hhv063"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "k": "pick",
+   "q": "Tu señal usa el cierre definitivo. ¿Puedes simular la compra en esa misma subasta?",
+   "opts": [
+    "Busca la siguiente oportunidad negociable tras recibirla",
+    "Sí, ambas fechas coinciden",
+    "Sí, cambiando la zona horaria"
+   ],
+   "why": "La orden para la subasta habría requerido conocer el dato futuro. El siguiente día natural puede ser festivo."
+  },
+  {
+   "k": "pick",
+   "q": "Retraso (min) = 100 → Minutos hasta señal = ?",
+   "opts": [
+    "105",
+    "95",
+    "100",
+    "210"
+   ],
+   "why": "Minutos hasta señal = 100 + 5 = 105"
+  },
+  {
+   "k": "pick",
+   "q": "Retraso (min) = 50 → Minutos hasta señal = ?",
+   "opts": [
+    "55",
+    "45",
+    "50",
+    "110"
+   ],
+   "why": "Minutos hasta señal = 50 + 5 = 55"
+  },
+  {
+   "k": "pick",
+   "q": "Retraso (min) = 120 → Minutos hasta señal = ?",
+   "opts": [
+    "125",
+    "115",
+    "120",
+    "250"
+   ],
+   "why": "Minutos hasta señal = 120 + 5 = 125"
+  },
+  {
+   "k": "pick",
+   "q": "Retraso (min) = 20 → Minutos hasta señal = ?",
+   "opts": [
+    "25",
+    "15",
+    "20",
+    "50"
+   ],
+   "why": "Minutos hasta señal = 20 + 5 = 25"
+  },
+  {
+   "k": "pick",
+   "q": "¿Qué regla de investigación sale de esta lección?",
+   "opts": [
+    "Exigir ejecución posterior al cálculo",
+    "Registrar ISIN y política de distribución",
+    "Deduplicar por identificador de fill"
+   ],
+   "why": "Trampa a evitar: Cruzar por fecha sin hora."
+  },
+  {
+   "k": "pick",
+   "q": "¿Cuál es la trampa a evitar en esta lección?",
+   "opts": [
+    "Cruzar por fecha sin hora",
+    "Usar únicamente cierres sin ajustar",
+    "Usar el volumen de cierre futuro"
+   ],
+   "why": "Regla: Exigir ejecución posterior al cálculo."
+  }
+ ]
+}

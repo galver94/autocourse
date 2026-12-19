@@ -1,0 +1,139 @@
+{
+ "id": "benchmark-s-p-500",
+ "key": [
+  "Benchmark",
+  "",
+  "Retorno en EUR (%)"
+ ],
+ "title": "Benchmark: S&P 500",
+ "sum": "Convertir un índice Total Return a euros.",
+ "requires": [
+  "corporate-actions"
+ ],
+ "secs": [
+  {
+   "id": "1",
+   "h": "Concepto",
+   "b": [
+    {
+     "t": "note",
+     "x": "El S&P 500 Total Return reinvierte dividendos según su metodología. Para un inversor sin cobertura importa también el cambio. Un ETF UCITS de acumulación como iShares Core S&P 500 UCITS ETF USD (Acc), IE00B5BMR087, es una posible comparación invertible con gastos y tracking propios."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "h": "Ejemplo",
+   "b": [
+    {
+     "t": "note",
+     "x": "El índice en USD gana 10 %. El valor de un dólar en euros pasa de 100 céntimos a x. Multiplica 1,10 por x dividido entre 100, resta uno y expresa en porcentaje."
+    },
+    {
+     "t": "note",
+     "x": "**EUR por USD final (céntimos)** → **Retorno en EUR (%)**. Por ejemplo: Retorno en EUR (%) = 1,1 × 100 − 100 = 10."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "h": "Regla y trampa",
+   "b": [
+    {
+     "t": "note",
+     "x": "**Regla de investigación:** Guardar divisa y política de reinversión."
+    },
+    {
+     "t": "warn",
+     "x": "**Trampa:** Comparar con Price Return en USD."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "h": "Fuente",
+   "b": [
+    {
+     "t": "note",
+     "x": "A Taxonomy of Anomalies and Their Trading Costs (2015). doi:10.1093/rfs/hhv063"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "k": "pick",
+   "q": "¿Superar el índice en EUR demuestra alpha?",
+   "opts": [
+    "Hay que ajustar exposición, riesgo y costes",
+    "Sí, cualquier diferencial es alpha",
+    "Sí, si el ETF cotiza en EUR"
+   ],
+   "why": "La divisa de negociación no elimina el riesgo FX. El exceso bruto puede reflejar beta, factores o azar. Compara las mismas fechas y dividendos."
+  },
+  {
+   "k": "pick",
+   "q": "EUR por USD final (céntimos) = 100 → Retorno en EUR (%) = ?",
+   "opts": [
+    "10",
+    "210",
+    "110",
+    "0"
+   ],
+   "why": "Retorno en EUR (%) = 1,1 × 100 − 100 = 10"
+  },
+  {
+   "k": "pick",
+   "q": "EUR por USD final (céntimos) = 50 → Retorno en EUR (%) = ?",
+   "opts": [
+    "−45",
+    "155",
+    "55",
+    "−50"
+   ],
+   "why": "Retorno en EUR (%) = 1,1 × 50 − 100 = −45"
+  },
+  {
+   "k": "pick",
+   "q": "EUR por USD final (céntimos) = 120 → Retorno en EUR (%) = ?",
+   "opts": [
+    "32",
+    "232",
+    "132",
+    "20"
+   ],
+   "why": "Retorno en EUR (%) = 1,1 × 120 − 100 = 32"
+  },
+  {
+   "k": "pick",
+   "q": "EUR por USD final (céntimos) = 20 → Retorno en EUR (%) = ?",
+   "opts": [
+    "−78",
+    "122",
+    "22",
+    "−80"
+   ],
+   "why": "Retorno en EUR (%) = 1,1 × 20 − 100 = −78"
+  },
+  {
+   "k": "pick",
+   "q": "¿Qué regla de investigación sale de esta lección?",
+   "opts": [
+    "Guardar divisa y política de reinversión",
+    "Incluir costes recurrentes incluso sin señales",
+    "Ponderar precios por cantidad"
+   ],
+   "why": "Trampa a evitar: Comparar con Price Return en USD."
+  },
+  {
+   "k": "pick",
+   "q": "¿Cuál es la trampa a evitar en esta lección?",
+   "opts": [
+    "Comparar con Price Return en USD",
+    "Tratar el nominal como precio de venta garantizado hoy",
+    "Asignar una identidad institucional según el signo"
+   ],
+   "why": "Regla: Guardar divisa y política de reinversión."
+  }
+ ]
+}

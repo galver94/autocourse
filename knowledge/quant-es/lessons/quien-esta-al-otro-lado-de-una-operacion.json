@@ -1,0 +1,139 @@
+{
+ "id": "quien-esta-al-otro-lado-de-una-operacion",
+ "key": [
+  "Flujo de órdenes",
+  "",
+  "Flujo firmado"
+ ],
+ "title": "¿Quién está al otro lado de una operación?",
+ "sum": "Interpretar el flujo agresor sin inferir identidades.",
+ "requires": [
+  "brokers-bolsas-y-custodia"
+ ],
+ "secs": [
+  {
+   "id": "1",
+   "h": "Concepto",
+   "b": [
+    {
+     "t": "note",
+     "x": "Cada ejecución tiene comprador y vendedor. El agresor consume liquidez disponible. Puede buscar cobertura, rebalancear o responder a información privada."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "h": "Ejemplo",
+   "b": [
+    {
+     "t": "note",
+     "x": "De 150 títulos negociados, clasifica x como compras agresoras y el resto como ventas agresoras. Resta las segundas a las primeras."
+    },
+    {
+     "t": "note",
+     "x": "**Compras agresoras** → **Flujo firmado**. Por ejemplo: Flujo firmado = 2 × 100 − 150 = 50."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "h": "Regla y trampa",
+   "b": [
+    {
+     "t": "note",
+     "x": "**Regla de investigación:** Documentar la regla de clasificación."
+    },
+    {
+     "t": "warn",
+     "x": "**Trampa:** Asignar una identidad institucional según el signo."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "h": "Fuente",
+   "b": [
+    {
+     "t": "note",
+     "x": "Trading Is Hazardous to Your Wealth: The Common Stock Investment Performance of Individual Investors (2000). doi:10.1111/0022-1082.00226"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "k": "pick",
+   "q": "Predominan compras agresoras. ¿Demuestra información positiva?",
+   "opts": [
+    "No, desconocemos los motivos y la clasificación puede fallar",
+    "Sí, faltan vendedores",
+    "Sí, garantiza una subida"
+   ],
+   "why": "El signo describe quién inició el cruce. Una relación predictiva necesita validación futura neta de costes."
+  },
+  {
+   "k": "pick",
+   "q": "Compras agresoras = 100 → Flujo firmado = ?",
+   "opts": [
+    "50",
+    "350",
+    "200",
+    "−50"
+   ],
+   "why": "Flujo firmado = 2 × 100 − 150 = 50"
+  },
+  {
+   "k": "pick",
+   "q": "Compras agresoras = 50 → Flujo firmado = ?",
+   "opts": [
+    "−50",
+    "250",
+    "100",
+    "−100"
+   ],
+   "why": "Flujo firmado = 2 × 50 − 150 = −50"
+  },
+  {
+   "k": "pick",
+   "q": "Compras agresoras = 120 → Flujo firmado = ?",
+   "opts": [
+    "90",
+    "390",
+    "240",
+    "−30"
+   ],
+   "why": "Flujo firmado = 2 × 120 − 150 = 90"
+  },
+  {
+   "k": "pick",
+   "q": "Compras agresoras = 20 → Flujo firmado = ?",
+   "opts": [
+    "−110",
+    "190",
+    "40",
+    "−130"
+   ],
+   "why": "Flujo firmado = 2 × 20 − 150 = −110"
+  },
+  {
+   "k": "pick",
+   "q": "¿Qué regla de investigación sale de esta lección?",
+   "opts": [
+    "Documentar la regla de clasificación",
+    "Verificar secuencias y saldos no negativos",
+    "Registrar ISIN y política de distribución"
+   ],
+   "why": "Trampa a evitar: Asignar una identidad institucional según el signo."
+  },
+  {
+   "k": "pick",
+   "q": "¿Cuál es la trampa a evitar en esta lección?",
+   "opts": [
+    "Asignar una identidad institucional según el signo",
+    "Extrapolar profundidad infinita",
+    "Usar únicamente cierres sin ajustar"
+   ],
+   "why": "Regla: Documentar la regla de clasificación."
+  }
+ ]
+}

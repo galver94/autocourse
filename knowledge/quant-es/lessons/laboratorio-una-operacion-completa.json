@@ -1,0 +1,139 @@
+{
+ "id": "laboratorio-una-operacion-completa",
+ "key": [
+  "Auditoría",
+  "",
+  "P&L neto de negociación (€)"
+ ],
+ "title": "Laboratorio: una operación completa",
+ "sum": "Conciliar el resultado de una operación cerrada.",
+ "requires": [
+  "benchmark-s-p-500"
+ ],
+ "secs": [
+  {
+   "id": "1",
+   "h": "Concepto",
+   "b": [
+    {
+     "t": "note",
+     "x": "Desde la hipótesis hasta la liquidación registra señal, autorización, fills, efectivo y costes. Evalúa el riesgo antes de enviar una orden simulada."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "h": "Ejemplo",
+   "b": [
+    {
+     "t": "note",
+     "x": "Compra a 100,05 € y vende a 100,35 €. Ambos precios ya incluyen ejecución. Resta 1 € por cada una de las dos órdenes."
+    },
+    {
+     "t": "note",
+     "x": "**Títulos** → **P&L neto de negociación (€)**. Por ejemplo: P&L neto de negociación (€) = 0,3 × 100 − 2 = 28."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "h": "Regla y trampa",
+   "b": [
+    {
+     "t": "note",
+     "x": "**Regla de investigación:** Exigir conciliación y aprobación humana."
+    },
+    {
+     "t": "warn",
+     "x": "**Trampa:** Activar automáticamente tras un acierto."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "h": "Fuente",
+   "b": [
+    {
+     "t": "note",
+     "x": "A Taxonomy of Anomalies and Their Trading Costs (2015). doi:10.1093/rfs/hhv063"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "k": "pick",
+   "q": "Una operación resulta rentable. ¿Autoriza el despliegue?",
+   "opts": [
+    "Faltan pruebas independientes, estrés y seguimiento prospectivo",
+    "Sí, el P&L ya incluye comisiones",
+    "Sí, si repetimos el mismo backtest"
+   ],
+   "why": "Un solo resultado no identifica esperanza matemática. Incluye infraestructura, fiscalidad estimada, drawdown y un benchmark comparable antes de decidir."
+  },
+  {
+   "k": "pick",
+   "q": "Títulos = 100 → P&L neto de negociación (€) = ?",
+   "opts": [
+    "28",
+    "32",
+    "30",
+    "98"
+   ],
+   "why": "P&L neto de negociación (€) = 0,3 × 100 − 2 = 28"
+  },
+  {
+   "k": "pick",
+   "q": "Títulos = 50 → P&L neto de negociación (€) = ?",
+   "opts": [
+    "13",
+    "17",
+    "15",
+    "48"
+   ],
+   "why": "P&L neto de negociación (€) = 0,3 × 50 − 2 = 13"
+  },
+  {
+   "k": "pick",
+   "q": "Títulos = 120 → P&L neto de negociación (€) = ?",
+   "opts": [
+    "34",
+    "38",
+    "36",
+    "118"
+   ],
+   "why": "P&L neto de negociación (€) = 0,3 × 120 − 2 = 34"
+  },
+  {
+   "k": "pick",
+   "q": "Títulos = 20 → P&L neto de negociación (€) = ?",
+   "opts": [
+    "4",
+    "8",
+    "6",
+    "18"
+   ],
+   "why": "P&L neto de negociación (€) = 0,3 × 20 − 2 = 4"
+  },
+  {
+   "k": "pick",
+   "q": "¿Qué regla de investigación sale de esta lección?",
+   "opts": [
+    "Exigir conciliación y aprobación humana",
+    "Usar volumen conocido hasta ayer",
+    "Permitir fills parciales y saldo pendiente"
+   ],
+   "why": "Trampa a evitar: Activar automáticamente tras un acierto."
+  },
+  {
+   "k": "pick",
+   "q": "¿Cuál es la trampa a evitar en esta lección?",
+   "opts": [
+    "Activar automáticamente tras un acierto",
+    "Limitar la pérdida modelada al depósito",
+    "Usar el último precio como fill seguro"
+   ],
+   "why": "Regla: Exigir conciliación y aprobación humana."
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "id": "market-orders",
+ "key": [
+  "Barrido",
+  "",
+  "Desembolso (€)"
+ ],
+ "title": "Market orders",
+ "sum": "Calcular el importe al barrer dos niveles.",
+ "requires": [
+  "bid-ask-y-spread"
+ ],
+ "secs": [
+  {
+   "id": "1",
+   "h": "Concepto",
+   "b": [
+    {
+     "t": "note",
+     "x": "Una market order pide ejecución inmediata sin fijar precio máximo. Si agotas la oferta más barata, el resto busca la siguiente. Puede haber interrupciones o falta de contrapartida."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "h": "Ejemplo",
+   "b": [
+    {
+     "t": "note",
+     "x": "Hay 10 títulos a 100 € y 150 a 101 €. Compras los 10 primeros más x adicionales. Suma el importe de los dos bloques."
+    },
+    {
+     "t": "note",
+     "x": "**Títulos adicionales** → **Desembolso (€)**. Por ejemplo: Desembolso (€) = 101 × 100 + 1000 = 11 100."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "h": "Regla y trampa",
+   "b": [
+    {
+     "t": "note",
+     "x": "**Regla de investigación:** Ponderar precios por cantidad."
+    },
+    {
+     "t": "warn",
+     "x": "**Trampa:** Asignar el primer ask a todo el volumen."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "h": "Fuente",
+   "b": [
+    {
+     "t": "note",
+     "x": "A Taxonomy of Anomalies and Their Trading Costs (2015). doi:10.1093/rfs/hhv063"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "k": "pick",
+   "q": "¿Qué precio medio pagas por 20 títulos en total?",
+   "opts": [
+    "100,50 €",
+    "100 €",
+    "101 €"
+   ],
+   "why": "Divide 2.010 € por 20. Usar solo la primera oferta ignora el tamaño disponible y sesga el backtest."
+  },
+  {
+   "k": "pick",
+   "q": "Títulos adicionales = 100 → Desembolso (€) = ?",
+   "opts": [
+    "11 100",
+    "9100",
+    "10 100",
+    "1100"
+   ],
+   "why": "Desembolso (€) = 101 × 100 + 1000 = 11 100"
+  },
+  {
+   "k": "pick",
+   "q": "Títulos adicionales = 50 → Desembolso (€) = ?",
+   "opts": [
+    "6050",
+    "4050",
+    "5050",
+    "1050"
+   ],
+   "why": "Desembolso (€) = 101 × 50 + 1000 = 6050"
+  },
+  {
+   "k": "pick",
+   "q": "Títulos adicionales = 120 → Desembolso (€) = ?",
+   "opts": [
+    "13 120",
+    "11 120",
+    "12 120",
+    "1120"
+   ],
+   "why": "Desembolso (€) = 101 × 120 + 1000 = 13 120"
+  },
+  {
+   "k": "pick",
+   "q": "Títulos adicionales = 20 → Desembolso (€) = ?",
+   "opts": [
+    "3020",
+    "1020",
+    "2020",
+    "20"
+   ],
+   "why": "Desembolso (€) = 101 × 20 + 1000 = 3020"
+  },
+  {
+   "k": "pick",
+   "q": "¿Qué regla de investigación sale de esta lección?",
+   "opts": [
+    "Ponderar precios por cantidad",
+    "Guardar divisa y política de reinversión",
+    "Separar nocional y garantía"
+   ],
+   "why": "Trampa a evitar: Asignar el primer ask a todo el volumen."
+  },
+  {
+   "k": "pick",
+   "q": "¿Cuál es la trampa a evitar en esta lección?",
+   "opts": [
+    "Asignar el primer ask a todo el volumen",
+    "Inferir todas las ventas por diferencia",
+    "Enviar una orden al índice teórico"
+   ],
+   "why": "Regla: Ponderar precios por cantidad."
+  }
+ ]
+}

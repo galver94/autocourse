@@ -1,0 +1,139 @@
+{
+ "id": "bid-ask-y-spread",
+ "key": [
+  "Cotización",
+  "",
+  "Coste de ida y vuelta (€)"
+ ],
+ "title": "Bid, ask y spread",
+ "sum": "Calcular el coste de cruzar el spread.",
+ "requires": [
+  "quien-esta-al-otro-lado-de-una-operacion"
+ ],
+ "secs": [
+  {
+   "id": "1",
+   "h": "Concepto",
+   "b": [
+    {
+     "t": "note",
+     "x": "El bid es la mejor compra disponible y el ask la mejor venta. Una compra inmediata pequeña paga el ask. El punto medio sirve de referencia y puede no ser ejecutable."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "h": "Ejemplo",
+   "b": [
+    {
+     "t": "note",
+     "x": "Bid 99,95 €, ask 100,05 €. Compra y revende al instante sin cambios ni comisiones. Cada título pierde la diferencia de 0,10 €."
+    },
+    {
+     "t": "note",
+     "x": "**Títulos** → **Coste de ida y vuelta (€)**. Por ejemplo: Coste de ida y vuelta (€) = 0,1 × 100 = 10."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "h": "Regla y trampa",
+   "b": [
+    {
+     "t": "note",
+     "x": "**Regla de investigación:** Guardar bid y ask simultáneos."
+    },
+    {
+     "t": "warn",
+     "x": "**Trampa:** Usar el último precio como fill seguro."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "h": "Fuente",
+   "b": [
+    {
+     "t": "note",
+     "x": "A Taxonomy of Anomalies and Their Trading Costs (2015). doi:10.1093/rfs/hhv063"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "k": "pick",
+   "q": "¿Qué coste implícito tiene solo la compra frente al mid?",
+   "opts": [
+    "0,05 € por título",
+    "0,10 € por título",
+    "Cero si el broker no cobra"
+   ],
+   "why": "El mid vale 100 €. Cada lado paga medio spread en este caso simétrico. Simular ambos al mid sobreestima resultados."
+  },
+  {
+   "k": "pick",
+   "q": "Títulos = 100 → Coste de ida y vuelta (€) = ?",
+   "opts": [
+    "10",
+    "100",
+    "20",
+    "5"
+   ],
+   "why": "Coste de ida y vuelta (€) = 0,1 × 100 = 10"
+  },
+  {
+   "k": "pick",
+   "q": "Títulos = 50 → Coste de ida y vuelta (€) = ?",
+   "opts": [
+    "5",
+    "50",
+    "10",
+    "2,5"
+   ],
+   "why": "Coste de ida y vuelta (€) = 0,1 × 50 = 5"
+  },
+  {
+   "k": "pick",
+   "q": "Títulos = 120 → Coste de ida y vuelta (€) = ?",
+   "opts": [
+    "12",
+    "120",
+    "24",
+    "6"
+   ],
+   "why": "Coste de ida y vuelta (€) = 0,1 × 120 = 12"
+  },
+  {
+   "k": "pick",
+   "q": "Títulos = 20 → Coste de ida y vuelta (€) = ?",
+   "opts": [
+    "2",
+    "20",
+    "4",
+    "1"
+   ],
+   "why": "Coste de ida y vuelta (€) = 0,1 × 20 = 2"
+  },
+  {
+   "k": "pick",
+   "q": "¿Qué regla de investigación sale de esta lección?",
+   "opts": [
+    "Guardar bid y ask simultáneos",
+    "Verificar conservación del valor en el split",
+    "Guardar fecha y flujo contractual"
+   ],
+   "why": "Trampa a evitar: Usar el último precio como fill seguro."
+  },
+  {
+   "k": "pick",
+   "q": "¿Cuál es la trampa a evitar en esta lección?",
+   "opts": [
+    "Usar el último precio como fill seguro",
+    "Cruzar por fecha sin hora",
+    "Aplicar el total actual a toda la historia"
+   ],
+   "why": "Regla: Guardar bid y ask simultáneos."
+  }
+ ]
+}

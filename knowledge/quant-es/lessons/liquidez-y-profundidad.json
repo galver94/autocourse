@@ -1,0 +1,139 @@
+{
+ "id": "liquidez-y-profundidad",
+ "key": [
+  "Profundidad",
+  "",
+  "Reserva visible"
+ ],
+ "title": "Liquidez y profundidad",
+ "sum": "Medir la reserva de volumen visible.",
+ "requires": [
+  "slippage-y-comisiones"
+ ],
+ "secs": [
+  {
+   "id": "1",
+   "h": "Concepto",
+   "b": [
+    {
+     "t": "note",
+     "x": "La profundidad indica cantidades cotizadas a cada precio. Dos libros con el mismo spread pueden absorber tamaños muy distintos. Las ofertas pueden retirarse."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "h": "Ejemplo",
+   "b": [
+    {
+     "t": "note",
+     "x": "Hay 150 títulos visibles dentro de tu límite. Si nadie más opera ni cancela, resta tu compra para estimar la reserva restante."
+    },
+    {
+     "t": "note",
+     "x": "**Títulos comprados** → **Reserva visible**. Por ejemplo: Reserva visible = −1 × 100 + 150 = 50."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "h": "Regla y trampa",
+   "b": [
+    {
+     "t": "note",
+     "x": "**Regla de investigación:** Conservar tamaños por nivel."
+    },
+    {
+     "t": "warn",
+     "x": "**Trampa:** Extrapolar profundidad infinita."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "h": "Fuente",
+   "b": [
+    {
+     "t": "note",
+     "x": "A Taxonomy of Anomalies and Their Trading Costs (2015). doi:10.1093/rfs/hhv063"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "k": "pick",
+   "q": "¿Dos spreads iguales implican el mismo coste para una orden grande?",
+   "opts": [
+    "Depende también del volumen por nivel",
+    "Sí, el spread resume la liquidez",
+    "Sí, si ambos cotizan en euros"
+   ],
+   "why": "Con poca profundidad se alcanzan precios peores antes. La fotografía del libro no garantiza disponibilidad futura."
+  },
+  {
+   "k": "pick",
+   "q": "Títulos comprados = 100 → Reserva visible = ?",
+   "opts": [
+    "50",
+    "−250",
+    "−100",
+    "250"
+   ],
+   "why": "Reserva visible = −1 × 100 + 150 = 50"
+  },
+  {
+   "k": "pick",
+   "q": "Títulos comprados = 50 → Reserva visible = ?",
+   "opts": [
+    "100",
+    "−200",
+    "−50",
+    "200"
+   ],
+   "why": "Reserva visible = −1 × 50 + 150 = 100"
+  },
+  {
+   "k": "pick",
+   "q": "Títulos comprados = 120 → Reserva visible = ?",
+   "opts": [
+    "30",
+    "−270",
+    "−120",
+    "270"
+   ],
+   "why": "Reserva visible = −1 × 120 + 150 = 30"
+  },
+  {
+   "k": "pick",
+   "q": "Títulos comprados = 20 → Reserva visible = ?",
+   "opts": [
+    "130",
+    "−170",
+    "−20",
+    "170"
+   ],
+   "why": "Reserva visible = −1 × 20 + 150 = 130"
+  },
+  {
+   "k": "pick",
+   "q": "¿Qué regla de investigación sale de esta lección?",
+   "opts": [
+    "Conservar tamaños por nivel",
+    "Actualizar el total en la fecha efectiva",
+    "Actualizar posición con fills reales"
+   ],
+   "why": "Trampa a evitar: Extrapolar profundidad infinita."
+  },
+  {
+   "k": "pick",
+   "q": "¿Cuál es la trampa a evitar en esta lección?",
+   "opts": [
+    "Extrapolar profundidad infinita",
+    "Activar automáticamente tras un acierto",
+    "Excluir suscripciones de la rentabilidad económica"
+   ],
+   "why": "Regla: Conservar tamaños por nivel."
+  }
+ ]
+}

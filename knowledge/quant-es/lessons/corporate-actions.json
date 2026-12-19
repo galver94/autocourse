@@ -1,0 +1,139 @@
+{
+ "id": "corporate-actions",
+ "key": [
+  "Ajustes",
+  "",
+  "Títulos nuevos"
+ ],
+ "title": "Corporate actions",
+ "sum": "Ajustar cantidades en un split.",
+ "requires": [
+  "libro-de-ordenes"
+ ],
+ "secs": [
+  {
+   "id": "1",
+   "h": "Concepto",
+   "b": [
+    {
+     "t": "note",
+     "x": "En un split 3 por 1 cada acción se convierte en tres. En ausencia de otras noticias el precio de referencia se divide por tres. La riqueza mecánica se conserva."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "h": "Ejemplo",
+   "b": [
+    {
+     "t": "note",
+     "x": "El precio pasa de 90 a 30 €. Multiplica los títulos antiguos por tres. Comprueba el valor con ambos precios."
+    },
+    {
+     "t": "note",
+     "x": "**Títulos antiguos** → **Títulos nuevos**. Por ejemplo: Títulos nuevos = 3 × 100 = 300."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "h": "Regla y trampa",
+   "b": [
+    {
+     "t": "note",
+     "x": "**Regla de investigación:** Verificar conservación del valor en el split."
+    },
+    {
+     "t": "warn",
+     "x": "**Trampa:** Tratar el split como pérdida realizada."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "h": "Fuente",
+   "b": [
+    {
+     "t": "note",
+     "x": "A Taxonomy of Anomalies and Their Trading Costs (2015). doi:10.1093/rfs/hhv063"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "k": "pick",
+   "q": "¿Qué ocurre si aplicas el salto del precio bruto a cantidades constantes?",
+   "opts": [
+    "Aparece una pérdida ficticia cercana al 67 %",
+    "La rentabilidad es correcta",
+    "Se triplica la riqueza"
+   ],
+   "why": "La caída de precio compensa el aumento de unidades. No mezcles precios ajustados con una segunda contabilización del mismo evento."
+  },
+  {
+   "k": "pick",
+   "q": "Títulos antiguos = 100 → Títulos nuevos = ?",
+   "opts": [
+    "300",
+    "100",
+    "600",
+    "150"
+   ],
+   "why": "Títulos nuevos = 3 × 100 = 300"
+  },
+  {
+   "k": "pick",
+   "q": "Títulos antiguos = 50 → Títulos nuevos = ?",
+   "opts": [
+    "150",
+    "50",
+    "300",
+    "75"
+   ],
+   "why": "Títulos nuevos = 3 × 50 = 150"
+  },
+  {
+   "k": "pick",
+   "q": "Títulos antiguos = 120 → Títulos nuevos = ?",
+   "opts": [
+    "360",
+    "120",
+    "720",
+    "180"
+   ],
+   "why": "Títulos nuevos = 3 × 120 = 360"
+  },
+  {
+   "k": "pick",
+   "q": "Títulos antiguos = 20 → Títulos nuevos = ?",
+   "opts": [
+    "60",
+    "20",
+    "120",
+    "30"
+   ],
+   "why": "Títulos nuevos = 3 × 20 = 60"
+  },
+  {
+   "k": "pick",
+   "q": "¿Qué regla de investigación sale de esta lección?",
+   "opts": [
+    "Verificar conservación del valor en el split",
+    "Separar nocional y garantía",
+    "Guardar bid y ask simultáneos"
+   ],
+   "why": "Trampa a evitar: Tratar el split como pérdida realizada."
+  },
+  {
+   "k": "pick",
+   "q": "¿Cuál es la trampa a evitar en esta lección?",
+   "opts": [
+    "Tratar el split como pérdida realizada",
+    "Enviar una orden al índice teórico",
+    "Sumar cada mensaje recibido"
+   ],
+   "why": "Regla: Verificar conservación del valor en el split."
+  }
+ ]
+}

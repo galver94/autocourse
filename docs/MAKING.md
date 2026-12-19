@@ -68,6 +68,34 @@ three lessons are written (noun gender, plural, articles). It first spoke with
 the device's own voice, which was silent on its first learner's phone, so the
 same day it was recorded like the Mandarin course.
 
+### The financial markets course (19 December 2026)
+
+`courses/quant/` and `knowledge/quant-es/`: 20 lessons in four units, 140
+exercises, in Spanish. It is the first set that does not teach a language, so
+its `teaches` is not a language code and its top bar shows no flag.
+
+It was not written here. It came as the exported source of a course app made
+elsewhere, whose catalogue holds, for each lesson: a concept, a worked example,
+a straight-line model from one figure to another, one question with three
+answers and its reason, a research rule, a trap and a reference. A script used
+once, not kept, turned each lesson into four sections (concept, example, rule
+and trap, source) and seven `pick` exercises:
+
+- the lesson's own question;
+- four questions on its model, each with the right figure and three wrong
+  ones. In the app the learner types the figure; the engine has no exercise for
+  a typed number, so it became a choice;
+- two questions made here from the lesson's own texts: which rule, and which
+  trap, belongs to the lesson, against those of other lessons.
+
+Left out: the app's three narrated videos (the engine has no video piece), its
+spaced repetition and its points. No sound is recorded; the key idea of a
+lesson is read by the device's voice.
+
+Checked on 2026-12-19: `node tools/check.mjs` ends with `all good`; the course
+home, a unit, a lesson and a round were opened at 393 px, and the front page at
+393 and 360 px, none wider than the screen.
+
 ## The three parts, and how the split was checked
 
 The two courses were two copies of one page, each with its own `course.js`.
@@ -267,3 +295,6 @@ Two things learnt on the way:
 - The recorded Spanish has not been tried on an iPhone, which is where the
   device voice was silent.
 - A push by a second person has not been tried on either host.
+- The financial markets course has no exercise for a typed number and no
+  video piece, covers the first of the 24 topics of its source's plan, and its
+  figures and texts have not been read by someone who knows the subject.

@@ -1,0 +1,139 @@
+{
+ "id": "limit-orders",
+ "key": [
+  "Cola",
+  "",
+  "Títulos propios pendientes"
+ ],
+ "title": "Limit orders",
+ "sum": "Distinguir precio límite de ejecución.",
+ "requires": [
+  "market-orders"
+ ],
+ "secs": [
+  {
+   "id": "1",
+   "h": "Concepto",
+   "b": [
+    {
+     "t": "note",
+     "x": "Una compra limitada solo acepta precios iguales o inferiores al límite. Si queda en espera, otras órdenes al mismo precio pueden tener prioridad."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "h": "Ejemplo",
+   "b": [
+    {
+     "t": "note",
+     "x": "En una cola FIFO simplificada hay 10 títulos antes de ti y tu orden es de 150. Llegan más de 10 ventas compatibles. Descuenta la cola previa, sin cancelaciones."
+    },
+    {
+     "t": "note",
+     "x": "**Ventas que llegan** → **Títulos propios pendientes**. Por ejemplo: Títulos propios pendientes = −1 × 100 + 160 = 60."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "h": "Regla y trampa",
+   "b": [
+    {
+     "t": "note",
+     "x": "**Regla de investigación:** Permitir fills parciales y saldo pendiente."
+    },
+    {
+     "t": "warn",
+     "x": "**Trampa:** Rellenar toda la orden al tocar el límite."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "h": "Fuente",
+   "b": [
+    {
+     "t": "note",
+     "x": "A Taxonomy of Anomalies and Their Trading Costs (2015). doi:10.1093/rfs/hhv063"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "k": "pick",
+   "q": "El mínimo del día toca tu límite. ¿Prueba el fill completo?",
+   "opts": [
+    "No conoces cola ni volumen cruzado",
+    "Sí, siempre que sea una acción líquida",
+    "Sí, por definición de límite"
+   ],
+   "why": "Tocar un precio no agota toda su cola. En el caso propuesto se ejecutan x menos 10 y quedan 150 menos esa cantidad."
+  },
+  {
+   "k": "pick",
+   "q": "Ventas que llegan = 100 → Títulos propios pendientes = ?",
+   "opts": [
+    "60",
+    "−260",
+    "−100",
+    "260"
+   ],
+   "why": "Títulos propios pendientes = −1 × 100 + 160 = 60"
+  },
+  {
+   "k": "pick",
+   "q": "Ventas que llegan = 50 → Títulos propios pendientes = ?",
+   "opts": [
+    "110",
+    "−210",
+    "−50",
+    "210"
+   ],
+   "why": "Títulos propios pendientes = −1 × 50 + 160 = 110"
+  },
+  {
+   "k": "pick",
+   "q": "Ventas que llegan = 120 → Títulos propios pendientes = ?",
+   "opts": [
+    "40",
+    "−280",
+    "−120",
+    "280"
+   ],
+   "why": "Títulos propios pendientes = −1 × 120 + 160 = 40"
+  },
+  {
+   "k": "pick",
+   "q": "Ventas que llegan = 20 → Títulos propios pendientes = ?",
+   "opts": [
+    "140",
+    "−180",
+    "−20",
+    "180"
+   ],
+   "why": "Títulos propios pendientes = −1 × 20 + 160 = 140"
+  },
+  {
+   "k": "pick",
+   "q": "¿Qué regla de investigación sale de esta lección?",
+   "opts": [
+    "Permitir fills parciales y saldo pendiente",
+    "Exigir conciliación y aprobación humana",
+    "Incluir costes recurrentes incluso sin señales"
+   ],
+   "why": "Trampa a evitar: Rellenar toda la orden al tocar el límite."
+  },
+  {
+   "k": "pick",
+   "q": "¿Cuál es la trampa a evitar en esta lección?",
+   "opts": [
+    "Rellenar toda la orden al tocar el límite",
+    "Tratar el split como pérdida realizada",
+    "Tratar el nominal como precio de venta garantizado hoy"
+   ],
+   "why": "Regla: Permitir fills parciales y saldo pendiente."
+  }
+ ]
+}

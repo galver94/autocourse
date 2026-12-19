@@ -1,0 +1,139 @@
+{
+ "id": "brokers-bolsas-y-custodia",
+ "key": [
+  "Conciliación",
+  "",
+  "Posición económica"
+ ],
+ "title": "Brokers, bolsas y custodia",
+ "sum": "Reconciliar una orden parcial.",
+ "requires": [
+  "market-makers"
+ ],
+ "secs": [
+  {
+   "id": "1",
+   "h": "Concepto",
+   "b": [
+    {
+     "t": "note",
+     "x": "El broker canaliza la orden, el centro de negociación cruza intereses y el custodio mantiene el registro de activos. Ejecución y liquidación ocurren en momentos distintos."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "h": "Ejemplo",
+   "b": [
+    {
+     "t": "note",
+     "x": "Partes de 15 títulos y envías una compra de 150. Suma a la posición económica solo la cantidad confirmada, antes de liquidar."
+    },
+    {
+     "t": "note",
+     "x": "**Títulos ejecutados** → **Posición económica**. Por ejemplo: Posición económica = 100 + 15 = 115."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "h": "Regla y trampa",
+   "b": [
+    {
+     "t": "note",
+     "x": "**Regla de investigación:** Deduplicar por identificador de fill."
+    },
+    {
+     "t": "warn",
+     "x": "**Trampa:** Sumar cada mensaje recibido."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "h": "Fuente",
+   "b": [
+    {
+     "t": "note",
+     "x": "Trading Is Hazardous to Your Wealth: The Common Stock Investment Performance of Individual Investors (2000). doi:10.1111/0022-1082.00226"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "k": "pick",
+   "q": "El broker acusa recibo. ¿Puedes registrar los 150 títulos?",
+   "opts": [
+    "Espera confirmaciones de ejecución",
+    "Sí, la recepción garantiza precio",
+    "Sí, el custodio cubre el resto"
+   ],
+   "why": "Un acuse confirma recepción. Duplicar una notificación de fill también infla la cartera. Identifica cada ejecución una sola vez."
+  },
+  {
+   "k": "pick",
+   "q": "Títulos ejecutados = 100 → Posición económica = ?",
+   "opts": [
+    "115",
+    "85",
+    "100",
+    "230"
+   ],
+   "why": "Posición económica = 100 + 15 = 115"
+  },
+  {
+   "k": "pick",
+   "q": "Títulos ejecutados = 50 → Posición económica = ?",
+   "opts": [
+    "65",
+    "35",
+    "50",
+    "130"
+   ],
+   "why": "Posición económica = 50 + 15 = 65"
+  },
+  {
+   "k": "pick",
+   "q": "Títulos ejecutados = 120 → Posición económica = ?",
+   "opts": [
+    "135",
+    "105",
+    "120",
+    "270"
+   ],
+   "why": "Posición económica = 120 + 15 = 135"
+  },
+  {
+   "k": "pick",
+   "q": "Títulos ejecutados = 20 → Posición económica = ?",
+   "opts": [
+    "35",
+    "5",
+    "20",
+    "70"
+   ],
+   "why": "Posición económica = 20 + 15 = 35"
+  },
+  {
+   "k": "pick",
+   "q": "¿Qué regla de investigación sale de esta lección?",
+   "opts": [
+    "Deduplicar por identificador de fill",
+    "Exigir ejecución posterior al cálculo",
+    "Actualizar el total en la fecha efectiva"
+   ],
+   "why": "Trampa a evitar: Sumar cada mensaje recibido."
+  },
+  {
+   "k": "pick",
+   "q": "¿Cuál es la trampa a evitar en esta lección?",
+   "opts": [
+    "Sumar cada mensaje recibido",
+    "Añadir el spread completo además de la desviación",
+    "Activar automáticamente tras un acierto"
+   ],
+   "why": "Regla: Deduplicar por identificador de fill."
+  }
+ ]
+}

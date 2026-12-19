@@ -1,0 +1,139 @@
+{
+ "id": "derivados-y-criptomonedas",
+ "key": [
+  "Exposición",
+  "",
+  "Resultado teórico (€)"
+ ],
+ "title": "Derivados y criptomonedas",
+ "sum": "Comparar exposición y efectivo depositado.",
+ "requires": [
+  "renta-fija-y-bonos"
+ ],
+ "secs": [
+  {
+   "id": "1",
+   "h": "Concepto",
+   "b": [
+    {
+     "t": "note",
+     "x": "En spot adquieres el activo y asumes riesgo de custodia. Un futuro lineal da exposición contractual. El margen es garantía y una liquidación puede ocurrir antes del vencimiento."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "h": "Ejemplo",
+   "b": [
+    {
+     "t": "note",
+     "x": "Un futuro largo equivale a 2 unidades. Referencia inicial 100 € por unidad. Multiplica el cambio por 2 sin financiación ni liquidación anticipada."
+    },
+    {
+     "t": "note",
+     "x": "**Precio final (€)** → **Resultado teórico (€)**. Por ejemplo: Resultado teórico (€) = 2 × 100 − 200 = 0."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "h": "Regla y trampa",
+   "b": [
+    {
+     "t": "note",
+     "x": "**Regla de investigación:** Separar nocional y garantía."
+    },
+    {
+     "t": "warn",
+     "x": "**Trampa:** Limitar la pérdida modelada al depósito."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "h": "Fuente",
+   "b": [
+    {
+     "t": "note",
+     "x": "Trading Is Hazardous to Your Wealth: The Common Stock Investment Performance of Individual Investors (2000). doi:10.1111/0022-1082.00226"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "k": "pick",
+   "q": "Con margen de 20 €, ¿qué limita la pérdida contractual a 20 €?",
+   "opts": [
+    "Nada en el supuesto lineal",
+    "El depósito inicial",
+    "La negociación continua"
+   ],
+   "why": "Una caída de 15 € por unidad implica perder 30 €. El margen no constituye una protección de capital."
+  },
+  {
+   "k": "pick",
+   "q": "Precio final (€) = 100 → Resultado teórico (€) = ?",
+   "opts": [
+    "0",
+    "400",
+    "200",
+    "−100"
+   ],
+   "why": "Resultado teórico (€) = 2 × 100 − 200 = 0"
+  },
+  {
+   "k": "pick",
+   "q": "Precio final (€) = 50 → Resultado teórico (€) = ?",
+   "opts": [
+    "−100",
+    "300",
+    "100",
+    "−150"
+   ],
+   "why": "Resultado teórico (€) = 2 × 50 − 200 = −100"
+  },
+  {
+   "k": "pick",
+   "q": "Precio final (€) = 120 → Resultado teórico (€) = ?",
+   "opts": [
+    "40",
+    "440",
+    "240",
+    "−80"
+   ],
+   "why": "Resultado teórico (€) = 2 × 120 − 200 = 40"
+  },
+  {
+   "k": "pick",
+   "q": "Precio final (€) = 20 → Resultado teórico (€) = ?",
+   "opts": [
+    "−160",
+    "240",
+    "40",
+    "−180"
+   ],
+   "why": "Resultado teórico (€) = 2 × 20 − 200 = −160"
+  },
+  {
+   "k": "pick",
+   "q": "¿Qué regla de investigación sale de esta lección?",
+   "opts": [
+    "Separar nocional y garantía",
+    "Ponderar precios por cantidad",
+    "Verificar conservación del valor en el split"
+   ],
+   "why": "Trampa a evitar: Limitar la pérdida modelada al depósito."
+  },
+  {
+   "k": "pick",
+   "q": "¿Cuál es la trampa a evitar en esta lección?",
+   "opts": [
+    "Limitar la pérdida modelada al depósito",
+    "Asignar una identidad institucional según el signo",
+    "Cruzar por fecha sin hora"
+   ],
+   "why": "Regla: Separar nocional y garantía."
+  }
+ ]
+}

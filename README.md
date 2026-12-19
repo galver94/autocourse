@@ -10,6 +10,7 @@ Courses today
 
 - `courses/espanol/` Spanish from zero, grammar first, explained in Chinese.
 - `courses/chino/` Mandarin from zero, explained in Spanish.
+- `courses/quant/` Financial markets for quantitative investing, in Spanish.
 
 The site: https://autocourse.pages.dev (also at
 https://galver94.github.io/autocourse/, which follows `main` on every push).
