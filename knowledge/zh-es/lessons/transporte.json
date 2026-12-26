@@ -1,0 +1,57 @@
+{
+"id": "transporte", "key": ["车", "chē", "coche, vehículo"], "title": "El transporte: 车, 火车, 飞机, 怎么 y 和",
+"sum": "Nombrar los vehículos, decir en qué vas a un sitio y con quién, y preguntar «¿cómo?» con 怎么.",
+"audio": true,
+"secs": [
+{"id": "1", "h": "Vehículos: 车, 出租车, 火车 y 飞机", "b": [
+{"t": "note", "x": "**车 chē** es cualquier vehículo con ruedas y, si no se dice más, el coche: es el 车 de 开车. Con otra palabra delante nombra cada vehículo: **出租车**, el taxi, y **火车**, el tren. El avión es **飞机**, con el 机 de 手机 y de 机场."},
+{"t": "vocab", "items": [["车", "chē", "coche, vehículo"], ["出租车", "chūzūchē", "taxi (lit. «coche de alquiler»)"], ["火车", "huǒchē", "tren (lit. «vehículo de fuego»)"], ["飞机", "fēijī", "avión (lit. «máquina que vuela»)"]]},
+{"t": "note", "x": "Van en la frase como cualquier sustantivo, pero no se cuentan con 个: su clasificador llega más adelante. Quien viaja en un tren o en un avión está **上**, «encima»: 火车上, 飞机上."},
+{"t": "ex", "items": [["你有车吗？", "Nǐ yǒu chē ma?", "¿Tienes coche?"], ["他的新车很漂亮。", "Tā de xīn chē hěn piàoliang.", "Su coche nuevo (de él) es muy bonito."], ["这儿有出租车吗？", "Zhèr yǒu chūzūchē ma?", "¿Hay taxis aquí?"], ["机场有很多飞机。", "Jīchǎng yǒu hěn duō fēijī.", "En el aeropuerto hay muchos aviones."], ["我在火车上。", "Wǒ zài huǒchē shang.", "Estoy en el tren. (lit. «estoy encima del tren»)"], ["火车上人很多。", "Huǒchē shang rén hěn duō.", "En el tren hay mucha gente. (lit. «encima del tren la gente es mucha»)"]]}
+]},
+{"id": "2", "h": "Ir en un vehículo: 坐火车去", "b": [
+{"t": "note", "x": "Ya conoces **坐 zuò**, «sentarse». Con un vehículo detrás es tomarlo, ir en él de pasajero: 坐车, 坐火车, 坐飞机. Para decir en qué vas a un sitio no hay un «en»: se ponen **dos verbos seguidos, y primero el cómo**. «Voy a Pekín en tren» es 坐火车 + 去北京."},
+{"t": "ex", "items": [["我坐火车去北京。", "Wǒ zuò huǒchē qù Běijīng.", "Voy a Pekín en tren. (lit. «yo tomar tren ir Pekín»)"], ["她每天坐车来学校。", "Tā měitiān zuò chē lái xuéxiào.", "Ella viene a la escuela en coche cada día."], ["我们坐出租车回家吧。", "Wǒmen zuò chūzūchē huí jiā ba.", "Volvamos a casa en taxi."], ["他开车去公司。", "Tā kāichē qù gōngsī.", "Él va a la empresa en coche. (lit. «él conducir coche ir empresa»)"], ["你坐飞机去吗？", "Nǐ zuò fēijī qù ma?", "¿Vas en avión?"]]},
+{"t": "wrong", "good": ["我坐火车去北京。", "Wǒ zuò huǒchē qù Běijīng.", "Voy a Pekín en tren."], "bad": ["我去北京坐火车。", "el vehículo va delante de 去: así dicho, vas a Pekín para tomar allí un tren"]},
+{"t": "note", "x": "不, 想 y el día o la hora van delante del **primer** verbo. 不坐 suena **bú zuò**:"},
+{"t": "ex", "items": [["我不坐飞机去。", "Wǒ bú zuò fēijī qù.", "No voy en avión."], ["我想坐火车去。", "Wǒ xiǎng zuò huǒchē qù.", "Me gustaría ir en tren."], ["他明天坐飞机来西班牙。", "Tā míngtiān zuò fēijī lái Xībānyá.", "Él viene mañana a España en avión."]]},
+{"t": "warn", "x": "«Voy en coche» se dice de dos maneras: con **开车** conduces tú; con **坐车** te llevan.", "items": [["我开车去机场。", "Wǒ kāichē qù jīchǎng.", "Voy al aeropuerto en coche: conduzco yo."], ["我坐车去机场。", "Wǒ zuò chē qù jīchǎng.", "Voy al aeropuerto en coche: me llevan."]]}
+]},
+{"id": "3", "h": "¿Cómo? 怎么 + verbo", "b": [
+{"t": "note", "x": "**怎么 zěnme** es «cómo». Va **delante del verbo** y pregunta la manera de hacer algo; como toda palabra de pregunta, no lleva 吗. Con 去 pregunta en qué vas, y se contesta con el vehículo."},
+{"t": "vocab", "items": [["怎么", "zěnme", "cómo"]]},
+{"t": "note", "x": "Vale con cualquier verbo: 怎么说 es «cómo se dice». Para preguntar cómo se llega a un sitio, el sitio va primero: 机场怎么去？"},
+{"t": "ex", "items": [["你怎么去学校？", "Nǐ zěnme qù xuéxiào?", "¿Cómo vas a la escuela? (lit. «¿tú cómo ir escuela?»)"], ["我坐车去。", "Wǒ zuò chē qù.", "Voy en coche."], ["你们怎么来？", "Nǐmen zěnme lái?", "¿Cómo venís?"], ["你怎么回家？", "Nǐ zěnme huí jiā?", "¿Cómo vuelves a casa?"], ["请问，机场怎么去？", "Qǐngwèn, jīchǎng zěnme qù?", "Perdone, ¿cómo se va al aeropuerto? (lit. «¿el aeropuerto cómo ir?»)"], ["这个中文怎么说？", "Zhège Zhōngwén zěnme shuō?", "¿Cómo se dice esto en chino? (lit. «¿esto chino cómo decir?»)"]]},
+{"t": "warn", "x": "No confundas 怎么 con 怎么样. **怎么** va delante de un verbo y pregunta la manera; **怎么样** va al final y pregunta qué tal es algo.", "items": [["你怎么去？", "Nǐ zěnme qù?", "¿Cómo vas?"], ["这家饭馆怎么样？", "Zhè jiā fànguǎn zěnmeyàng?", "¿Qué tal este restaurante?"]]},
+{"t": "wrong", "good": ["你怎么去学校？", "Nǐ zěnme qù xuéxiào?", "¿Cómo vas a la escuela?"], "bad": ["你怎么样去学校？", "delante de un verbo va 怎么, no 怎么样"]}
+]},
+{"id": "4", "h": "Con quién: 和", "b": [
+{"t": "note", "x": "Hasta ahora **和 hé** unía dos nombres: «y». Delante de un verbo, **和 + persona** dice con quién se hace algo: es «con», y va **antes del verbo**, nunca al final como en español. «Conmigo» es 和我 y «contigo», 和你."},
+{"t": "ex", "items": [["我和朋友去公园。", "Wǒ hé péngyou qù gōngyuán.", "Voy al parque con un amigo. (lit. «yo con amigo ir parque»)"], ["你和谁去？", "Nǐ hé shéi qù?", "¿Con quién vas? (lit. «¿tú con quién ir?»)"], ["他和我说中文。", "Tā hé wǒ shuō Zhōngwén.", "Él habla chino conmigo."], ["我和姐姐坐火车去北京。", "Wǒ hé jiějie zuò huǒchē qù Běijīng.", "Voy a Pekín en tren con mi hermana mayor."]]},
+{"t": "wrong", "good": ["我和朋友去公园。", "Wǒ hé péngyou qù gōngyuán.", "Voy al parque con un amigo."], "bad": ["我去公园和朋友。", "和 + persona va delante del verbo, no al final"]},
+{"t": "note", "x": "Aquí se ve que 和 ya no es «y»: 不, 想 y el día van delante de 和, entre el sujeto y su compañía:"},
+{"t": "ex", "items": [["我不和他去。", "Wǒ bù hé tā qù.", "No voy con él."], ["你想和我们去吗？", "Nǐ xiǎng hé wǒmen qù ma?", "¿Te apetece ir con nosotros?"], ["我明天和老师吃饭。", "Wǒ míngtiān hé lǎoshī chīfàn.", "Mañana como con el profesor."]]},
+{"t": "warn", "x": "和 es «con» solo para la compañía. El vehículo no lleva 和, aunque en español se oiga «voy con el coche»: se dice 开车去 o 坐车去."}
+]},
+{"id": "5", "h": "Diálogo", "b": [
+{"t": "note", "x": "Una conversación con lo visto en esta lección. Escúchala entera y luego frase a frase."},
+{"t": "dialog", "lines": [["A", "你明天去北京吗？", "Nǐ míngtiān qù Běijīng ma?", "¿Vas mañana a Pekín?"], ["B", "去，我和我哥哥去。", "Qù, wǒ hé wǒ gēge qù.", "Sí, voy con mi hermano mayor."], ["A", "你们怎么去？坐火车吗？", "Nǐmen zěnme qù? Zuò huǒchē ma?", "¿Cómo vais? ¿En tren?"], ["B", "不坐火车，我们坐飞机去。", "Bú zuò huǒchē, wǒmen zuò fēijī qù.", "En tren no: vamos en avión."], ["A", "你们怎么去机场？", "Nǐmen zěnme qù jīchǎng?", "¿Cómo vais al aeropuerto?"], ["B", "坐出租车去。我哥哥没有车。", "Zuò chūzūchē qù. Wǒ gēge méiyǒu chē.", "En taxi. Mi hermano mayor no tiene coche."], ["A", "我有车。你们坐我的车去吧。", "Wǒ yǒu chē. Nǐmen zuò wǒ de chē qù ba.", "Yo tengo coche. Id en el mío."], ["B", "太好了，谢谢你！", "Tài hǎo le, xièxie nǐ!", "¡Qué bien, gracias!"]]}
+]}
+],
+"practice": [
+{"k": "build", "from": "Voy a Pekín en tren.", "to": "我坐火车去北京。", "reading": "Wǒ zuò huǒchē qù Běijīng.", "tiles": [["我", "wǒ"], ["坐", "zuò"], ["火车", "huǒchē"], ["去", "qù"], ["北京", "Běijīng"]], "extra": [["在", "zài"]]},
+{"k": "build", "from": "¿Cómo vas a la escuela?", "to": "你怎么去学校？", "reading": "Nǐ zěnme qù xuéxiào?", "tiles": [["你", "nǐ"], ["怎么", "zěnme"], ["去", "qù"], ["学校", "xuéxiào"]], "extra": [["吗", "ma"]]},
+{"k": "build", "from": "¿Con quién vas?", "to": "你和谁去？", "reading": "Nǐ hé shéi qù?", "tiles": [["你", "nǐ"], ["和", "hé"], ["谁", "shéi"], ["去", "qù"]], "extra": [["什么", "shénme"]]},
+{"k": "build", "from": "Él va a la empresa en coche.", "to": "他开车去公司。", "reading": "Tā kāichē qù gōngsī.", "tiles": [["他", "tā"], ["开车", "kāichē"], ["去", "qù"], ["公司", "gōngsī"]], "extra": [["在", "zài"]]},
+{"k": "build", "from": "Volvamos a casa en taxi.", "to": "我们坐出租车回家吧。", "reading": "Wǒmen zuò chūzūchē huí jiā ba.", "tiles": [["我们", "wǒmen"], ["坐", "zuò"], ["出租车", "chūzūchē"], ["回", "huí"], ["家", "jiā"], ["吧", "ba"]], "extra": [["和", "hé"]]},
+{"k": "build", "from": "Me gustaría ir en avión.", "to": "我想坐飞机去。", "reading": "Wǒ xiǎng zuò fēijī qù.", "tiles": [["我", "wǒ"], ["想", "xiǎng"], ["坐", "zuò"], ["飞机", "fēijī"], ["去", "qù"]], "extra": [["开", "kāi"]]},
+{"k": "pick", "q": "«Ella viene a la escuela en coche cada día»", "opts": [["她每天坐车来学校。", "Tā měitiān zuò chē lái xuéxiào."], ["她每天来学校坐车。", "Tā měitiān lái xuéxiào zuò chē."], ["她每天在车来学校。", "Tā měitiān zài chē lái xuéxiào."]], "why": "Primero el cómo, 坐车, y después 来学校; y ese «en» no es 在."},
+{"k": "pick", "q": "Vas al aeropuerto en tu coche y conduces tú. Dices…", "opts": [["我开车去机场。", "Wǒ kāichē qù jīchǎng."], ["我坐车去机场。", "Wǒ zuò chē qù jīchǎng."], ["我坐出租车去机场。", "Wǒ zuò chūzūchē qù jīchǎng."]], "why": "开车 es conducir; con 坐车 vas de pasajero."},
+{"k": "pick", "q": "Señalas una cosa y preguntas cómo se dice en chino:", "opts": [["这个中文怎么说？", "Zhège Zhōngwén zěnme shuō?"], ["这个中文怎么样？", "Zhège Zhōngwén zěnmeyàng?"], ["这个中文说怎么？", "Zhège Zhōngwén shuō zěnme?"]], "why": "怎么 va delante del verbo y pregunta la manera; 怎么样 pregunta qué tal es algo."},
+{"k": "pick", "q": "«No voy con él»", "opts": [["我不和他去。", "Wǒ bù hé tā qù."], ["我不去和他。", "Wǒ bú qù hé tā."], ["我去不和他。", "Wǒ qù bù hé tā."]], "why": "和他 va delante de 去, y 不 delante de 和."},
+{"k": "pick", "q": "不坐 se pronuncia…", "say": "不坐", "opts": ["bú zuò", "bù zuò", "bǔ zuò"], "why": "坐 es 4.º tono, así que 不 pasa a bú."},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "你们怎么去机场？", "opts": ["¿Cómo vais al aeropuerto?", "¿Cuándo vais al aeropuerto?", "¿Cómo vais a la escuela?", "¿Con quién vais al aeropuerto?"]},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "我不坐飞机去。", "opts": ["No voy en avión.", "No voy en tren.", "Me gustaría ir en avión.", "No voy en taxi."]},
+{"k": "pick", "q": "¿Qué significa?", "say": "出租车", "opts": ["taxi", "tren", "avión", "coche, vehículo"]}
+]
+}

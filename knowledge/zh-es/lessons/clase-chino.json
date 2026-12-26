@@ -1,0 +1,73 @@
+{
+"id": "clase-chino", "key": ["汉语", "Hànyǔ", "chino (idioma)"], "title": "La clase de chino: 汉语, 汉字, 读, 写 y 再",
+"sum": "Hablar de la clase de chino, de leer, escribir y preguntar, y pedir con 再 que algo se haga otra vez.",
+"audio": true,
+"secs": [
+{"id": "1", "h": "La clase de chino: 汉语, 学 y 课", "b": [
+{"t": "note", "x": "Ya conoces 中文. **汉语 Hànyǔ** es el otro nombre del chino, el habitual en la enseñanza: «la lengua de los han», el pueblo mayoritario de China. A diferencia de 法语 o 日语, no se forma con el nombre del país: 中国语 no se dice. **学 xué**, «aprender, estudiar», lo llevas viendo desde 学生, 学校 y 学习, y quien estudia contigo es tu **同学**."},
+{"t": "vocab", "items": [["汉语", "Hànyǔ", "chino, la lengua (lit. «lengua de los han»)"], ["学", "xué", "aprender, estudiar"], ["同学", "tóngxué", "compañero/a de clase (lit. «mismo estudio»)"]]},
+{"t": "note", "x": "学 suele llevar detrás lo que se aprende; para «estudiar» sin decir qué se prefiere 学习. El profesor llama también 同学 a sus alumnos, y saluda a la clase con 同学们好:"},
+{"t": "ex", "items": [["我学汉语。", "Wǒ xué Hànyǔ.", "Estudio chino."], ["你在哪儿学汉语？", "Nǐ zài nǎr xué Hànyǔ?", "¿Dónde estudias chino?"], ["我们的汉语老师是中国人。", "Wǒmen de Hànyǔ lǎoshī shì Zhōngguó rén.", "Nuestro profesor de chino es chino."], ["他是我的同学。", "Tā shì wǒ de tóngxué.", "Él es mi compañero de clase."], ["同学们好！", "Tóngxuémen hǎo!", "¡Hola a todos! (lit. «compañeros bien»)"]]},
+{"t": "note", "x": "**课 kè** es la clase, la lección: el 课 de 上课. La pareja de 上课 es **下课**, «acabar la clase», como 上班 y 下班. Y como 课 es el objeto que 上课 lleva dentro, delante de él cabe de qué es la clase: 上汉语课."},
+{"t": "vocab", "items": [["课", "kè", "clase, lección"], ["下课", "xiàkè", "acabar la clase, salir de clase"]]},
+{"t": "note", "x": "La hora y el día van delante, como en toda la rutina. 下课了 lleva el 了 del cambio: la clase ya se ha acabado."},
+{"t": "ex", "items": [["我们九点上课，十一点下课。", "Wǒmen jiǔ diǎn shàngkè, shíyī diǎn xiàkè.", "Empezamos la clase a las nueve y acabamos a las once."], ["你几点下课？", "Nǐ jǐ diǎn xiàkè?", "¿A qué hora sales de clase?"], ["下课了！", "Xiàkè le!", "¡Se acabó la clase!"], ["今天没有课。", "Jīntiān méiyǒu kè.", "Hoy no hay clase."], ["我星期二上汉语课。", "Wǒ xīngqī'èr shàng Hànyǔ kè.", "El martes voy a clase de chino."]]},
+{"t": "wrong", "good": ["我星期二上汉语课。", "Wǒ xīngqī'èr shàng Hànyǔ kè.", "El martes voy a clase de chino."], "bad": ["我星期二上课汉语。", "上课 no admite nada detrás: 汉语 va dentro, delante de 课"]}
+]},
+{"id": "2", "h": "Hablar y preguntar: 说话 y 问题", "b": [
+{"t": "note", "x": "**说话 shuōhuà** es «hablar», sin decir qué. Como 睡觉 o 唱歌, lleva su objeto dentro: 说 + 话, «decir palabras», con el 话 de 电话. Si dices qué se habla, eso ocupa el sitio de 话: 说汉语. Y «hablar con alguien» es 和 + persona + 说话."},
+{"t": "vocab", "items": [["说话", "shuōhuà", "hablar (lit. «decir palabras»)"]]},
+{"t": "note", "x": "不要, 在 y la persona con 和 van delante; detrás de 说话 no va nada:"},
+{"t": "ex", "items": [["老师在说话。", "Lǎoshī zài shuōhuà.", "El profesor está hablando."], ["他在和同学说话。", "Tā zài hé tóngxué shuōhuà.", "Él está hablando con un compañero."], ["她不喜欢说话。", "Tā bù xǐhuan shuōhuà.", "A ella no le gusta hablar."], ["上课不要说话。", "Shàngkè bú yào shuōhuà.", "En clase no se habla. (lit. «en clase, no hables»)"]]},
+{"t": "wrong", "good": ["我会说汉语。", "Wǒ huì shuō Hànyǔ.", "Sé hablar chino."], "bad": ["我会说话汉语。", "话 ya ocupa el sitio de lo que se habla: con 汉语, sobra"]},
+{"t": "note", "x": "**问题 wèntí** es una pregunta, y también un problema. Lleva dentro 问, «preguntar», y ese es su verbo: en chino una pregunta no «se hace», **se pregunta**."},
+{"t": "vocab", "items": [["问题", "wèntí", "pregunta; problema"]]},
+{"t": "note", "x": "Se cuenta con 个, y la persona a quien preguntas va delante de la pregunta. 没问题 es «sin problema»: lo que contesta quien acepta un encargo."},
+{"t": "ex", "items": [["你们有问题吗？", "Nǐmen yǒu wèntí ma?", "¿Tenéis alguna pregunta?"], ["我有一个问题。", "Wǒ yǒu yí ge wèntí.", "Tengo una pregunta."], ["我可以问一个问题吗？", "Wǒ kěyǐ wèn yí ge wèntí ma?", "¿Puedo hacer una pregunta? (lit. «¿puedo preguntar una pregunta?»)"], ["我想问老师一个问题。", "Wǒ xiǎng wèn lǎoshī yí ge wèntí.", "Quiero hacerle una pregunta al profesor."], ["没问题！", "Méi wèntí!", "¡Sin problema!"]]},
+{"t": "wrong", "good": ["我想问一个问题。", "Wǒ xiǎng wèn yí ge wèntí.", "Quiero hacer una pregunta."], "bad": ["我想做一个问题。", "una pregunta no «se hace» con 做: se pregunta, con 问"]}
+]},
+{"id": "3", "h": "Leer y escribir: 读, 写 y 汉字", "b": [
+{"t": "note", "x": "**读 dú** es «leer» pronunciando lo escrito, en voz alta o para aprenderlo: lo que se hace en clase. Leer para uno, en silencio, es 看书. **写 xiě** es «escribir». Y **书 shū**, «libro», ya lo conoces: es el 书 de 看书, 读书, 书店 y 图书馆."},
+{"t": "vocab", "items": [["读", "dú", "leer"], ["写", "xiě", "escribir"], ["书", "shū", "libro"]]},
+{"t": "note", "x": "Detrás de 读 y de 写 va lo que se lee o se escribe. Un libro para aprender chino es un 汉语书; uno escrito en chino, un 中文书."},
+{"t": "ex", "items": [["老师读，我们听。", "Lǎoshī dú, wǒmen tīng.", "El profesor lee y nosotros escuchamos."], ["你在写什么？", "Nǐ zài xiě shénme?", "¿Qué estás escribiendo?"], ["我在写我的名字。", "Wǒ zài xiě wǒ de míngzi.", "Estoy escribiendo mi nombre."], ["我想买一本汉语书。", "Wǒ xiǎng mǎi yì běn Hànyǔ shū.", "Quiero comprar un libro de chino."]]},
+{"t": "note", "x": "Lo que se lee y se escribe es un **字 zì**, un carácter: el 字 de 名字. Un carácter chino es un **汉字 Hànzì**, «carácter de los han», y cada uno se lee con una sola sílaba."},
+{"t": "vocab", "items": [["字", "zì", "carácter, letra (escrita)"], ["汉字", "Hànzì", "carácter chino (lit. «carácter de los han»)"]]},
+{"t": "note", "x": "Los caracteres se cuentan con 个. Con 怎么 delante del verbo preguntas cómo se lee o se escribe algo. 写字 es «escribir» sin decir qué, como 吃饭 o 说话. Y un carácter se conoce o no se conoce, como una persona: 认识."},
+{"t": "ex", "items": [["这个字怎么读？", "Zhège zì zěnme dú?", "¿Cómo se lee este carácter?"], ["你的名字怎么写？", "Nǐ de míngzi zěnme xiě?", "¿Cómo se escribe tu nombre?"], ["请读一下这个字。", "Qǐng dú yíxià zhège zì.", "Lee este carácter, por favor."], ["我会写二十个汉字。", "Wǒ huì xiě èrshí ge Hànzì.", "Sé escribir veinte caracteres."], ["他在写字。", "Tā zài xiě zì.", "Él está escribiendo. (lit. «él está escribiendo caracteres»)"], ["我不认识这个字。", "Wǒ bú rènshi zhège zì.", "No conozco este carácter."]]},
+{"t": "wrong", "good": ["我不认识这个字。", "Wǒ bú rènshi zhège zì.", "No conozco este carácter."], "bad": ["我不知道这个字。", "un carácter no es un dato: se conoce, con 认识"]}
+]},
+{"id": "4", "h": "Otra vez: 再 zài", "b": [
+{"t": "note", "x": "Ya conoces **再** dentro de 再见, «otra vez ver». Suelto, **再 zài** es «otra vez», «de nuevo», y va **delante del verbo**. Mira siempre hacia delante: sirve para lo que todavía no ha pasado, lo que pides, propones o piensas hacer. Por eso 再见 es una despedida: el volver a verse está por llegar."},
+{"t": "vocab", "items": [["再", "zài", "otra vez, de nuevo"]]},
+{"t": "note", "x": "**再 + verbo + 一下** es la manera de pedir que algo se repita. 想, 要, 能 y 可以 van delante de 再, y el día o el año, también:"},
+{"t": "ex", "items": [["请再说一下。", "Qǐng zài shuō yíxià.", "Dilo otra vez, por favor."], ["请你再读一下。", "Qǐng nǐ zài dú yíxià.", "Léelo otra vez, por favor."], ["我想再看一下。", "Wǒ xiǎng zài kàn yíxià.", "Quiero mirarlo otra vez."], ["你可以再写一下吗？", "Nǐ kěyǐ zài xiě yíxià ma?", "¿Puedes escribirlo otra vez?"], ["我们再听一下吧。", "Wǒmen zài tīng yíxià ba.", "Vamos a escucharlo otra vez."], ["我明年想再去中国。", "Wǒ míngnián xiǎng zài qù Zhōngguó.", "El año que viene quiero ir otra vez a China."]]},
+{"t": "wrong", "good": ["请再说一下。", "Qǐng zài shuō yíxià.", "Dilo otra vez, por favor."], "bad": ["请说一下再。", "«otra vez» cierra la frase en español; 再 va delante del verbo"]},
+{"t": "note", "x": "El «otro» y el «más» del español (otro café, otra pregunta, un poco más) se dicen con 再, que sigue delante del verbo: **再 + verbo + cantidad**. No es el 还 de «además», que suma una cosa a otra: 再 repite la misma acción."},
+{"t": "ex", "items": [["我想再喝一杯咖啡。", "Wǒ xiǎng zài hē yì bēi kāfēi.", "Quiero tomar otro café. (lit. «quiero otra vez beber una taza de café»)"], ["我可以再问一个问题吗？", "Wǒ kěyǐ zài wèn yí ge wèntí ma?", "¿Puedo hacer otra pregunta?"], ["请再写一个字。", "Qǐng zài xiě yí ge zì.", "Escribe otro carácter, por favor."], ["再吃一点儿吧。", "Zài chī yìdiǎnr ba.", "Come un poco más. (lit. «otra vez come un poco»)"]]},
+{"t": "wrong", "good": ["我想再喝一杯咖啡。", "Wǒ xiǎng zài hē yì bēi kāfēi.", "Quiero tomar otro café."], "bad": ["我想喝再一杯咖啡。", "再 va delante del verbo, no delante de la cantidad"]},
+{"t": "warn", "x": "**再** suena igual que **在**: los separan la escritura y lo que viene detrás.", "items": [["我在说话。", "Wǒ zài shuōhuà.", "Estoy hablando."], ["我再说一下。", "Wǒ zài shuō yíxià.", "Lo digo otra vez."]]},
+{"t": "warn", "x": "再 solo vale para lo que está por venir. Lo que ya se repitió, como «ayer vino otra vez», pide otra palabra, 又 yòu, que llegará más adelante."}
+]},
+{"id": "5", "h": "Diálogo", "b": [
+{"t": "note", "x": "Una conversación con lo visto en esta lección. Escúchala entera y luego frase a frase."},
+{"t": "dialog", "lines": [["A", "同学们，你们有问题吗？", "Tóngxuémen, nǐmen yǒu wèntí ma?", "¿Tenéis alguna pregunta? (lit. «compañeros, ¿tenéis preguntas?»)"], ["B", "老师，我有一个问题：这个字怎么写？", "Lǎoshī, wǒ yǒu yí ge wèntí: zhège zì zěnme xiě?", "Profesor, tengo una pregunta: ¿cómo se escribe este carácter?"], ["A", "你看，我写一下。", "Nǐ kàn, wǒ xiě yíxià.", "Mira, lo escribo."], ["B", "对不起，请您再写一下。", "Duìbuqǐ, qǐng nín zài xiě yíxià.", "Perdone, escríbalo otra vez, por favor."], ["A", "好，我再写一下。你会读吗？", "Hǎo, wǒ zài xiě yíxià. Nǐ huì dú ma?", "Vale, lo escribo otra vez. ¿Sabes leerlo?"], ["B", "会。谢谢老师！", "Huì. Xièxie lǎoshī!", "Sí. ¡Gracias, profesor!"], ["A", "不客气。下课了，同学们再见！", "Bú kèqi. Xiàkè le, tóngxuémen zàijiàn!", "De nada. Se acabó la clase. ¡Adiós a todos!"], ["B", "老师再见！", "Lǎoshī zàijiàn!", "¡Adiós, profesor!"]]}
+]}
+],
+"practice": [
+{"k": "build", "from": "¿Dónde estudias chino?", "to": "你在哪儿学汉语？", "reading": "Nǐ zài nǎr xué Hànyǔ?", "tiles": [["你", "nǐ"], ["在", "zài"], ["哪儿", "nǎr"], ["学", "xué"], ["汉语", "Hànyǔ"]], "extra": [["吗", "ma"]]},
+{"k": "build", "from": "¿Cómo se lee este carácter?", "to": "这个字怎么读？", "reading": "Zhège zì zěnme dú?", "tiles": [["这个", "zhège"], ["字", "zì"], ["怎么", "zěnme"], ["读", "dú"]], "extra": [["写", "xiě"]]},
+{"k": "build", "from": "Dilo otra vez, por favor.", "to": "请再说一下。", "reading": "Qǐng zài shuō yíxià.", "tiles": [["请", "qǐng"], ["再", "zài"], ["说", "shuō"], ["一下", "yíxià"]], "extra": [["在", "zài"]]},
+{"k": "build", "from": "Quiero tomar otro café.", "to": "我想再喝一杯咖啡。", "reading": "Wǒ xiǎng zài hē yì bēi kāfēi.", "tiles": [["我", "wǒ"], ["想", "xiǎng"], ["再", "zài"], ["喝", "hē"], ["一", "yī"], ["杯", "bēi"], ["咖啡", "kāfēi"]], "extra": [["个", "ge"]]},
+{"k": "build", "from": "Él está hablando con un compañero.", "to": "他在和同学说话。", "reading": "Tā zài hé tóngxué shuōhuà.", "tiles": [["他", "tā"], ["在", "zài"], ["和", "hé"], ["同学", "tóngxué"], ["说话", "shuōhuà"]], "extra": [["再", "zài"]]},
+{"k": "build", "from": "Sé escribir veinte caracteres.", "to": "我会写二十个汉字。", "reading": "Wǒ huì xiě èrshí ge Hànzì.", "tiles": [["我", "wǒ"], ["会", "huì"], ["写", "xiě"], ["二十", "èrshí"], ["个", "ge"], ["汉字", "Hànzì"]], "extra": [["本", "běn"]]},
+{"k": "pick", "q": "«Sé hablar chino»", "opts": [["我会说汉语。", "Wǒ huì shuō Hànyǔ."], ["我会说话汉语。", "Wǒ huì shuōhuà Hànyǔ."], ["我会汉语说话。", "Wǒ huì Hànyǔ shuōhuà."]], "why": "Lo que se habla ocupa el sitio de 话: 说汉语. 说话 es hablar sin decir qué."},
+{"k": "pick", "q": "«El martes voy a clase de chino»", "opts": [["我星期二上汉语课。", "Wǒ xīngqī'èr shàng Hànyǔ kè."], ["我星期二上课汉语。", "Wǒ xīngqī'èr shàngkè Hànyǔ."], ["我上汉语课星期二。", "Wǒ shàng Hànyǔ kè xīngqī'èr."]], "why": "汉语 va dentro, delante de 课, y el día, antes del verbo."},
+{"k": "pick", "q": "请__说一下。 «Dilo otra vez, por favor.» Falta…", "opts": [["再", "zài"], ["在", "zài"], ["也", "yě"]], "why": "再 es «otra vez». 在, que suena igual, es «estar en», y 也, «también»."},
+{"k": "pick", "q": "«¿Puedo hacer otra pregunta?»", "opts": [["我可以再问一个问题吗？", "Wǒ kěyǐ zài wèn yí ge wèntí ma?"], ["我可以问再一个问题吗？", "Wǒ kěyǐ wèn zài yí ge wèntí ma?"], ["我可以再做一个问题吗？", "Wǒ kěyǐ zài zuò yí ge wèntí ma?"]], "why": "再 va delante del verbo, y una pregunta se pregunta: 问."},
+{"k": "pick", "q": "不认识 se pronuncia…", "say": "不认识", "opts": ["bú rènshi", "bù rènshi", "bǔ rènshi"], "why": "认 es 4.º tono, así que 不 pasa a bú."},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "这个字怎么读？", "opts": ["¿Cómo se lee este carácter?", "¿Cómo se escribe este carácter?", "¿Cómo se escribe tu nombre?", "No conozco este carácter."]},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "下课了！", "opts": ["¡Se acabó la clase!", "Hoy no hay clase.", "El martes voy a clase de chino.", "¿A qué hora sales de clase?"], "why": "下课 es acabar la clase, y 了 dice que ya ha pasado."},
+{"k": "pick", "q": "¿Qué significa?", "say": "写", "opts": ["escribir", "leer", "aprender, estudiar", "hablar"]}
+]
+}

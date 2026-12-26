@@ -1,0 +1,66 @@
+{
+"id": "querer-hacer", "key": ["想", "xiǎng", "tener ganas de, querer"], "title": "Querer hacer y opinar: 想, 要, 不要, 觉得 y 还",
+"sum": "Decir lo que te apetece y lo que vas a hacer, prohibir con 不要, opinar con 觉得, y unir y sumar frases con una coma, 也 y 还.",
+"audio": true,
+"secs": [
+{"id": "1", "h": "Ganas y decisión: 想 y 要 + verbo", "b": [
+{"t": "note", "x": "Ya pides cosas con 要: 我要一杯咖啡. Delante de un **verbo** hay dos maneras de querer. **想 xiǎng** es el deseo: lo que te apetece o te gustaría, un «quiero» suave. **要 yào** es la voluntad firme o lo ya decidido: «quiero», dicho con decisión, o «voy a». Los dos van delante del verbo, como 会 y 能."},
+{"t": "vocab", "items": [["想", "xiǎng", "tener ganas de, querer (hacer algo)"]]},
+{"t": "note", "x": "Compara el deseo con la decisión. 想 admite 很 delante, como 喜欢: 很想 es «tener muchas ganas de»."},
+{"t": "ex", "items": [["我想喝茶。", "Wǒ xiǎng hē chá.", "Me apetece beber té."], ["我要喝茶。", "Wǒ yào hē chá.", "Quiero beber té."], ["我想去中国。", "Wǒ xiǎng qù Zhōngguó.", "Me gustaría ir a China."], ["我明年要去中国。", "Wǒ míngnián yào qù Zhōngguó.", "El año que viene voy a ir a China."], ["你想吃什么？", "Nǐ xiǎng chī shénme?", "¿Qué quieres comer?"], ["我很想去北京。", "Wǒ hěn xiǎng qù Běijīng.", "Tengo muchas ganas de ir a Pekín."]]},
+{"t": "note", "x": "Se pregunta con 吗 o repitiendo el verbo, y se contesta con 想 o 要 a secas. Lo que **no** quieres hacer se dice con **不想**:"},
+{"t": "ex", "items": [["你想不想去？", "Nǐ xiǎng bu xiǎng qù?", "¿Te apetece ir?"], ["你要不要喝茶？", "Nǐ yào bu yào hē chá?", "¿Quieres beber té?"], ["我不想去。", "Wǒ bù xiǎng qù.", "No quiero ir."], ["他今天不想工作。", "Tā jīntiān bù xiǎng gōngzuò.", "Hoy él no tiene ganas de trabajar."]]},
+{"t": "wrong", "good": ["我要一杯咖啡。", "Wǒ yào yì bēi kāfēi.", "Quiero una taza de café."], "bad": ["我想一杯咖啡。", "delante de una cosa va 要: 想 pide un verbo detrás"]},
+{"t": "warn", "x": "Con una persona o un lugar detrás, en vez de un verbo, 想 es «echar de menos»:", "items": [["我想你。", "Wǒ xiǎng nǐ.", "Te echo de menos."], ["我很想家。", "Wǒ hěn xiǎng jiā.", "Echo mucho de menos mi casa."]]}
+]},
+{"id": "2", "h": "No hagas: 不要 + verbo", "b": [
+{"t": "note", "x": "Delante de una cosa, 不要 es «no quiero»: 我不要肉. Delante de un **verbo** y dicho a otra persona, **不要** prohíbe o pide que no se haga algo: es el «no hagas» del chino, el imperativo en negativo. 要 es 4.º tono, así que 不 suena **bú**. Va sin sujeto o con 你 delante:"},
+{"t": "ex", "items": [["不要去！", "Bú yào qù!", "¡No vayas!"], ["你不要喝啤酒。", "Nǐ bú yào hē píjiǔ.", "No bebas cerveza."], ["不要问我。", "Bú yào wèn wǒ.", "No me preguntes."], ["晚上不要喝咖啡。", "Wǎnshang bú yào hē kāfēi.", "No bebas café por la noche."], ["不要给他我的电话。", "Bú yào gěi tā wǒ de diànhuà.", "No le des mi teléfono."]]},
+{"t": "wrong", "good": ["不要去！", "Bú yào qù!", "¡No vayas!"], "bad": ["不去！", "不去 es «no voy»: para prohibir hace falta 不要"]},
+{"t": "note", "x": "Con 请 delante es un ruego educado, el de los carteles y los avisos:"},
+{"t": "ex", "items": [["请不要坐这儿。", "Qǐng bú yào zuò zhèr.", "No se siente aquí, por favor."], ["请不要在这儿打电话。", "Qǐng bú yào zài zhèr dǎ diànhuà.", "No llame por teléfono aquí, por favor."]]},
+{"t": "warn", "x": "No lo confundas con «no quiero»: lo que tú no quieres hacer se dice con 不想. 不要 + verbo se le dice a otro.", "items": [["我不想喝啤酒。", "Wǒ bù xiǎng hē píjiǔ.", "No quiero beber cerveza."], ["你不要喝啤酒。", "Nǐ bú yào hē píjiǔ.", "No bebas cerveza."]]}
+]},
+{"id": "3", "h": "Opinar: 觉得 juéde", "b": [
+{"t": "note", "x": "**觉得 juéde** es «parecerle a uno», «creer que»: una opinión o una sensación. Como con 喜欢, **quien opina es el sujeto** y va delante: 我觉得… Detrás va **una frase entera**, sin ningún «que»."},
+{"t": "vocab", "items": [["觉得", "juéde", "parecerle a uno, creer que"]]},
+{"t": "note", "x": "La opinión se pide con 怎么样 al final. 觉得 dice también lo que notas en el cuerpo, como el frío:"},
+{"t": "ex", "items": [["我觉得这件衣服很好看。", "Wǒ juéde zhè jiàn yīfu hěn hǎokàn.", "Me parece que esta prenda es muy bonita. (lit. «yo opinar esta prenda muy bonita»)"], ["你觉得这家饭馆怎么样？", "Nǐ juéde zhè jiā fànguǎn zěnmeyàng?", "¿Qué te parece este restaurante?"], ["我觉得很好。", "Wǒ juéde hěn hǎo.", "Me parece muy bueno."], ["她觉得北京太大了。", "Tā juéde Běijīng tài dà le.", "A ella Pekín le parece demasiado grande."], ["我觉得有点儿冷。", "Wǒ juéde yǒudiǎnr lěng.", "Noto un poco de frío."]]},
+{"t": "wrong", "good": ["我觉得这件衣服很好看。", "Wǒ juéde zhè jiàn yīfu hěn hǎokàn.", "Me parece que esta prenda es muy bonita."], "bad": ["这件衣服觉得我很好看。", "quien opina va delante de 觉得, como con 喜欢"]},
+{"t": "note", "x": "El «no» suele ir en la frase de detrás: se dice «creo que no…», más que «no creo que…»."},
+{"t": "ex", "items": [["我觉得他不是老师。", "Wǒ juéde tā bú shì lǎoshī.", "Creo que él no es profesor."], ["我觉得这个不太好吃。", "Wǒ juéde zhège bú tài hǎochī.", "Me parece que esto no está muy rico."]]}
+]},
+{"id": "4", "h": "Unir y sumar: la coma, 也 y 还", "b": [
+{"t": "note", "x": "Dos frases cortas se unen muchas veces **solo con una coma**, sin «y», «pero», «porque» ni «si»: la relación la pone el sentido. Lo has visto ya en los diálogos. 和 no sirve aquí: une nombres, no frases."},
+{"t": "ex", "items": [["我喝茶，他喝咖啡。", "Wǒ hē chá, tā hē kāfēi.", "Yo bebo té y él bebe café."], ["我想去，他不想去。", "Wǒ xiǎng qù, tā bù xiǎng qù.", "A mí me apetece ir, pero a él no."], ["今天下雨，我不想去公园。", "Jīntiān xià yǔ, wǒ bù xiǎng qù gōngyuán.", "Hoy llueve, así que no quiero ir al parque."], ["你去，我也去。", "Nǐ qù, wǒ yě qù.", "Si tú vas, yo también voy."]]},
+{"t": "wrong", "good": ["我喝茶，他喝咖啡。", "Wǒ hē chá, tā hē kāfēi.", "Yo bebo té y él bebe café."], "bad": ["我喝茶和他喝咖啡。", "和 une nombres, no frases: entre dos frases basta la coma"]},
+{"t": "note", "x": "Cuando la segunda frase suma algo parecido a la primera, lleva **也** delante del verbo: «…, y también…». Si el sujeto es el mismo, no se repite. Con 不 detrás, **也不** es «tampoco»."},
+{"t": "ex", "items": [["他是学生，我也是学生。", "Tā shì xuéshēng, wǒ yě shì xuéshēng.", "Él es estudiante y yo también soy estudiante."], ["我会说英语，也会说一点儿中文。", "Wǒ huì shuō Yīngyǔ, yě huì shuō yìdiǎnr Zhōngwén.", "Sé hablar inglés y también sé hablar un poco de chino."], ["他不吃肉，也不吃鱼。", "Tā bù chī ròu, yě bù chī yú.", "Él no come carne y tampoco come pescado."], ["我也不想去。", "Wǒ yě bù xiǎng qù.", "Yo tampoco quiero ir. (lit. «yo también no querer ir»)"]]},
+{"t": "note", "x": "**还 hái** va también delante del verbo y es «además»: **el mismo sujeto** añade algo más a lo ya dicho. Es el «más» de «¿qué más?». (还 es también «todavía»: ese uso llega más adelante.)"},
+{"t": "vocab", "items": [["还", "hái", "además, también"]]},
+{"t": "note", "x": "Con 要, 想 y 有 se oye a todas horas:"},
+{"t": "ex", "items": [["你还要什么？", "Nǐ hái yào shénme?", "¿Qué más quieres? (lit. «¿tú además quieres qué?»)"], ["我还要一杯水。", "Wǒ hái yào yì bēi shuǐ.", "Quiero además un vaso de agua."], ["我还想吃一个苹果。", "Wǒ hái xiǎng chī yí ge píngguǒ.", "Además me apetece comer una manzana."], ["我有一个哥哥，还有一个妹妹。", "Wǒ yǒu yí ge gēge, hái yǒu yí ge mèimei.", "Tengo un hermano mayor y además una hermana menor."], ["还有吗？", "Hái yǒu ma?", "¿Hay más?"]]},
+{"t": "wrong", "good": ["他是学生，我也是学生。", "Tā shì xuéshēng, wǒ yě shì xuéshēng.", "Él es estudiante y yo también soy estudiante."], "bad": ["他是学生，我还是学生。", "con otro sujeto, «también» es 也: 还 solo suma algo más al mismo sujeto"]}
+]},
+{"id": "5", "h": "Diálogo", "b": [
+{"t": "note", "x": "Una conversación con lo visto en esta lección. Escúchala entera y luego frase a frase."},
+{"t": "dialog", "lines": [["A", "今天你想做什么？", "Jīntiān nǐ xiǎng zuò shénme?", "¿Qué te apetece hacer hoy?"], ["B", "我想去公园。你呢？", "Wǒ xiǎng qù gōngyuán. Nǐ ne?", "Me apetece ir al parque. ¿Y tú?"], ["A", "我觉得今天太冷了，我不想去公园。", "Wǒ juéde jīntiān tài lěng le, wǒ bù xiǎng qù gōngyuán.", "Me parece que hoy hace demasiado frío; no quiero ir al parque."], ["B", "好吧。我们去那家新饭馆吧，我想吃鱼。", "Hǎo ba. Wǒmen qù nà jiā xīn fànguǎn ba, wǒ xiǎng chī yú.", "Bueno, vale. Vamos a ese restaurante nuevo: me apetece comer pescado."], ["A", "好！我也想吃鱼，还想喝一杯啤酒。", "Hǎo! Wǒ yě xiǎng chī yú, hái xiǎng hē yì bēi píjiǔ.", "¡Vale! A mí también me apetece comer pescado, y además beber un vaso de cerveza."], ["B", "你不要喝啤酒，你下午要开车。", "Nǐ bú yào hē píjiǔ, nǐ xiàwǔ yào kāichē.", "No bebas cerveza: por la tarde vas a conducir."], ["A", "好吧，我喝茶。", "Hǎo ba, wǒ hē chá.", "Bueno, vale, bebo té."]]}
+]}
+],
+"practice": [
+{"k": "build", "from": "Tengo muchas ganas de ir a Pekín.", "to": "我很想去北京。", "reading": "Wǒ hěn xiǎng qù Běijīng.", "tiles": [["我", "wǒ"], ["很", "hěn"], ["想", "xiǎng"], ["去", "qù"], ["北京", "Běijīng"]], "extra": [["要", "yào"]]},
+{"k": "build", "from": "El año que viene voy a ir a China.", "to": "我明年要去中国。", "reading": "Wǒ míngnián yào qù Zhōngguó.", "tiles": [["我", "wǒ"], ["明年", "míngnián"], ["要", "yào"], ["去", "qù"], ["中国", "Zhōngguó"]], "extra": [["在", "zài"]], "alt": ["明年我要去中国"]},
+{"k": "build", "from": "No bebas cerveza.", "to": "你不要喝啤酒。", "reading": "Nǐ bú yào hē píjiǔ.", "tiles": [["你", "nǐ"], ["不", "bù"], ["要", "yào"], ["喝", "hē"], ["啤酒", "píjiǔ"]], "extra": [["没", "méi"]]},
+{"k": "build", "from": "¿Qué te parece este restaurante?", "to": "你觉得这家饭馆怎么样？", "reading": "Nǐ juéde zhè jiā fànguǎn zěnmeyàng?", "tiles": [["你", "nǐ"], ["觉得", "juéde"], ["这", "zhè"], ["家", "jiā"], ["饭馆", "fànguǎn"], ["怎么样", "zěnmeyàng"]], "extra": [["吗", "ma"]]},
+{"k": "build", "from": "¿Qué más quieres?", "to": "你还要什么？", "reading": "Nǐ hái yào shénme?", "tiles": [["你", "nǐ"], ["还", "hái"], ["要", "yào"], ["什么", "shénme"]], "extra": [["也", "yě"]]},
+{"k": "build", "from": "Yo tampoco quiero ir.", "to": "我也不想去。", "reading": "Wǒ yě bù xiǎng qù.", "tiles": [["我", "wǒ"], ["也", "yě"], ["不", "bù"], ["想", "xiǎng"], ["去", "qù"]], "extra": [["还", "hái"]]},
+{"k": "pick", "q": "«Quiero una taza de café»", "opts": [["我要一杯咖啡。", "Wǒ yào yì bēi kāfēi."], ["我想一杯咖啡。", "Wǒ xiǎng yì bēi kāfēi."], ["我一杯咖啡要。", "Wǒ yì bēi kāfēi yào."]], "why": "Delante de una cosa va 要; 想 pide un verbo detrás."},
+{"k": "pick", "q": "Le dices a un amigo que no vaya:", "opts": [["不要去！", "Bú yào qù!"], ["不想去！", "Bù xiǎng qù!"], ["不去！", "Bú qù!"]], "why": "不要 + verbo es «no hagas». 不想去 es «no quiero ir» y 不去, «no voy»."},
+{"k": "pick", "q": "Ya has pedido un té. Pides, además, un vaso de agua:", "opts": [["我还要一杯水。", "Wǒ hái yào yì bēi shuǐ."], ["我也要一杯水。", "Wǒ yě yào yì bēi shuǐ."], ["我要一杯水还。", "Wǒ yào yì bēi shuǐ hái."]], "why": "还 suma algo más a lo que ya has pedido tú. Con 也 dirías «yo también», como otra persona."},
+{"k": "pick", "q": "«Yo bebo té y él bebe café»", "opts": [["我喝茶，他喝咖啡。", "Wǒ hē chá, tā hē kāfēi."], ["我喝茶和他喝咖啡。", "Wǒ hē chá hé tā hē kāfēi."], ["我喝茶也他喝咖啡。", "Wǒ hē chá yě tā hē kāfēi."]], "why": "Dos frases se unen con una coma: 和 solo une nombres, y 也 va delante del verbo."},
+{"k": "pick", "q": "不要 se pronuncia…", "say": "不要", "opts": ["bú yào", "bù yào", "bǔ yào"], "why": "要 es 4.º tono, así que 不 pasa a bú. En 不想 sigue siendo bù."},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "我觉得今天太冷了。", "opts": ["Me parece que hoy hace demasiado frío.", "Me parece que hoy hace demasiado calor.", "Hoy ya no hace frío.", "Ayer hizo mucho frío."]},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "他不吃肉，也不吃鱼。", "opts": ["Él no come carne y tampoco come pescado.", "Él come carne y también come pescado.", "Él no come carne, pero come pescado.", "A él le gustan la carne y el pescado."], "why": "也不 es «tampoco»."},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "我不想去。", "opts": ["No quiero ir.", "¡No vayas!", "Me apetece ir.", "Ya no voy."], "why": "不想 es no tener ganas. «¡No vayas!» sería 不要去！"}
+]
+}

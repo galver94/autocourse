@@ -1,0 +1,61 @@
+{
+"id": "comprar", "key": ["买", "mǎi", "comprar"], "title": "Comprar: 买, 卖, 多少钱, 块, 贵 y 便宜",
+"sum": "Comprar y vender, preguntar cuánto cuesta algo, decir un precio en yuanes y si es caro o barato, y decir a qué vas a un sitio.",
+"audio": true,
+"secs": [
+{"id": "1", "h": "Comprar y vender: 买, 卖 y 店", "b": [
+{"t": "note", "x": "**买 mǎi** es «comprar» y **卖 mài**, «vender»: la misma sílaba, y solo el tono las separa. **店 diàn** es «tienda», el 店 de 商店; con lo que vende delante nombra cada tienda: **书店**, «librería»."},
+{"t": "vocab", "items": [["买", "mǎi", "comprar"], ["卖", "mài", "vender"], ["店", "diàn", "tienda"], ["书店", "shūdiàn", "librería (lit. «tienda de libros»)"]]},
+{"t": "note", "x": "Lo que se compra o se vende va detrás del verbo. Las tiendas se cuentan con 家, y **买东西**, «comprar cosas», es ir de compras o hacer la compra:"},
+{"t": "ex", "items": [["你买什么？", "Nǐ mǎi shénme?", "¿Qué compras?"], ["我买两瓶水。", "Wǒ mǎi liǎng píng shuǐ.", "Compro dos botellas de agua."], ["这家店卖什么？", "Zhè jiā diàn mài shénme?", "¿Qué vende esta tienda?"], ["这家书店卖中文书。", "Zhè jiā shūdiàn mài Zhōngwén shū.", "Esta librería vende libros en chino."], ["这儿卖水果吗？", "Zhèr mài shuǐguǒ ma?", "¿Aquí venden fruta? (lit. «¿aquí vender fruta?»)"], ["我妈妈很喜欢买东西。", "Wǒ māma hěn xǐhuan mǎi dōngxi.", "A mi mamá le gusta mucho ir de compras. (lit. «a mi mamá le gusta mucho comprar cosas»)"], ["水果店", "shuǐguǒdiàn", "frutería (lit. «tienda de fruta»)"]]},
+{"t": "warn", "x": "Al oído, 买 y 卖 se confunden: **买** es 3.er tono, baja y vuelve a subir un poco; **卖** es 4.º, cae fuerte. Por escrito, 卖 es 买 con un 十 encima.", "items": [["我买书。", "Wǒ mǎi shū.", "Compro libros."], ["我卖书。", "Wǒ mài shū.", "Vendo libros."]]}
+]},
+{"id": "2", "h": "¿Cuánto cuesta? 多少钱, 块 y 元", "b": [
+{"t": "note", "x": "**钱 qián** es «dinero». El precio se pregunta con el 多少 que ya conoces: **多少钱**, «cuánto dinero». No hay verbo «costar»: se dice la cosa y, detrás, 多少钱."},
+{"t": "vocab", "items": [["钱", "qián", "dinero"]]},
+{"t": "note", "x": "La cosa puede llevar su clasificador, o basta con señalarla. Con 有 delante, 多少钱 pregunta cuánto dinero tiene alguien:"},
+{"t": "ex", "items": [["这个多少钱？", "Zhège duōshao qián?", "¿Cuánto cuesta esto? (lit. «¿esto cuánto dinero?»)"], ["这本书多少钱？", "Zhè běn shū duōshao qián?", "¿Cuánto cuesta este libro?"], ["一杯咖啡多少钱？", "Yì bēi kāfēi duōshao qián?", "¿Cuánto cuesta una taza de café?"], ["你有多少钱？", "Nǐ yǒu duōshao qián?", "¿Cuánto dinero tienes?"], ["我没有钱。", "Wǒ méiyǒu qián.", "No tengo dinero."]]},
+{"t": "wrong", "good": ["这个多少钱？", "Zhège duōshao qián?", "¿Cuánto cuesta esto?"], "bad": ["这个多少钱吗？", "多少 ya pregunta: sobra 吗"]},
+{"t": "note", "x": "El dinero chino se cuenta en yuanes. Por escrito, en las etiquetas y en las facturas, el yuan es **元 yuán**; al hablar casi siempre se dice **块 kuài**, «trozo». Los dos son clasificadores: van detrás del número."},
+{"t": "vocab", "items": [["块", "kuài", "yuan, al hablar (lit. «trozo»)"], ["元", "yuán", "yuan, por escrito"]]},
+{"t": "note", "x": "Un precio es **número + 块**, y a menudo con 钱 detrás: 五块钱. El número se dice como siempre; un 2 suelto es **两**, como ante cualquier clasificador, y 一 delante de 块 suena **yí**. El precio va detrás de la cosa y sin verbo, como la edad. Aquí solo hay yuanes enteros: las partes del yuan llegan más adelante."},
+{"t": "ex", "items": [["五块", "wǔ kuài", "5 yuanes"], ["一块钱", "yí kuài qián", "1 yuan (lit. «un trozo de dinero»)"], ["两块钱", "liǎng kuài qián", "2 yuanes"], ["一百二十块", "yìbǎi èrshí kuài", "120 yuanes"], ["三百五十元", "sānbǎi wǔshí yuán", "350 yuanes (por escrito)"], ["这本书三十块。", "Zhè běn shū sānshí kuài.", "Este libro cuesta 30 yuanes. (lit. «este libro treinta yuanes»)"], ["一杯咖啡二十五块钱。", "Yì bēi kāfēi èrshíwǔ kuài qián.", "Una taza de café cuesta 25 yuanes."], ["我给你五十块。", "Wǒ gěi nǐ wǔshí kuài.", "Te doy 50 yuanes."]]},
+{"t": "wrong", "good": ["两块钱", "liǎng kuài qián", "2 yuanes"], "bad": ["二块钱", "delante de un clasificador, el 2 es 两"]}
+]},
+{"id": "3", "h": "Caro y barato: 贵 y 便宜", "b": [
+{"t": "note", "x": "**贵 guì** es «caro» y **便宜 piányi**, «barato». Son adjetivos como los que ya conoces: van con 很 y sin 是, se niegan con 不 (不贵 suena **bú guì**) y admiten 太…了, 真 y 有点儿."},
+{"t": "vocab", "items": [["贵", "guì", "caro"], ["便宜", "piányi", "barato"]]},
+{"t": "note", "x": "Con ellos opinas de un precio, de una cosa o de una tienda. Delante de un sustantivo, 便宜 se une con 的, como todo adjetivo de dos sílabas:"},
+{"t": "ex", "items": [["这件衣服很贵。", "Zhè jiàn yīfu hěn guì.", "Esta prenda es muy cara."], ["太贵了！", "Tài guì le!", "¡Es demasiado caro!"], ["这本书有点儿贵。", "Zhè běn shū yǒudiǎnr guì.", "Este libro es un poco caro."], ["那家店的东西不贵。", "Nà jiā diàn de dōngxi bú guì.", "Las cosas de esa tienda no son caras."], ["这家饭馆贵吗？", "Zhè jiā fànguǎn guì ma?", "¿Este restaurante es caro?"], ["这儿的水果真便宜！", "Zhèr de shuǐguǒ zhēn piányi!", "¡Qué barata es la fruta de aquí!"], ["我觉得不便宜。", "Wǒ juéde bù piányi.", "Me parece que no es barato."], ["便宜的衣服", "piányi de yīfu", "ropa barata"]]},
+{"t": "warn", "x": "**有点儿** suena a queja: va bien con 贵, pero no con 便宜, salvo que lo barato te parezca mal. De algo barato se dice 很便宜."}
+]},
+{"id": "4", "h": "Ir a comprar: 去 + lugar + 买", "b": [
+{"t": "note", "x": "Para decir a qué vas a un sitio se ponen **dos verbos seguidos**, sin «a» ni «para» entre ellos: **去 + lugar + lo que vas a hacer**. El orden es el de los hechos: primero vas y luego compras. Vale igual con 来, y el lugar puede faltar: 去买."},
+{"t": "ex", "items": [["我去超市买水果。", "Wǒ qù chāoshì mǎi shuǐguǒ.", "Voy al supermercado a comprar fruta. (lit. «yo ir supermercado comprar fruta»)"], ["他去书店买书。", "Tā qù shūdiàn mǎi shū.", "Él va a la librería a comprar libros."], ["你去哪儿买衣服？", "Nǐ qù nǎr mǎi yīfu?", "¿Adónde vas a comprar ropa?"], ["她来我家吃饭。", "Tā lái wǒ jiā chīfàn.", "Ella viene a mi casa a comer."], ["我去买面包。", "Wǒ qù mǎi miànbāo.", "Voy a comprar pan."]]},
+{"t": "wrong", "good": ["我去超市买水果。", "Wǒ qù chāoshì mǎi shuǐguǒ.", "Voy al supermercado a comprar fruta."], "bad": ["我去买水果在超市。", "el lugar va detrás de 去 y delante de 买, no al final"]},
+{"t": "note", "x": "Es el molde de 坐火车去北京: allí el primer verbo decía el cómo; aquí el segundo dice el para qué. 不, 想 y el día van también delante del primero, y los dos moldes se encadenan:"},
+{"t": "ex", "items": [["我今天不去商店买东西。", "Wǒ jīntiān bú qù shāngdiàn mǎi dōngxi.", "Hoy no voy a la tienda a comprar."], ["我想去书店买一本书。", "Wǒ xiǎng qù shūdiàn mǎi yì běn shū.", "Me gustaría ir a la librería a comprar un libro."], ["我们明天开车去超市买东西。", "Wǒmen míngtiān kāichē qù chāoshì mǎi dōngxi.", "Mañana vamos en coche al supermercado a hacer la compra."]]},
+{"t": "warn", "x": "No confundas 去 + lugar con 在 + lugar: con **去** vas allí a comprar; con **在** dices dónde compras.", "items": [["我去书店买书。", "Wǒ qù shūdiàn mǎi shū.", "Voy a la librería a comprar libros."], ["我在书店买书。", "Wǒ zài shūdiàn mǎi shū.", "Compro libros en la librería."]]}
+]},
+{"id": "5", "h": "Diálogo", "b": [
+{"t": "note", "x": "Una conversación con lo visto en esta lección. Escúchala entera y luego frase a frase."},
+{"t": "dialog", "lines": [["A", "你来书店买什么？", "Nǐ lái shūdiàn mǎi shénme?", "¿Qué vienes a comprar a la librería?"], ["B", "我想买一本中文书。这本怎么样？", "Wǒ xiǎng mǎi yì běn Zhōngwén shū. Zhè běn zěnmeyàng?", "Me gustaría comprar un libro en chino. ¿Qué tal este?"], ["A", "很好。多少钱？", "Hěn hǎo. Duōshao qián?", "Muy bien. ¿Cuánto cuesta?"], ["B", "两百块。", "Liǎngbǎi kuài.", "200 yuanes."], ["A", "太贵了！那本很便宜，三十块。", "Tài guì le! Nà běn hěn piányi, sānshí kuài.", "¡Es demasiado caro! Ese es muy barato: 30 yuanes."], ["B", "好，我买那本。这儿也卖咖啡吗？", "Hǎo, wǒ mǎi nà běn. Zhèr yě mài kāfēi ma?", "Vale, compro ese. ¿Aquí también venden café?"], ["A", "不卖。我们去外边喝咖啡吧。", "Bú mài. Wǒmen qù wàibian hē kāfēi ba.", "No. Vamos fuera a tomar café."], ["B", "好！", "Hǎo!", "¡Vale!"]]}
+]}
+],
+"practice": [
+{"k": "build", "from": "Voy al supermercado a comprar fruta.", "to": "我去超市买水果。", "reading": "Wǒ qù chāoshì mǎi shuǐguǒ.", "tiles": [["我", "wǒ"], ["去", "qù"], ["超市", "chāoshì"], ["买", "mǎi"], ["水果", "shuǐguǒ"]], "extra": [["在", "zài"]]},
+{"k": "build", "from": "¿Cuánto cuesta este libro?", "to": "这本书多少钱？", "reading": "Zhè běn shū duōshao qián?", "tiles": [["这", "zhè"], ["本", "běn"], ["书", "shū"], ["多少", "duōshao"], ["钱", "qián"]], "extra": [["吗", "ma"]]},
+{"k": "build", "from": "Este libro cuesta 30 yuanes.", "to": "这本书三十块。", "reading": "Zhè běn shū sānshí kuài.", "tiles": [["这", "zhè"], ["本", "běn"], ["书", "shū"], ["三十", "sānshí"], ["块", "kuài"]], "extra": [["个", "ge"]]},
+{"k": "build", "from": "Esta prenda es demasiado cara.", "to": "这件衣服太贵了。", "reading": "Zhè jiàn yīfu tài guì le.", "tiles": [["这", "zhè"], ["件", "jiàn"], ["衣服", "yīfu"], ["太", "tài"], ["贵", "guì"], ["了", "le"]], "extra": [["是", "shì"]]},
+{"k": "build", "from": "¿Qué vende esta tienda?", "to": "这家店卖什么？", "reading": "Zhè jiā diàn mài shénme?", "tiles": [["这", "zhè"], ["家", "jiā"], ["店", "diàn"], ["卖", "mài"], ["什么", "shénme"]], "extra": [["买", "mǎi"]]},
+{"k": "build", "from": "La fruta de aquí es muy barata.", "to": "这儿的水果很便宜。", "reading": "Zhèr de shuǐguǒ hěn piányi.", "tiles": [["这儿", "zhèr"], ["的", "de"], ["水果", "shuǐguǒ"], ["很", "hěn"], ["便宜", "piányi"]], "extra": [["贵", "guì"]]},
+{"k": "pick", "q": "«Él va a la librería a comprar libros»", "opts": [["他去书店买书。", "Tā qù shūdiàn mǎi shū."], ["他去买书在书店。", "Tā qù mǎi shū zài shūdiàn."], ["他买书去书店。", "Tā mǎi shū qù shūdiàn."]], "why": "去 + lugar + 买: primero adónde va y después a qué."},
+{"k": "pick", "q": "«2 yuanes»", "opts": [["两块钱", "liǎng kuài qián"], ["二块钱", "èr kuài qián"], ["两个钱", "liǎng ge qián"]], "why": "Delante de 块 el 2 es 两, y el dinero se cuenta con 块, no con 个."},
+{"k": "pick", "q": "En la etiqueta pone 50 元. Al hablar se suele decir…", "opts": [["五十块", "wǔshí kuài"], ["五十个", "wǔshí ge"], ["五十钱", "wǔshí qián"]], "why": "元 es la palabra escrita; hablando, el yuan es 块."},
+{"k": "pick", "q": "Preguntas el precio de una prenda:", "opts": [["这件衣服多少钱？", "Zhè jiàn yīfu duōshao qián?"], ["这件衣服多少钱吗？", "Zhè jiàn yīfu duōshao qián ma?"], ["这件衣服什么钱？", "Zhè jiàn yīfu shénme qián?"]], "why": "El precio se pregunta con 多少钱, y sin 吗: 多少 ya pregunta."},
+{"k": "pick", "q": "不贵 se pronuncia…", "say": "不贵", "opts": ["bú guì", "bù guì", "bǔ guì"], "why": "贵 es 4.º tono, así que 不 pasa a bú."},
+{"k": "pick", "q": "¿Qué verbo oyes?", "say": "卖", "opts": ["vender", "comprar", "venir", "beber"], "why": "mài, 4.º tono, es «vender»; «comprar» es mǎi, 3.er tono."},
+{"k": "pick", "q": "¿Qué oyes?", "say": "一百二十块", "opts": ["120 yuanes", "102 yuanes", "112 yuanes", "1020 yuanes"], "why": "一百 + 二十: 120. 102 sería 一百零二."},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "那家店的东西很便宜。", "opts": ["Las cosas de esa tienda son muy baratas.", "Las cosas de esa tienda son muy caras.", "Las cosas de esta tienda son muy baratas.", "La fruta de esa tienda es muy barata."]}
+]
+}

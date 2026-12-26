@@ -1,0 +1,69 @@
+{
+"id": "ocio", "key": ["玩", "wán", "jugar, divertirse"], "title": "El tiempo libre: 唱歌, 听, 玩, 读书 y 在…呢",
+"sum": "Decir qué haces en tu tiempo libre, contar lo que está pasando ahora mismo con 在, 正在 y 呢, y separar mirar de ver y escuchar de oír.",
+"audio": true,
+"secs": [
+{"id": "1", "h": "Qué haces en tu tiempo libre", "b": [
+{"t": "note", "x": "**看 kàn** es «mirar»: ya lo tienes en 看书 y 看电视, y con él se ve también una película. **听 tīng** es «escuchar», y **玩 wán**, pasarlo bien: jugar, trastear con el móvil o ir de visita. De los tres salen 好看, 好听 y **好玩儿**, «divertido»."},
+{"t": "vocab", "items": [["看", "kàn", "mirar, ver"], ["电视", "diànshì", "televisión (lit. «visión eléctrica»)"], ["电影", "diànyǐng", "película (lit. «sombra eléctrica»)"], ["听", "tīng", "escuchar"], ["唱", "chàng", "cantar"], ["歌", "gē", "canción"], ["唱歌", "chànggē", "cantar (lit. «cantar canciones»)"], ["玩", "wán", "jugar, divertirse"], ["好玩儿", "hǎowánr", "divertido (lit. «bueno de jugar»)"], ["读书", "dúshū", "leer; estudiar (lit. «leer libros»)"]]},
+{"t": "note", "x": "El objeto va detrás del verbo. **读书** es leer, y también estudiar o ir a la escuela; 看书 es solo leer. Detrás de 玩 va aquello con lo que juegas, y con 去 o 来 delante es ir o venir a pasar el rato:"},
+{"t": "ex", "items": [["我喜欢看电影。", "Wǒ xǐhuan kàn diànyǐng.", "Me gusta ver películas."], ["我家没有电视。", "Wǒ jiā méiyǒu diànshì.", "En mi casa no hay tele."], ["她爱听歌。", "Tā ài tīng gē.", "A ella le encanta escuchar canciones."], ["他每天晚上玩手机。", "Tā měitiān wǎnshang wán shǒujī.", "Todas las noches está con el móvil. (lit. «él cada noche juega con el móvil»)"], ["周末我去朋友家玩。", "Zhōumò wǒ qù péngyou jiā wán.", "El fin de semana voy a casa de un amigo a pasar el rato."], ["北京很好玩儿。", "Běijīng hěn hǎowánr.", "Pekín es muy divertido."], ["我爱读书。", "Wǒ ài dúshū.", "Me encanta leer."], ["他在北京读书。", "Tā zài Běijīng dúshū.", "Él estudia en Pekín."]]},
+{"t": "note", "x": "**唱歌** es verbo + objeto, «cantar canciones», como 睡觉: lo que dice qué canción es va delante de 歌."},
+{"t": "ex", "items": [["你会唱歌吗？", "Nǐ huì chànggē ma?", "¿Sabes cantar?"], ["我会唱中文歌。", "Wǒ huì chàng Zhōngwén gē.", "Sé cantar canciones en chino."], ["中文歌很好听。", "Zhōngwén gē hěn hǎotīng.", "Las canciones en chino suenan muy bien."]]},
+{"t": "wrong", "good": ["我会唱中文歌。", "Wǒ huì chàng Zhōngwén gē.", "Sé cantar canciones en chino."], "bad": ["我会唱歌中文。", "歌 es el objeto de 唱: 中文 va delante de 歌, no detrás"]}
+]},
+{"id": "2", "h": "Ahora mismo: 在 y 正在 delante del verbo", "b": [
+{"t": "note", "x": "Para decir que una acción **está en marcha** se pone **在** delante del verbo: es «estar + gerundio», y el verbo no cambia. **正在 zhèngzài** dice lo mismo con más precisión: «justo en este momento»."},
+{"t": "vocab", "items": [["正在", "zhèngzài", "estar (haciendo algo) justo ahora"]]},
+{"t": "note", "x": "Sujeto + 在 o 正在 + verbo. La pregunta de cada día es 你在做什么？"},
+{"t": "ex", "items": [["你在做什么？", "Nǐ zài zuò shénme?", "¿Qué estás haciendo?"], ["我在看电视。", "Wǒ zài kàn diànshì.", "Estoy viendo la tele."], ["她在唱歌。", "Tā zài chànggē.", "Ella está cantando."], ["我正在吃饭。", "Wǒ zhèngzài chīfàn.", "Estoy comiendo ahora mismo."], ["孩子正在睡觉。", "Háizi zhèngzài shuìjiào.", "El niño está durmiendo ahora mismo."]]},
+{"t": "wrong", "good": ["我在看电视。", "Wǒ zài kàn diànshì.", "Estoy viendo la tele."], "bad": ["我是看电视。", "el «estar» de «estoy viendo» no es 是: es 在 delante del verbo"]},
+{"t": "note", "x": "Es el mismo 在 de «estar en un sitio», y lo que lleva detrás los separa: **在 + lugar** dice dónde está alguien; **在 + verbo**, qué está haciendo. Si dices las dos cosas basta un 在, el del lugar: 在在 no existe. Esa frase vale por «lee» y por «está leyendo»; con 正在 no hay duda de que es ahora."},
+{"t": "ex", "items": [["他在图书馆。", "Tā zài túshūguǎn.", "Él está en la biblioteca."], ["他在看书。", "Tā zài kàn shū.", "Él está leyendo."], ["他在图书馆看书。", "Tā zài túshūguǎn kàn shū.", "Él lee en la biblioteca."], ["他正在图书馆看书。", "Tā zhèngzài túshūguǎn kàn shū.", "Ahora mismo está leyendo en la biblioteca."]]},
+{"t": "note", "x": "Se niega con **没** o 没有, y 在 suele quedarse: 没在 + verbo. 不 niega la costumbre, lo que no haces nunca. Y 在 no es un tiempo verbal: con una hora de ayer es «estaba»."},
+{"t": "ex", "items": [["你在看电视吗？", "Nǐ zài kàn diànshì ma?", "¿Estás viendo la tele?"], ["没有，我在听歌。", "Méiyǒu, wǒ zài tīng gē.", "No, estoy escuchando canciones."], ["我没在看电视。", "Wǒ méi zài kàn diànshì.", "No estoy viendo la tele."], ["我不看电视。", "Wǒ bú kàn diànshì.", "No veo la tele."], ["昨天晚上八点我在看电影。", "Zuótiān wǎnshang bā diǎn wǒ zài kàn diànyǐng.", "Ayer a las ocho de la noche estaba viendo una película."]]},
+{"t": "wrong", "good": ["昨天晚上八点我在看电影。", "Zuótiān wǎnshang bā diǎn wǒ zài kàn diànyǐng.", "Ayer a las ocho de la noche estaba viendo una película."], "bad": ["昨天晚上八点我在看了电影。", "lo que está en marcha no está cumplido: con 在 no va 了, aunque sea de ayer"]},
+{"t": "warn", "x": "在 pide una actividad. Lo que es un estado va sin él, igual que en español no se dice «estoy sabiendo»: 是, 有, 喜欢, 知道, 认识."}
+]},
+{"id": "3", "h": "呢 al final: 在…呢 y 呢 solo", "b": [
+{"t": "note", "x": "Al hablar, la frase de lo que está pasando suele cerrarse con **呢 ne**: 在…呢 o 正在…呢. Y muchas veces basta con 呢, sin 在: el verbo y 呢 al final ya dicen «ahora mismo estoy en ello»."},
+{"t": "ex", "items": [["我在听歌呢。", "Wǒ zài tīng gē ne.", "Estoy escuchando canciones."], ["他们正在唱歌呢。", "Tāmen zhèngzài chànggē ne.", "Están cantando ahora mismo."], ["他在家看电视呢。", "Tā zài jiā kàn diànshì ne.", "Está en casa viendo la tele."], ["妈妈睡觉呢。", "Māma shuìjiào ne.", "Mamá está durmiendo."], ["我吃饭呢。", "Wǒ chīfàn ne.", "Estoy comiendo."]]},
+{"t": "note", "x": "Las cuatro formas cuentan lo mismo y solo cambia el registro: 在 es la neutra; 正在, la más precisa y la que más se escribe; con 呢 suena a conversación, y 呢 solo es lo más coloquial."},
+{"t": "ex", "items": [["我在看书。", "Wǒ zài kàn shū.", "Estoy leyendo."], ["我正在看书。", "Wǒ zhèngzài kàn shū.", "Estoy leyendo ahora mismo."], ["我在看书呢。", "Wǒ zài kàn shū ne.", "Estoy leyendo."], ["我看书呢。", "Wǒ kàn shū ne.", "Estoy leyendo."]]},
+{"t": "note", "x": "Con este ya son tres los usos de 呢, siempre al final. Detrás de un nombre o un pronombre devuelve la pregunta, «¿y…?», y si no hay pregunta que devolver pregunta dónde está, como el «¿y mi móvil?» del español. En una pregunta que ya tiene su palabra de pregunta le da un aire de «a ver». Y al final de una frase que no pregunta dice que eso está pasando ahora."},
+{"t": "ex", "items": [["我在看电影，你呢？", "Wǒ zài kàn diànyǐng, nǐ ne?", "Estoy viendo una película, ¿y tú?"], ["我的手机呢？", "Wǒ de shǒujī ne?", "¿Y mi móvil?"], ["我们周末做什么呢？", "Wǒmen zhōumò zuò shénme ne?", "A ver, ¿qué hacemos el fin de semana?"], ["你在做什么呢？", "Nǐ zài zuò shénme ne?", "¿Qué estás haciendo?"]]},
+{"t": "warn", "x": "他睡觉呢 no pregunta nada: es «está durmiendo». La pregunta de sí o no se sigue haciendo con 吗, y 呢 y 吗 nunca van juntos."},
+{"t": "wrong", "good": ["他在睡觉吗？", "Tā zài shuìjiào ma?", "¿Está durmiendo?"], "bad": ["他在睡觉呢吗？", "呢 y 吗 no van juntos: para preguntar sí o no, solo 吗"]}
+]},
+{"id": "4", "h": "Mirar y ver, escuchar y oír: 看见 y 听见", "b": [
+{"t": "note", "x": "看 y 听 son lo que haces **queriendo**: mirar y escuchar. Que la imagen o el sonido **te lleguen** es otra cosa, el resultado, y se dice añadiendo **见 jiàn**, «percibir»: 看见 es «ver» y 听见, «oír». Suelto, 见 es ver a alguien, verse con él: es el 见 de 再见."},
+{"t": "vocab", "items": [["见", "jiàn", "ver (a alguien), verse con"], ["看见", "kànjiàn", "ver (lit. «mirar y percibir»)"], ["听见", "tīngjiàn", "oír (lit. «escuchar y percibir»)"]]},
+{"t": "note", "x": "Se puede mirar sin ver y escuchar sin oír. Como 看见 y 听见 son un resultado y no una actividad, no llevan 在; suelen llevar 了, porque el resultado se ha dado, y se niegan con 没, porque no se ha dado:"},
+{"t": "ex", "items": [["你看！", "Nǐ kàn!", "¡Mira!"], ["我看了，没看见。", "Wǒ kàn le, méi kànjiàn.", "He mirado y no lo he visto."], ["我看见他了。", "Wǒ kànjiàn tā le.", "Lo he visto."], ["你看见我的手机了吗？", "Nǐ kànjiàn wǒ de shǒujī le ma?", "¿Has visto mi móvil?"], ["你听见了吗？", "Nǐ tīngjiàn le ma?", "¿Lo has oído?"], ["我在听歌，没听见你的电话。", "Wǒ zài tīng gē, méi tīngjiàn nǐ de diànhuà.", "Estaba escuchando canciones y no oí tu llamada."]]},
+{"t": "wrong", "good": ["我没听见。", "Wǒ méi tīngjiàn.", "No lo he oído."], "bad": ["我不听见。", "un resultado que no se ha dado se niega con 没, no con 不"]},
+{"t": "note", "x": "El «ver» del español se reparte en tres. Ver la tele o una película es mirarlas: 看. Que algo te entre por los ojos, lo busques o no: 看见. Y ver a una persona, quedar con ella: 见. Con «oír» pasa lo mismo: una canción se escucha, 听; un ruido se oye, 听见."},
+{"t": "ex", "items": [["我明天见朋友。", "Wǒ míngtiān jiàn péngyou.", "Mañana veo a un amigo."], ["明天见！", "Míngtiān jiàn!", "¡Hasta mañana! (lit. «mañana nos vemos»)"]]},
+{"t": "wrong", "good": ["我喜欢看电影。", "Wǒ xǐhuan kàn diànyǐng.", "Me gusta ver películas."], "bad": ["我喜欢看见电影。", "una película se mira queriendo: 看. 看见 es que algo te entre por los ojos"]}
+]},
+{"id": "5", "h": "Diálogo", "b": [
+{"t": "note", "x": "Una conversación con lo visto en esta lección. Escúchala entera y luego frase a frase."},
+{"t": "dialog", "lines": [["A", "喂，你在做什么呢？", "Wéi, nǐ zài zuò shénme ne?", "¿Oye? ¿Qué estás haciendo?"], ["B", "我在家看电影呢。你呢？", "Wǒ zài jiā kàn diànyǐng ne. Nǐ ne?", "Estoy en casa viendo una película. ¿Y tú?"], ["A", "我在公园。你听，我的朋友正在唱歌。", "Wǒ zài gōngyuán. Nǐ tīng, wǒ de péngyou zhèngzài chànggē.", "Estoy en el parque. Escucha: mi amigo está cantando ahora mismo."], ["B", "我没听见。他在唱什么歌？", "Wǒ méi tīngjiàn. Tā zài chàng shénme gē?", "No lo he oído. ¿Qué canción está cantando?"], ["A", "中文歌，很好听。这儿很好玩儿，你来吧！", "Zhōngwén gē, hěn hǎotīng. Zhèr hěn hǎowánr, nǐ lái ba!", "Una canción en chino; suena muy bien. Esto está muy divertido, ¡vente!"], ["B", "好，我看了电影去找你们。", "Hǎo, wǒ kàn le diànyǐng qù zhǎo nǐmen.", "Vale, cuando haya visto la película voy a buscaros."], ["A", "好，公园见！", "Hǎo, gōngyuán jiàn!", "Vale, ¡nos vemos en el parque!"]]}
+]}
+],
+"practice": [
+{"k": "build", "from": "Estoy viendo la tele.", "to": "我在看电视。", "reading": "Wǒ zài kàn diànshì.", "tiles": [["我", "wǒ"], ["在", "zài"], ["看", "kàn"], ["电视", "diànshì"]], "extra": [["是", "shì"]]},
+{"k": "build", "from": "Están cantando ahora mismo.", "to": "他们正在唱歌呢。", "reading": "Tāmen zhèngzài chànggē ne.", "tiles": [["他们", "tāmen"], ["正在", "zhèngzài"], ["唱", "chàng"], ["歌", "gē"], ["呢", "ne"]], "extra": [["了", "le"]]},
+{"k": "build", "from": "Mamá está durmiendo.", "to": "妈妈睡觉呢。", "reading": "Māma shuìjiào ne.", "tiles": [["妈妈", "māma"], ["睡觉", "shuìjiào"], ["呢", "ne"]], "extra": [["吗", "ma"], ["是", "shì"]]},
+{"k": "build", "from": "¿Has visto mi móvil?", "to": "你看见我的手机了吗？", "reading": "Nǐ kànjiàn wǒ de shǒujī le ma?", "tiles": [["你", "nǐ"], ["看见", "kànjiàn"], ["我", "wǒ"], ["的", "de"], ["手机", "shǒujī"], ["了", "le"], ["吗", "ma"]], "extra": [["在", "zài"]]},
+{"k": "build", "from": "No oí tu llamada.", "to": "我没听见你的电话。", "reading": "Wǒ méi tīngjiàn nǐ de diànhuà.", "tiles": [["我", "wǒ"], ["没", "méi"], ["听见", "tīngjiàn"], ["你", "nǐ"], ["的", "de"], ["电话", "diànhuà"]], "extra": [["不", "bù"]]},
+{"k": "build", "from": "El fin de semana voy a casa de un amigo a pasar el rato.", "to": "周末我去朋友家玩。", "reading": "Zhōumò wǒ qù péngyou jiā wán.", "tiles": [["周末", "zhōumò"], ["我", "wǒ"], ["去", "qù"], ["朋友", "péngyou"], ["家", "jiā"], ["玩", "wán"]], "extra": [["在", "zài"]], "alt": ["我周末去朋友家玩"]},
+{"k": "pick", "q": "¿En cuál de estas frases dice 在 dónde está alguien, y no qué está haciendo?", "opts": [["他在图书馆。", "Tā zài túshūguǎn."], ["他在看书。", "Tā zài kàn shū."], ["他在唱歌。", "Tā zài chànggē."]], "why": "Con un lugar detrás, 在 es «estar en»; con un verbo detrás, «estar haciendo»."},
+{"k": "pick", "q": "«Me gusta ver películas»", "opts": [["我喜欢看电影。", "Wǒ xǐhuan kàn diànyǐng."], ["我喜欢看见电影。", "Wǒ xǐhuan kànjiàn diànyǐng."], ["我喜欢见电影。", "Wǒ xǐhuan jiàn diànyǐng."]], "why": "Una película se mira queriendo: 看. 看见 es que algo te entre por los ojos, y 见, verse con alguien."},
+{"k": "pick", "q": "«Ayer a las ocho de la noche estaba viendo una película»", "opts": [["昨天晚上八点我在看电影。", "Zuótiān wǎnshang bā diǎn wǒ zài kàn diànyǐng."], ["昨天晚上八点我在看了电影。", "Zuótiān wǎnshang bā diǎn wǒ zài kàn le diànyǐng."], ["昨天晚上八点我是看电影。", "Zuótiān wǎnshang bā diǎn wǒ shì kàn diànyǐng."]], "why": "在 no es un tiempo verbal: vale igual para ayer. Y lo que está en marcha no lleva 了."},
+{"k": "pick", "q": "Un sitio donde se pasa bien es…", "opts": [["好玩儿", "hǎowánr"], ["好看", "hǎokàn"], ["好听", "hǎotīng"]], "why": "好玩儿, «bueno de jugar»: divertido. 好看 es bonito y 好听, que suena bien."},
+{"k": "pick", "q": "不看 se pronuncia…", "say": "不看", "opts": ["bú kàn", "bù kàn", "bǔ kàn"], "why": "看 es 4.º tono, así que 不 pasa a bú."},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "你在做什么呢？", "opts": ["¿Qué estás haciendo?", "¿Dónde estás?", "¿Qué te gusta hacer?", "A ver, ¿qué hacemos el fin de semana?"]},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "他在北京读书。", "opts": ["Él estudia en Pekín.", "Él vive en Pekín.", "Él trabaja en Pekín.", "Él está leyendo en la biblioteca."]},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "我的手机呢？", "opts": ["¿Y mi móvil?", "¿Es mi móvil?", "¿Has visto mi móvil?", "¿Y tú?"], "why": "Un nombre y 呢, sin más: pregunta dónde está."}
+]
+}

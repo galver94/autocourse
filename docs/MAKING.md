@@ -10,9 +10,9 @@ source on the date given; nothing is an estimate.
 |---|---|---|
 | Course | `courses/chino/` | `courses/espanol/` |
 | Knowledge set | `knowledge/zh-es/` | `knowledge/es-zh/` |
-| Lessons | 27, in 11 units | 13, in 4 units |
-| Exercises | 362 | 401 |
-| Recorded clips | 1141 in 27 bundles, plus the number pieces in `nums.json` | 1249 in 13 bundles |
+| Lessons | 37, in 16 units | 13, in 4 units |
+| Exercises | 502 | 401 |
+| Recorded clips | 1931 in 37 bundles, plus the number pieces in `nums.json` | 1249 in 13 bundles |
 | Voices | Yunxi (narration, speaker A), Xiaoxiao (speaker B) | Alvaro (narration, speaker A), Elvira (speaker B) |
 | Writing check | `tools/check_zh_es.py` | `tools/check_es_zh.py` |
 
@@ -109,6 +109,21 @@ of links was followed from a lesson to its unit, to the map of HSK 1, to the lev
 the menu shows the levels; no page error. The Spanish course showed its line and its levels page; the financial
 markets course showed neither and its unit page led back to the map. At 320 px no page was wider than the screen.
 `node tools/check.mjs` ends with `all good`.
+
+### The first HSK level, whole (26 December 2026)
+
+The owner asked for the lessons still missing up to the end of the first HSK level: rows 28 to 37 of the plan in
+`knowledge/zh-es/SYLLABUS.md`. Each was written from its row by an agent given the same brief (the format of
+`clima`, the words of its row, the words and spellings of the lessons before it), two lessons to an agent. They
+make five units: asking and wanting, getting around and buying, health and free time, studying, work and Chinese
+food. Three words outside their rows came in: `课`, `唱歌` and `菜`.
+
+Checked on 2026-12-26: every Chinese sentence and its translation read one by one; the tone changes of `不`
+and `一` compared with the tone that follows them; `了` after a verb spelled apart in all ten.
+`tools/check_zh_es.py` ends with 0 errors and `node tools/check.mjs` with `all good`. In a browser 393 px wide each
+of the ten opened under its unit and started its round, a sentence played from its recording and not from the
+device voice, three rounds were played to their end, and no page error came up; at 320 px no page was wider than
+the screen.
 
 ## The three parts, and how the split was checked
 
@@ -300,7 +315,7 @@ Two things learnt on the way:
 
 - The Spanish set covers three lessons of its syllabus; the rest of the A1-A2
   inventories is still to read and to write.
-- The Mandarin set stops before the end of the first HSK level.
+- The Mandarin set ends with the first HSK level, lesson 37 of the 81 of its plan; levels 2 and 3 are to write.
 - Words are not nodes of their own: a word lives inside the lessons that use
   it.
 - `requires` is filled in only for the three Spanish lessons.

@@ -1,0 +1,64 @@
+{
+"id": "trabajo", "key": ["工作", "gōngzuò", "trabajo; trabajar"], "title": "El trabajo: 做什么工作, 忙, 有事 y 对",
+"sum": "Preguntar en qué trabaja alguien, decir si estás ocupado o tienes algo que hacer, y señalar con 对 a quién va dirigido un trato o unas palabras.",
+"audio": true,
+"secs": [
+{"id": "1", "h": "¿En qué trabajas? 做什么工作", "b": [
+{"t": "note", "x": "Ya conoces **工作** como verbo, «trabajar». Es también el sustantivo, «trabajo», y con él se pregunta la profesión: **你做什么工作？**, «¿tú haces qué trabajo?»."},
+{"t": "vocab", "items": [["工作", "gōngzuò", "trabajo, empleo; trabajar"]]},
+{"t": "note", "x": "Se contesta con 是 y la profesión (ya tienes 老师 y 医生), o con el sitio donde trabajas, que va delante del verbo con 在. Con un sitio, 上班 dice lo mismo que 工作:"},
+{"t": "ex", "items": [["你做什么工作？", "Nǐ zuò shénme gōngzuò?", "¿En qué trabajas? (lit. «¿tú haces qué trabajo?»)"], ["我是医生，在医院工作。", "Wǒ shì yīshēng, zài yīyuàn gōngzuò.", "Soy médico/a, trabajo en un hospital."], ["你在哪儿工作？", "Nǐ zài nǎr gōngzuò?", "¿Dónde trabajas?"], ["我在一家公司上班。", "Wǒ zài yì jiā gōngsī shàngbān.", "Trabajo en una empresa."]]},
+{"t": "wrong", "good": ["你做什么工作？", "Nǐ zuò shénme gōngzuò?", "¿En qué trabajas?"], "bad": ["你工作什么？", "工作 no lleva un «qué» detrás: se pregunta qué trabajo haces, con 做"]},
+{"t": "note", "x": "Como sustantivo, el trabajo se tiene, se busca y gusta o no gusta:"},
+{"t": "ex", "items": [["他没有工作。", "Tā méiyǒu gōngzuò.", "Él no tiene trabajo."], ["我姐姐在找工作。", "Wǒ jiějie zài zhǎo gōngzuò.", "Mi hermana mayor está buscando trabajo."], ["你喜欢你的工作吗？", "Nǐ xǐhuan nǐ de gōngzuò ma?", "¿Te gusta tu trabajo?"]]}
+]},
+{"id": "2", "h": "Estar ocupado: 忙 máng", "b": [
+{"t": "note", "x": "**忙 máng** es «ocupado», «liado». Es un adjetivo y, como todos, hace de verbo: va con 很 u otro adverbio de grado, sin 是. Se niega con 不, que delante de un 2.º tono no cambia: bù máng."},
+{"t": "vocab", "items": [["忙", "máng", "ocupado/a, liado/a"]]},
+{"t": "note", "x": "También del trabajo se dice que «está ocupado»: es la manera de decir que hay mucho."},
+{"t": "ex", "items": [["你今天忙吗？", "Nǐ jīntiān máng ma?", "¿Estás ocupado/a hoy?"], ["我今天很忙。", "Wǒ jīntiān hěn máng.", "Hoy estoy muy ocupado/a."], ["我明天不忙。", "Wǒ míngtiān bù máng.", "Mañana no estoy ocupado/a."], ["他的工作很忙。", "Tā de gōngzuò hěn máng.", "Él tiene mucho trabajo. (lit. «su trabajo está muy ocupado»)"], ["我太忙了，没有时间休息。", "Wǒ tài máng le, méiyǒu shíjiān xiūxi.", "Estoy demasiado ocupado/a, no tengo tiempo para descansar."]]},
+{"t": "wrong", "good": ["我很忙。", "Wǒ hěn máng.", "Estoy muy ocupado/a."], "bad": ["我是忙。", "忙 es un adjetivo: no lleva 是"]},
+{"t": "note", "x": "忙 hace además de verbo, «andar liado con algo». Con 在 delante, lo que está pasando ahora, pregunta en qué anda alguien:"},
+{"t": "ex", "items": [["你在忙什么？", "Nǐ zài máng shénme?", "¿En qué andas liado/a? (lit. «¿tú estás ocupándote de qué?»)"]]}
+]},
+{"id": "3", "h": "Tener algo que hacer: 事, 有事 y 没事", "b": [
+{"t": "note", "x": "**事 shì** es un asunto: algo que hay que hacer o algo que pasa. No es 东西, que es una cosa que se toca. **有事** es «tener algo que hacer» y **没事**, «no tener nada que hacer», estar libre. En el norte se dicen con 儿: 事儿 (shìr), 有事儿, 没事儿."},
+{"t": "vocab", "items": [["事", "shì", "asunto, cosa (que hacer o que pasa)"], ["有事", "yǒu shì", "tener algo que hacer (lit. «tener asunto»)"], ["没事", "méishì", "no tener nada que hacer; no pasa nada (lit. «no haber asunto»)"]]},
+{"t": "note", "x": "Sirven para quedar con alguien, o para excusarte sin dar explicaciones:"},
+{"t": "ex", "items": [["你明天有事吗？", "Nǐ míngtiān yǒu shì ma?", "¿Tienes algo que hacer mañana? (lit. «¿tú mañana tienes asunto?»)"], ["我明天有事，不能去。", "Wǒ míngtiān yǒu shì, bù néng qù.", "Mañana tengo cosas que hacer, no puedo ir."], ["我今天没事。", "Wǒ jīntiān méishì.", "Hoy no tengo nada que hacer."], ["你有什么事？", "Nǐ yǒu shénme shì?", "¿Qué querías? (lit. «¿tú tienes qué asunto?»)"]]},
+{"t": "wrong", "good": ["我明天有事。", "Wǒ míngtiān yǒu shì.", "Mañana tengo cosas que hacer."], "bad": ["我明天有东西。", "东西 es un objeto; lo que hay que hacer es 事"]},
+{"t": "note", "x": "Un asunto se cuenta con **件**, el clasificador de la ropa: 一件事, 这件事."},
+{"t": "ex", "items": [["我想问你一件事。", "Wǒ xiǎng wèn nǐ yí jiàn shì.", "Me gustaría preguntarte una cosa."], ["我不知道这件事。", "Wǒ bù zhīdào zhè jiàn shì.", "No sé nada de este asunto."]]},
+{"t": "warn", "x": "**没事** es también «no pasa nada»: se contesta a 对不起, igual que 没关系, y dice que alguien está bien. Solo la situación aclara si 我没事 es «estoy libre» o «estoy bien».", "items": [["没事。", "Méishì.", "No pasa nada."], ["我没事。", "Wǒ méishì.", "Estoy bien, no me pasa nada."]]}
+]},
+{"id": "4", "h": "A quién va dirigido: 对 duì", "b": [
+{"t": "note", "x": "**对 duì** es una preposición: presenta a la persona a la que va dirigido un trato o unas palabras, lo que en español es «con» o «a». Como 在 + lugar o 和 + persona, va **delante** del adjetivo o del verbo: **sujeto + 对 + persona + lo demás**. No es el «con» de 和, que es compañía: 对 va en una sola dirección, de uno hacia otro."},
+{"t": "vocab", "items": [["对", "duì", "con, a, hacia (a quién va dirigido algo)"]]},
+{"t": "note", "x": "Con un adjetivo dice cómo trata alguien a otro, y 不 va delante del adjetivo, no de 对. Con 说 dice a quién se le dice algo:"},
+{"t": "ex", "items": [["他对我很好。", "Tā duì wǒ hěn hǎo.", "Él es muy bueno conmigo. (lit. «él hacia mí muy bueno»)"], ["老师对学生非常好。", "Lǎoshī duì xuéshēng fēicháng hǎo.", "El profesor es buenísimo con los estudiantes."], ["他对我不好。", "Tā duì wǒ bù hǎo.", "Él no se porta bien conmigo."], ["她对我说她很忙。", "Tā duì wǒ shuō tā hěn máng.", "Ella me dijo que estaba muy ocupada. (lit. «ella hacia mí dice ella muy ocupada»)"], ["你对他说了什么？", "Nǐ duì tā shuō le shénme?", "¿Qué le has dicho? (lit. «¿tú hacia él has dicho qué?»)"], ["不要对他说这件事。", "Bú yào duì tā shuō zhè jiàn shì.", "No le cuentes este asunto."]]},
+{"t": "wrong", "good": ["他对我很好。", "Tā duì wǒ hěn hǎo.", "Él es muy bueno conmigo."], "bad": ["他很好对我。", "对 y la persona van delante de 很好, no al final como «conmigo»"]},
+{"t": "wrong", "good": ["她对我说她很忙。", "Tā duì wǒ shuō tā hěn máng.", "Ella me dijo que estaba muy ocupada."], "bad": ["她说我她很忙。", "说 no lleva detrás a la persona a la que se habla, como 问 y 给: va delante, con 对"]},
+{"t": "warn", "x": "No confundas esta 对 con otras dos. En **对不起** es un verbo, «dar la cara», dentro de una expresión hecha. Y sola es un adjetivo, «correcto»: con 对 das la razón y con 不对 (bú duì) la quitas.", "items": [["你是老师，对吗？", "Nǐ shì lǎoshī, duì ma?", "Eres profesor/a, ¿verdad? (lit. «tú eres profesor, ¿correcto?»)"], ["对，我是老师。", "Duì, wǒ shì lǎoshī.", "Sí, soy profesor/a."], ["不对。", "Bú duì.", "No, no es así."]]}
+]},
+{"id": "5", "h": "Diálogo", "b": [
+{"t": "note", "x": "Una conversación con lo visto en esta lección. Escúchala entera y luego frase a frase."},
+{"t": "dialog", "lines": [["A", "你做什么工作？", "Nǐ zuò shénme gōngzuò?", "¿En qué trabajas?"], ["B", "我是医生，在医院工作。你呢？", "Wǒ shì yīshēng, zài yīyuàn gōngzuò. Nǐ ne?", "Soy médica, trabajo en un hospital. ¿Y tú?"], ["A", "我在一家公司上班。你的工作忙吗？", "Wǒ zài yì jiā gōngsī shàngbān. Nǐ de gōngzuò máng ma?", "Trabajo en una empresa. ¿Tienes mucho trabajo?"], ["B", "非常忙，我每天晚上九点下班。", "Fēicháng máng, wǒ měitiān wǎnshang jiǔ diǎn xiàbān.", "Muchísimo: salgo cada día a las nueve de la noche."], ["A", "太晚了！医院的人对你好吗？", "Tài wǎn le! Yīyuàn de rén duì nǐ hǎo ma?", "¡Qué tarde! ¿La gente del hospital se porta bien contigo?"], ["B", "很好，大家对我都很好。", "Hěn hǎo, dàjiā duì wǒ dōu hěn hǎo.", "Muy bien, todos son muy buenos conmigo."], ["A", "你周末有事吗？来我家吃饭吧。", "Nǐ zhōumò yǒu shì ma? Lái wǒ jiā chīfàn ba.", "¿Tienes algo que hacer el fin de semana? Ven a comer a mi casa, anda."], ["B", "星期六我有事，星期天没事。我星期天去。", "Xīngqīliù wǒ yǒu shì, xīngqītiān méishì. Wǒ xīngqītiān qù.", "El sábado tengo cosas que hacer; el domingo estoy libre. Voy el domingo."]]}
+]}
+],
+"practice": [
+{"k": "build", "from": "¿En qué trabajas?", "to": "你做什么工作？", "reading": "Nǐ zuò shénme gōngzuò?", "tiles": [["你", "nǐ"], ["做", "zuò"], ["什么", "shénme"], ["工作", "gōngzuò"]], "extra": [["吗", "ma"]]},
+{"k": "build", "from": "Trabajo en una empresa.", "to": "我在一家公司上班。", "reading": "Wǒ zài yì jiā gōngsī shàngbān.", "tiles": [["我", "wǒ"], ["在", "zài"], ["一", "yī"], ["家", "jiā"], ["公司", "gōngsī"], ["上班", "shàngbān"]], "extra": [["是", "shì"]]},
+{"k": "build", "from": "Hoy estoy muy ocupado/a.", "to": "我今天很忙。", "reading": "Wǒ jīntiān hěn máng.", "tiles": [["我", "wǒ"], ["今天", "jīntiān"], ["很", "hěn"], ["忙", "máng"]], "extra": [["是", "shì"]], "alt": ["今天我很忙"]},
+{"k": "build", "from": "¿Tienes algo que hacer mañana?", "to": "你明天有事吗？", "reading": "Nǐ míngtiān yǒu shì ma?", "tiles": [["你", "nǐ"], ["明天", "míngtiān"], ["有", "yǒu"], ["事", "shì"], ["吗", "ma"]], "extra": [["东西", "dōngxi"]], "alt": ["明天你有事吗"]},
+{"k": "build", "from": "Él es muy bueno conmigo.", "to": "他对我很好。", "reading": "Tā duì wǒ hěn hǎo.", "tiles": [["他", "tā"], ["对", "duì"], ["我", "wǒ"], ["很", "hěn"], ["好", "hǎo"]], "extra": [["在", "zài"]]},
+{"k": "build", "from": "¿Qué le has dicho?", "to": "你对他说了什么？", "reading": "Nǐ duì tā shuō le shénme?", "tiles": [["你", "nǐ"], ["对", "duì"], ["他", "tā"], ["说", "shuō"], ["了", "le"], ["什么", "shénme"]], "extra": [["吗", "ma"]]},
+{"k": "pick", "q": "«¿En qué trabajas?»", "opts": [["你做什么工作？", "Nǐ zuò shénme gōngzuò?"], ["你工作什么？", "Nǐ gōngzuò shénme?"], ["你是什么工作？", "Nǐ shì shénme gōngzuò?"]], "why": "Se pregunta qué trabajo haces: 做 + 什么工作."},
+{"k": "pick", "q": "«Mañana tengo cosas que hacer»", "opts": [["我明天有事。", "Wǒ míngtiān yǒu shì."], ["我明天有东西。", "Wǒ míngtiān yǒu dōngxi."], ["我明天有忙。", "Wǒ míngtiān yǒu máng."]], "why": "Lo que hay que hacer es 事. 东西 es un objeto, y 忙, un adjetivo: no «se tiene»."},
+{"k": "pick", "q": "«Ella me dijo que estaba muy ocupada»", "opts": [["她对我说她很忙。", "Tā duì wǒ shuō tā hěn máng."], ["她说我她很忙。", "Tā shuō wǒ tā hěn máng."], ["她说她很忙对我。", "Tā shuō tā hěn máng duì wǒ."]], "why": "La persona a la que se habla va delante de 说, con 对."},
+{"k": "pick", "q": "Te dicen 对不起. Además de 没关系, puedes contestar…", "opts": [["没事。", "Méishì."], ["不对。", "Bú duì."], ["不忙。", "Bù máng."]], "why": "没事 es también «no pasa nada». 不对 es «no es así» y 不忙, «no estoy ocupado»."},
+{"k": "pick", "q": "不对 se pronuncia…", "say": "不对", "opts": ["bú duì", "bù duì", "bǔ duì"], "why": "对 es 4.º tono, así que 不 pasa a bú."},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "我今天没事。", "opts": ["Hoy no tengo nada que hacer.", "Hoy tengo cosas que hacer.", "Hoy no estoy ocupado/a.", "Hoy no voy a trabajar."], "why": "没事: no hay nada que hacer. «No estoy ocupado» sería 不忙."},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "你的工作忙吗？", "opts": ["¿Tienes mucho trabajo?", "¿Te gusta tu trabajo?", "¿En qué trabajas?", "¿Dónde trabajas?"]},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "他对我很好。", "opts": ["Él es muy bueno conmigo.", "Yo soy muy bueno con él.", "Él y yo estamos muy bien.", "Él me dijo que estaba muy bien."], "why": "Delante de 对 va quien trata bien, y detrás, a quien trata bien."}
+]
+}

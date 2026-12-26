@@ -14,11 +14,16 @@
 {"id": "gente-y-gustos", "title": "Gente y gustos", "lessons": ["amigos", "gustos", "saber-poder"]},
 {"id": "fechas-y-telefono", "title": "Fechas y teléfono", "lessons": ["fechas", "telefono"]},
 {"id": "las-cosas", "title": "Las cosas", "lessons": ["cosas", "como-es"]},
-{"id": "lugar-y-clima", "title": "Lugar y clima", "lessons": ["posicion", "clima"]}
+{"id": "lugar-y-clima", "title": "Lugar y clima", "lessons": ["posicion", "clima"]},
+{"id": "pedir-y-querer", "title": "Pedir y querer", "lessons": ["por-favor", "querer-hacer"]},
+{"id": "moverse-y-comprar", "title": "Moverse y comprar", "lessons": ["transporte", "comprar"]},
+{"id": "salud-y-ocio", "title": "Salud y ocio", "lessons": ["enfermo", "ocio"]},
+{"id": "estudiar", "title": "Estudiar", "lessons": ["clase-chino", "escuelas"]},
+{"id": "trabajo-y-comida", "title": "Trabajo y comida china", "lessons": ["trabajo", "comida-china"]}
 ],
 "tree": [
 {"id": "a1", "title": "A1", "sub": [
-{"id": "hsk-1", "title": "HSK 1", "units": ["primeros-pasos", "los-numeros", "presentarse", "la-familia", "comer-y-beber", "lugares", "el-tiempo", "gente-y-gustos", "fechas-y-telefono", "las-cosas", "lugar-y-clima"]}
+{"id": "hsk-1", "title": "HSK 1", "units": ["primeros-pasos", "los-numeros", "presentarse", "la-familia", "comer-y-beber", "lugares", "el-tiempo", "gente-y-gustos", "fechas-y-telefono", "las-cosas", "lugar-y-clima", "pedir-y-querer", "moverse-y-comprar", "salud-y-ocio", "estudiar", "trabajo-y-comida"]}
 ]}
 ]
 }

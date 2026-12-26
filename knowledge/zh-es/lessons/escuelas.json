@@ -1,0 +1,66 @@
+{
+"id": "escuelas", "key": ["大学", "dàxué", "universidad"], "title": "Escuelas y alumnos: 小学, 中学, 大学 y 第",
+"sum": "Nombrar las escuelas y a sus alumnos, de la primaria a la universidad, ver qué hace 小 dentro de una palabra y ordenar con 第: primero, segundo, tercero.",
+"audio": true,
+"secs": [
+{"id": "1", "h": "De la primaria a la universidad: 小学, 中学 y 大学", "b": [
+{"t": "note", "x": "学校 es cualquier escuela. Sus tres etapas se nombran por tamaño, con 学 detrás: **小学**, la «pequeña»; **中学**, la «mediana», con el 中 de 中国 y de 中午; y **大学**, la «grande». En China suelen ser seis años de 小学, seis de 中学 y cuatro de 大学."},
+{"t": "vocab", "items": [["小学", "xiǎoxué", "escuela primaria (lit. «estudio pequeño»)"], ["中学", "zhōngxué", "escuela secundaria, instituto (lit. «estudio medio»)"], ["大学", "dàxué", "universidad (lit. «estudio grande»)"]]},
+{"t": "note", "x": "Van en la frase como 学校: detrás de 在 o de 去, o delante de 老师 para decir de qué es profesor. El nombre de una universidad lleva el lugar delante:"},
+{"t": "ex", "items": [["我妈妈在小学工作。", "Wǒ māma zài xiǎoxué gōngzuò.", "Mi mamá trabaja en una escuela primaria."], ["他是中学老师。", "Tā shì zhōngxué lǎoshī.", "Él es profesor de secundaria."], ["小学在我家前边。", "Xiǎoxué zài wǒ jiā qiánbian.", "La escuela primaria está delante de mi casa."], ["我们大学有很多西班牙学生。", "Wǒmen dàxué yǒu hěn duō Xībānyá xuéshēng.", "En nuestra universidad hay muchos estudiantes españoles."], ["北京大学", "Běijīng Dàxué", "la Universidad de Pekín"]]}
+]},
+{"id": "2", "h": "Los alumnos y 上学", "b": [
+{"t": "note", "x": "Con el 生 de 学生 detrás, cada escuela da su alumno: **小学生**, **中学生** y **大学生**. Ojo al corte: 小学生 es 小学 + 生, «alumno de primaria», no un «estudiante pequeño», y un 大学生 no es un «estudiante grande». 学生 sigue siendo la palabra general."},
+{"t": "vocab", "items": [["小学生", "xiǎoxuéshēng", "alumno/a de primaria"], ["中学生", "zhōngxuéshēng", "alumno/a de secundaria"], ["大学生", "dàxuéshēng", "estudiante universitario/a"]]},
+{"t": "note", "x": "Como 学生 y 老师, van con 是 y no cambian con el género:"},
+{"t": "ex", "items": [["我是大学生。", "Wǒ shì dàxuéshēng.", "Soy estudiante universitario/a."], ["她女儿是小学生。", "Tā nǚ'ér shì xiǎoxuéshēng.", "Su hija es alumna de primaria."], ["他们都是中学生。", "Tāmen dōu shì zhōngxuéshēng.", "Todos ellos son alumnos de secundaria."]]},
+{"t": "note", "x": "**上学 shàngxué** es ir a la escuela como alumno, con el 上 de 上班 y de 上课. 去学校 es solo el trayecto, y lo hace también un profesor o un padre. Para decir a cuál se va, la escuela ocupa el sitio de 学: 上小学, 上中学, 上大学."},
+{"t": "vocab", "items": [["上学", "shàngxué", "ir a la escuela, ir al colegio"]]},
+{"t": "note", "x": "La hora y el lugar van delante, como siempre. Con el 了 del cambio, 上学了 dice que un niño ya ha empezado a ir al colegio:"},
+{"t": "ex", "items": [["我儿子每天早上八点上学。", "Wǒ érzi měitiān zǎoshang bā diǎn shàngxué.", "Mi hijo va al colegio cada día a las ocho de la mañana."], ["你的孩子上学了吗？", "Nǐ de háizi shàngxué le ma?", "¿Tu hijo ya va al colegio?"], ["今天星期天，不上学。", "Jīntiān xīngqītiān, bú shàngxué.", "Hoy es domingo: no hay colegio. (lit. «hoy domingo, no ir a la escuela»)"], ["我弟弟上中学。", "Wǒ dìdi shàng zhōngxué.", "Mi hermano menor va al instituto."], ["我姐姐在北京上大学。", "Wǒ jiějie zài Běijīng shàng dàxué.", "Mi hermana mayor va a la universidad en Pekín."]]},
+{"t": "wrong", "good": ["我弟弟上中学。", "Wǒ dìdi shàng zhōngxué.", "Mi hermano menor va al instituto."], "bad": ["我弟弟上学中学。", "学 ya ocupa el sitio de la escuela: se dice 上中学"]}
+]},
+{"id": "3", "h": "小 delante de una palabra", "b": [
+{"t": "note", "x": "Ya has visto **小** pegado delante de un apellido (小王) y de 朋友 (小朋友). Pegado así, sin 很 y sin 的, 小 no describe: **forma una palabra nueva**, y a veces de «pequeño» le queda poco. 小学 no es una escuela pequeña, y la 小时 es la «hora pequeña» porque la hora de la China antigua duraba dos de las nuestras. Con un animal hace de diminutivo, como «-ito»: 小猫."},
+{"t": "ex", "items": [["小王", "Xiǎo Wáng", "Wang, dicho con confianza (lit. «pequeño Wang»)"], ["小朋友", "xiǎopéngyǒu", "niño/a (lit. «pequeño amigo»)"], ["小学生", "xiǎoxuéshēng", "alumno/a de primaria"], ["小时", "xiǎoshí", "hora, de duración (lit. «hora pequeña»)"], ["小猫", "xiǎo māo", "gatito"]]},
+{"t": "wrong", "good": ["小王", "Xiǎo Wáng", "Wang, dicho con confianza"], "bad": ["王小", "小 va delante del apellido, al revés que 先生 y 老师"]},
+{"t": "warn", "x": "El tamaño de verdad se dice aparte, con 小 de adjetivo: detrás del nombre con 很, o delante con 很 y 的. Una 大学 puede ser pequeña, y una 小学, enorme.", "items": [["很小的学校", "hěn xiǎo de xuéxiào", "una escuela muy pequeña"], ["我们大学很小。", "Wǒmen dàxué hěn xiǎo.", "Nuestra universidad es muy pequeña."], ["他儿子的小学很大。", "Tā érzi de xiǎoxué hěn dà.", "La escuela primaria de su hijo es muy grande."]]}
+]},
+{"id": "4", "h": "Primero, segundo, tercero: 第 + número", "b": [
+{"t": "note", "x": "Los números chinos cuentan; para **ordenar** se les pone delante **第 dì**: 第一, «primero»; 第二, «segundo»; 第十, «décimo». Vale para cualquier número, sin formas que aprender y sin género."},
+{"t": "vocab", "items": [["第", "dì", "prefijo de los números ordinales"]]},
+{"t": "note", "x": "El número se queda como al recitarlo: 一 no cambia de tono (dì-yī, también en 第一个) y el 2 es 二, nunca 两."},
+{"t": "ex", "items": [["第一", "dì-yī", "primero, primera"], ["第二", "dì-èr", "segundo, segunda"], ["第三", "dì-sān", "tercero, tercera"], ["第十", "dì-shí", "décimo, décima"], ["第二十一", "dì-èrshíyī", "vigésimo primero, vigésima primera"]]},
+{"t": "note", "x": "Delante de una cosa sigue haciendo falta el clasificador: **第 + número + clasificador + cosa**. Si ya se sabe de qué se habla, la cosa se calla: 第一个, «el primero»."},
+{"t": "ex", "items": [["第一个问题", "dì-yī ge wèntí", "la primera pregunta"], ["第二本书", "dì-èr běn shū", "el segundo libro"], ["她是我们家第一个大学生。", "Tā shì wǒmen jiā dì-yī ge dàxuéshēng.", "Ella es la primera universitaria de nuestra familia."], ["我第二个孩子上小学。", "Wǒ dì-èr ge háizi shàng xiǎoxué.", "Mi segundo hijo va a primaria."], ["第三个是我的。", "Dì-sān ge shì wǒ de.", "El tercero es mío."]]},
+{"t": "wrong", "good": ["第二本书", "dì-èr běn shū", "el segundo libro"], "bad": ["第两本书", "al ordenar, el 2 es 二; 两 solo cuenta: 两本书, «dos libros»"]},
+{"t": "wrong", "good": ["第一个问题", "dì-yī ge wèntí", "la primera pregunta"], "bad": ["第一问题", "falta el clasificador, igual que al contar"]},
+{"t": "note", "x": "天 y 年 se cuentan sin clasificador (三天, 两年), y con 第 tampoco lo llevan. Lo mismo las lecciones de un libro, 课. Con 几 en el sitio del número se pregunta por el orden: 第几."},
+{"t": "ex", "items": [["第一天", "dì-yī tiān", "el primer día"], ["第二年", "dì-èr nián", "el segundo año"], ["第三课", "dì-sān kè", "la lección tres, la tercera lección"], ["第一天我们学拼音。", "Dì-yī tiān wǒmen xué pīnyīn.", "El primer día aprendemos pinyin."], ["今天我们学第几课？", "Jīntiān wǒmen xué dì-jǐ kè?", "¿Qué lección estudiamos hoy? (lit. «¿hoy estudiamos la lección número cuántos?»)"]]},
+{"t": "note", "x": "No todo lo numerado lleva 第. El día del mes, el mes y el día de la semana ya son un número de orden por sí solos y se dicen sin 第, aunque el español diga «el primero de mayo»:"},
+{"t": "ex", "items": [["五月一号", "wǔyuè yī hào", "el 1 de mayo, el primero de mayo"], ["一月", "yīyuè", "enero (lit. «mes uno»)"], ["星期一", "xīngqīyī", "lunes (lit. «semana uno»)"]]},
+{"t": "wrong", "good": ["五月一号", "wǔyuè yī hào", "el primero de mayo"], "bad": ["五月第一号", "el día del mes ya es un número de orden: no lleva 第"]},
+{"t": "warn", "x": "Con 第 y clasificador se habla de otra cosa: del primero de una serie. 一月 es enero; 一个月, un mes; 第一个月, el primer mes de algo.", "items": [["第一个月", "dì-yī ge yuè", "el primer mes"], ["一个月", "yí ge yuè", "un mes"], ["第一个星期", "dì-yī ge xīngqī", "la primera semana"]]}
+]},
+{"id": "5", "h": "Diálogo", "b": [
+{"t": "note", "x": "Una conversación con lo visto en esta lección. Escúchala entera y luego frase a frase."},
+{"t": "dialog", "lines": [["A", "你有几个孩子？", "Nǐ yǒu jǐ ge háizi?", "¿Cuántos hijos tienes?"], ["B", "三个。第一个在北京上大学。", "Sān ge. Dì-yī ge zài Běijīng shàng dàxué.", "Tres. El primero va a la universidad en Pekín."], ["A", "第二个呢？", "Dì-èr ge ne?", "¿Y el segundo?"], ["B", "第二个是中学生，第三个上小学。", "Dì-èr ge shì zhōngxuéshēng, dì-sān ge shàng xiǎoxué.", "El segundo es alumno de secundaria y el tercero va a primaria."], ["A", "他的学校在哪儿？", "Tā de xuéxiào zài nǎr?", "¿Dónde está su escuela?"], ["B", "在我们家后边。他每天八点上学。", "Zài wǒmen jiā hòubian. Tā měitiān bā diǎn shàngxué.", "Detrás de nuestra casa. Va al colegio cada día a las ocho."], ["A", "今天五月一号，他也上学吗？", "Jīntiān wǔyuè yī hào, tā yě shàngxué ma?", "Hoy es 1 de mayo: ¿también va al colegio?"], ["B", "今天不上学，学校没有课。", "Jīntiān bú shàngxué, xuéxiào méiyǒu kè.", "Hoy no va: en la escuela no hay clase."]]}
+]}
+],
+"practice": [
+{"k": "build", "from": "Mi hermano menor va al instituto.", "to": "我弟弟上中学。", "reading": "Wǒ dìdi shàng zhōngxué.", "tiles": [["我", "wǒ"], ["弟弟", "dìdi"], ["上", "shàng"], ["中学", "zhōngxué"]], "extra": [["学", "xué"]]},
+{"k": "build", "from": "Mi hermana mayor va a la universidad en Pekín.", "to": "我姐姐在北京上大学。", "reading": "Wǒ jiějie zài Běijīng shàng dàxué.", "tiles": [["我", "wǒ"], ["姐姐", "jiějie"], ["在", "zài"], ["北京", "Běijīng"], ["上", "shàng"], ["大学", "dàxué"]], "extra": [["上学", "shàngxué"]]},
+{"k": "build", "from": "¿Tu hijo ya va al colegio?", "to": "你的孩子上学了吗？", "reading": "Nǐ de háizi shàngxué le ma?", "tiles": [["你", "nǐ"], ["的", "de"], ["孩子", "háizi"], ["上学", "shàngxué"], ["了", "le"], ["吗", "ma"]], "extra": [["学校", "xuéxiào"]]},
+{"k": "build", "from": "El primero es estudiante universitario.", "to": "第一个是大学生。", "reading": "Dì-yī ge shì dàxuéshēng.", "tiles": [["第", "dì"], ["一", "yī"], ["个", "ge"], ["是", "shì"], ["大学生", "dàxuéshēng"]], "extra": [["大学", "dàxué"]]},
+{"k": "build", "from": "El primer día aprendemos pinyin.", "to": "第一天我们学拼音。", "reading": "Dì-yī tiān wǒmen xué pīnyīn.", "tiles": [["第", "dì"], ["一", "yī"], ["天", "tiān"], ["我们", "wǒmen"], ["学", "xué"], ["拼音", "pīnyīn"]], "extra": [["个", "ge"]], "alt": ["我们第一天学拼音"]},
+{"k": "build", "from": "Hoy es 1 de mayo.", "to": "今天五月一号。", "reading": "Jīntiān wǔyuè yī hào.", "tiles": [["今天", "jīntiān"], ["五月", "wǔyuè"], ["一", "yī"], ["号", "hào"]], "extra": [["第", "dì"]]},
+{"k": "pick", "q": "她女儿是小学生。 Su hija…", "opts": ["va a la escuela primaria", "es una estudiante pequeña", "estudia poco"], "why": "小学生 es 小学 + 生: alumna de primaria, tenga el tamaño que tenga."},
+{"k": "pick", "q": "Un profesor sale de casa hacia su escuela. Él…", "opts": [["去学校", "qù xuéxiào"], ["上学", "shàngxué"], ["上小学", "shàng xiǎoxué"]], "why": "上学 es ir como alumno. El trayecto de cualquiera es 去学校."},
+{"k": "pick", "q": "«La segunda pregunta»", "opts": [["第二个问题", "dì-èr ge wèntí"], ["第两个问题", "dì-liǎng ge wèntí"], ["第二问题", "dì-èr wèntí"]], "why": "Al ordenar el 2 es 二, y el clasificador sigue haciendo falta."},
+{"k": "pick", "q": "«El primer mes» de un curso", "opts": [["第一个月", "dì-yī ge yuè"], ["一月", "yīyuè"], ["一个月", "yí ge yuè"]], "why": "一月 es enero y 一个月, un mes. El primero de una serie lleva 第 y el clasificador."},
+{"k": "pick", "q": "第一个 se pronuncia…", "say": "第一个", "opts": ["dì-yī ge", "dì-yí ge", "dì-yì ge"], "why": "Al ordenar, 一 no cambia de tono: dì-yī, aunque detrás venga 个."},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "我们大学很小。", "opts": ["Nuestra universidad es muy pequeña.", "Nuestra escuela primaria es muy grande.", "Nuestra universidad es muy grande.", "Somos alumnos de primaria."], "why": "大学 es una palabra hecha, la universidad. El tamaño lo dice 很小."},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "第二个呢？", "opts": ["¿Y el segundo?", "¿Y el primero?", "¿Y los otros dos?", "¿Y el segundo año?"], "why": "第二个 es «el segundo». «Dos» a secas sería 两个."},
+{"k": "pick", "q": "¿Qué significa?", "say": "中学生", "opts": ["alumno/a de secundaria", "alumno/a de primaria", "estudiante universitario/a", "escuela secundaria, instituto"]}
+]
+}

@@ -1,0 +1,59 @@
+{
+"id": "comida-china", "key": ["饺子", "jiǎozi", "empanadilla china"], "title": "La comida china y el té: 包子, 饺子, 面条儿, 饭店 y 还",
+"sum": "Las tres comidas del día, tres platos de todos los días, el restaurante y el té, y cómo añadir «y además» con 还.",
+"audio": true,
+"secs": [
+{"id": "1", "h": "Las tres comidas: 早饭, 午饭 y 晚饭", "b": [
+{"t": "note", "x": "Ya dices 吃早饭, 吃午饭 y 吃晚饭. Sin 吃 quedan los nombres de las tres comidas del día: 饭, «comida», detrás de **早** (temprano), de **午** (el mediodía de 中午) y de **晚** (tarde)."},
+{"t": "vocab", "items": [["早饭", "zǎofàn", "desayuno"], ["午饭", "wǔfàn", "comida del mediodía, almuerzo"], ["晚饭", "wǎnfàn", "cena"]]},
+{"t": "note", "x": "Para decir qué tomas en cada una, la comida del día va **delante del verbo**, como la hora: «yo, de desayuno, como…»."},
+{"t": "ex", "items": [["你早饭吃什么？", "Nǐ zǎofàn chī shénme?", "¿Qué desayunas? (lit. «¿tú de desayuno comes qué?»)"], ["我早饭吃面包和鸡蛋。", "Wǒ zǎofàn chī miànbāo hé jīdàn.", "Desayuno pan y huevos. (lit. «yo de desayuno como pan y huevo»)"], ["我们几点吃午饭？", "Wǒmen jǐ diǎn chī wǔfàn?", "¿A qué hora comemos a mediodía?"], ["爸爸在做晚饭。", "Bàba zài zuò wǎnfàn.", "Papá está haciendo la cena."], ["今天的晚饭很好吃。", "Jīntiān de wǎnfàn hěn hǎochī.", "La cena de hoy está muy rica."]]},
+{"t": "wrong", "good": ["你早饭吃什么？", "Nǐ zǎofàn chī shénme?", "¿Qué desayunas?"], "bad": ["你吃早饭什么？", "lo que comes va justo detrás de 吃; 早饭 pasa delante del verbo"]},
+{"t": "note", "x": "En China se come pronto: a mediodía hacia las doce, y la cena hacia las seis o las siete. Y comer importa tanto que «¿has comido?» es un saludo entre conocidos: no es una invitación, se contesta que sí y se sigue hablando."},
+{"t": "ex", "items": [["你吃饭了吗？", "Nǐ chīfàn le ma?", "¿Has comido ya?"], ["吃了，你呢？", "Chī le, nǐ ne?", "Sí, ¿y tú?"]]}
+]},
+{"id": "2", "h": "Tres platos de cada día: 包子, 饺子 y 面条儿", "b": [
+{"t": "note", "x": "Tres comidas de harina de trigo, que en el norte de China pesa más que el arroz. El **包子** es un panecillo relleno de carne o de verdura, hecho al vapor y muy de desayuno. Las **饺子** son empanadillas de masa fina, casi siempre hervidas: el plato de las fiestas, que la familia prepara junta. Los fideos ya los conoces."},
+{"t": "vocab", "items": [["包子", "bāozi", "panecillo relleno al vapor"], ["饺子", "jiǎozi", "empanadilla china"], ["面条儿", "miàntiáor", "fideos"]]},
+{"t": "warn", "x": "**面条儿** es la palabra 面条 que ya conoces, con el 儿 final del habla del norte, como 一点 y 一点儿. Ese 儿 no añade una sílaba: se pega a la anterior como una r, **miàntiáor**. Las dos formas son correctas y significan lo mismo."},
+{"t": "note", "x": "Se cuentan como ya sabes: las piezas con 个, y lo que llega en un recipiente, con el recipiente. Delante puede ir el relleno: 肉包子."},
+{"t": "ex", "items": [["两个包子", "liǎng ge bāozi", "dos panecillos rellenos"], ["一个肉包子", "yí ge ròu bāozi", "un panecillo relleno de carne"], ["一盘饺子", "yì pán jiǎozi", "un plato de empanadillas"], ["一碗面条儿", "yì wǎn miàntiáor", "un cuenco de fideos"], ["我早饭吃包子。", "Wǒ zǎofàn chī bāozi.", "Desayuno panecillos rellenos."], ["饺子里有肉和蔬菜。", "Jiǎozi li yǒu ròu hé shūcài.", "Dentro de las empanadillas hay carne y verdura."], ["你会做饺子吗？", "Nǐ huì zuò jiǎozi ma?", "¿Sabes hacer empanadillas?"], ["北京人爱吃面条儿。", "Běijīng rén ài chī miàntiáor.", "A los pekineses les encanta comer fideos."]]},
+{"t": "wrong", "good": ["一碗面条儿", "yì wǎn miàntiáor", "un cuenco de fideos"], "bad": ["一个面条儿", "los fideos no se cuentan con 个: van por cuencos"]}
+]},
+{"id": "3", "h": "En el restaurante: 饭店, 菜 y 茶", "b": [
+{"t": "note", "x": "Ya conoces 饭馆. **饭店 fàndiàn**, «tienda de comida», es otro nombre del restaurante, a menudo de uno grande, y en el nombre de muchos hoteles significa «hotel». Los dos se cuentan con 家. Lo que allí se pide y se cocina es **菜 cài**, «plato», la sílaba que has visto en 蔬菜: sola es también «verdura», y 中国菜 es la comida china."},
+{"t": "vocab", "items": [["饭店", "fàndiàn", "restaurante; hotel (lit. «tienda de comida»)"], ["菜", "cài", "plato (de comida), cocina; verdura"]]},
+{"t": "note", "x": "Mira cómo se usan:"},
+{"t": "ex", "items": [["这家饭店的菜很好吃。", "Zhè jiā fàndiàn de cài hěn hǎochī.", "La comida de este restaurante está muy rica."], ["我们去饭店吃晚饭吧。", "Wǒmen qù fàndiàn chī wǎnfàn ba.", "Venga, vamos a cenar a un restaurante."], ["我很喜欢吃中国菜。", "Wǒ hěn xǐhuan chī Zhōngguó cài.", "Me gusta mucho la comida china."], ["学校后边有一家小饭馆。", "Xuéxiào hòubian yǒu yì jiā xiǎo fànguǎn.", "Detrás de la escuela hay un restaurante pequeño."], ["这家饭店有三百个房间。", "Zhè jiā fàndiàn yǒu sānbǎi ge fángjiān.", "Este hotel tiene trescientas habitaciones."]]},
+{"t": "note", "x": "Con la comida, lo normal es el **té**: se toma caliente, sin azúcar ni leche, y en muchos restaurantes llega a la mesa sin pedirlo. También es muy corriente beber agua caliente."},
+{"t": "ex", "items": [["中国人爱喝茶。", "Zhōngguó rén ài hē chá.", "A los chinos les encanta beber té."], ["我要一杯热茶。", "Wǒ yào yì bēi rè chá.", "Quiero una taza de té caliente."], ["这儿的茶很好喝。", "Zhèr de chá hěn hǎohē.", "El té de aquí está muy rico."], ["很多中国人喜欢喝热水。", "Hěn duō Zhōngguó rén xǐhuan hē rè shuǐ.", "A muchos chinos les gusta beber agua caliente."]]}
+]},
+{"id": "4", "h": "Y además: …，还…", "b": [
+{"t": "note", "x": "Ya conoces **还 hái**, «además». Con ella sumas una segunda cosa a lo que acabas de decir del mismo sujeto: primera frase, coma y **还 + verbo**, sin repetir el sujeto. Es el «y también» o el «y además» del español."},
+{"t": "ex", "items": [["我要一碗面条儿，还要一杯茶。", "Wǒ yào yì wǎn miàntiáor, hái yào yì bēi chá.", "Quiero un cuenco de fideos y también una taza de té. (lit. «quiero un cuenco de fideos, además quiero una taza de té»)"], ["她会做饺子，还会做包子。", "Tā huì zuò jiǎozi, hái huì zuò bāozi.", "Ella sabe hacer empanadillas y también panecillos rellenos."], ["我想吃饺子，还想喝啤酒。", "Wǒ xiǎng chī jiǎozi, hái xiǎng hē píjiǔ.", "Me apetece comer empanadillas y además beber cerveza."], ["他早饭吃了两个包子，还喝了一杯牛奶。", "Tā zǎofàn chī le liǎng ge bāozi, hái hē le yì bēi niúnǎi.", "De desayuno se ha comido dos panecillos rellenos y además se ha bebido un vaso de leche."], ["这家饭店的菜很好吃，还很便宜。", "Zhè jiā fàndiàn de cài hěn hǎochī, hái hěn piányi.", "La comida de este restaurante está muy rica y además es muy barata."]]},
+{"t": "note", "x": "还 es un adverbio: va **delante del verbo** de la segunda frase, o delante de 想, 要 o 会 si los hay. Ese verbo no se puede quitar, aunque sea el mismo de antes."},
+{"t": "wrong", "good": ["我要饺子，还要包子。", "Wǒ yào jiǎozi, hái yào bāozi.", "Quiero empanadillas y también panecillos rellenos."], "bad": ["我要饺子，还包子。", "detrás de 还 falta el verbo: 还 no va delante de un nombre"]},
+{"t": "warn", "x": "No lo confundas con 和 ni con 也. **和** une nombres, no frases. **也** dice que algo es igual o parecido a lo anterior, y es la única que vale cuando cambia el sujeto. **还** suma algo más al mismo sujeto.", "items": [["我吃饺子和包子。", "Wǒ chī jiǎozi hé bāozi.", "Como empanadillas y panecillos rellenos."], ["我吃饺子，他也吃饺子。", "Wǒ chī jiǎozi, tā yě chī jiǎozi.", "Yo como empanadillas y él también."], ["我吃饺子，还喝茶。", "Wǒ chī jiǎozi, hái hē chá.", "Como empanadillas y además bebo té."]]}
+]},
+{"id": "5", "h": "Diálogo", "b": [
+{"t": "note", "x": "Una conversación con lo visto en esta lección. Escúchala entera y luego frase a frase."},
+{"t": "dialog", "lines": [["A", "我们在这家饭店吃晚饭吧。", "Wǒmen zài zhè jiā fàndiàn chī wǎnfàn ba.", "Venga, cenamos en este restaurante."], ["B", "好。这儿的菜很好吃，还很便宜。", "Hǎo. Zhèr de cài hěn hǎochī, hái hěn piányi.", "Vale. Aquí la comida está muy rica y además es muy barata."], ["A", "你想吃什么？", "Nǐ xiǎng chī shénme?", "¿Qué quieres comer?"], ["B", "我想吃饺子，还想吃面条儿。你呢？", "Wǒ xiǎng chī jiǎozi, hái xiǎng chī miàntiáor. Nǐ ne?", "Quiero comer empanadillas y también fideos. ¿Y tú?"], ["A", "我要两个肉包子。我们喝什么？", "Wǒ yào liǎng ge ròu bāozi. Wǒmen hē shénme?", "Yo quiero dos panecillos rellenos de carne. ¿Qué bebemos?"], ["B", "喝茶吧。这儿的茶也很好喝。", "Hē chá ba. Zhèr de chá yě hěn hǎohē.", "Venga, bebemos té. El té de aquí también está muy rico."], ["A", "好，我们要一盘饺子、一碗面条儿和两个肉包子，还要两杯茶。", "Hǎo, wǒmen yào yì pán jiǎozi, yì wǎn miàntiáor hé liǎng ge ròu bāozi, hái yào liǎng bēi chá.", "Vale, queremos un plato de empanadillas, un cuenco de fideos y dos panecillos rellenos de carne, y además dos tazas de té."]]}
+]}
+],
+"practice": [
+{"k": "build", "from": "¿Qué desayunas?", "to": "你早饭吃什么？", "reading": "Nǐ zǎofàn chī shénme?", "tiles": [["你", "nǐ"], ["早饭", "zǎofàn"], ["吃", "chī"], ["什么", "shénme"]], "extra": [["吗", "ma"]]},
+{"k": "build", "from": "¿A qué hora comemos a mediodía?", "to": "我们几点吃午饭？", "reading": "Wǒmen jǐ diǎn chī wǔfàn?", "tiles": [["我们", "wǒmen"], ["几点", "jǐ diǎn"], ["吃", "chī"], ["午饭", "wǔfàn"]], "extra": [["晚饭", "wǎnfàn"]]},
+{"k": "build", "from": "De desayuno se ha comido dos panecillos rellenos.", "to": "他早饭吃了两个包子。", "reading": "Tā zǎofàn chī le liǎng ge bāozi.", "tiles": [["他", "tā"], ["早饭", "zǎofàn"], ["吃", "chī"], ["了", "le"], ["两", "liǎng"], ["个", "ge"], ["包子", "bāozi"]], "extra": [["二", "èr"]]},
+{"k": "build", "from": "Quiero además un cuenco de fideos.", "to": "我还要一碗面条儿。", "reading": "Wǒ hái yào yì wǎn miàntiáor.", "tiles": [["我", "wǒ"], ["还", "hái"], ["要", "yào"], ["一", "yī"], ["碗", "wǎn"], ["面条儿", "miàntiáor"]], "extra": [["个", "ge"]]},
+{"k": "build", "from": "La comida de este restaurante está muy rica.", "to": "这家饭店的菜很好吃。", "reading": "Zhè jiā fàndiàn de cài hěn hǎochī.", "tiles": [["这", "zhè"], ["家", "jiā"], ["饭店", "fàndiàn"], ["的", "de"], ["菜", "cài"], ["很", "hěn"], ["好吃", "hǎochī"]], "extra": [["是", "shì"]]},
+{"k": "build", "from": "Las empanadillas de aquí están riquísimas.", "to": "这儿的饺子非常好吃。", "reading": "Zhèr de jiǎozi fēicháng hǎochī.", "tiles": [["这儿", "zhèr"], ["的", "de"], ["饺子", "jiǎozi"], ["非常", "fēicháng"], ["好吃", "hǎochī"]], "extra": [["好喝", "hǎohē"]]},
+{"k": "pick", "q": "«Como empanadillas y además bebo té»", "opts": [["我吃饺子，还喝茶。", "Wǒ chī jiǎozi, hái hē chá."], ["我吃饺子和喝茶。", "Wǒ chī jiǎozi hé hē chá."], ["我吃饺子，还茶。", "Wǒ chī jiǎozi, hái chá."]], "why": "和 une nombres, no frases; y detrás de 还 tiene que ir un verbo."},
+{"k": "pick", "q": "我吃面条儿，他__吃面条儿。 «Yo como fideos y él también»", "opts": [["也", "yě"], ["还", "hái"], ["和", "hé"]], "why": "Cambia el sujeto y se repite la acción: 也. 还 suma otra cosa al mismo sujeto."},
+{"k": "pick", "q": "¿Cuál de estos sitios puede ser también un hotel?", "opts": [["饭店", "fàndiàn"], ["饭馆", "fànguǎn"], ["书店", "shūdiàn"]], "why": "饭店 es un restaurante y, en muchos nombres, un hotel; 饭馆 es solo un restaurante."},
+{"k": "pick", "q": "一盘 se pronuncia…", "say": "一盘", "opts": ["yì pán", "yī pán", "yí pán"], "why": "一 delante de un 2.º tono se dice yì."},
+{"k": "pick", "q": "面条儿 se pronuncia…", "say": "面条儿", "opts": ["miàntiáor", "miàntiáo ér", "miàntiár"], "why": "El 儿 final no es una sílaba aparte: se pega a tiáo como una r."},
+{"k": "pick", "q": "¿Qué comida oyes?", "say": "包子", "opts": ["panecillo relleno al vapor", "empanadilla china", "fideos", "pan"]},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "我要一碗面条儿，还要一杯茶。", "opts": ["Quiero un cuenco de fideos y también una taza de té.", "Quiero un cuenco de arroz y también una taza de té.", "Quiero un plato de empanadillas y también una taza de té.", "Quiero un cuenco de fideos y también una botella de cerveza."]},
+{"k": "pick", "q": "¿Qué significa?", "say": "晚饭", "opts": ["cena", "desayuno", "comida del mediodía, almuerzo", "arroz cocido"]}
+]
+}

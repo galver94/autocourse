@@ -1,0 +1,68 @@
+{
+"id": "por-favor", "key": ["请", "qǐng", "por favor"], "title": "Pedir con educación: 请, 请问, 一下, 吧 y 给",
+"sum": "Mandar y pedir con educación, dar y preguntar algo a alguien, quitarle peso a una petición con 一下 y proponer con 吧.",
+"audio": true,
+"secs": [
+{"id": "1", "h": "Mandar y pedir: 请 qǐng", "b": [
+{"t": "note", "x": "Para mandar no hay una forma especial: se dice **el verbo tal cual**, solo o con 你 delante. Dicho así suena a orden. Con **请 qǐng** delante pasa a ser una petición educada: es el «por favor» del chino, pero **abre** la frase en vez de cerrarla, porque en origen es un verbo, «rogar»."},
+{"t": "vocab", "items": [["请", "qǐng", "por favor (delante del verbo)"], ["坐", "zuò", "sentarse"]]},
+{"t": "note", "x": "Compara la orden con la petición. Sin 你 ni 您, 请坐 vale igual para «siéntate» que para «siéntese». Si nombras a quien se lo pides, va delante de 请 o justo detrás. Y cuidado al oído: 坐 suena igual que 做 zuò, «hacer»."},
+{"t": "ex", "items": [["来！", "Lái!", "¡Ven!"], ["你坐这儿。", "Nǐ zuò zhèr.", "Siéntate aquí."], ["请坐。", "Qǐng zuò.", "Siéntese, por favor. (lit. «por favor sentarse»)"], ["请喝茶。", "Qǐng hē chá.", "Tome té, por favor."], ["请说中文。", "Qǐng shuō Zhōngwén.", "Hable en chino, por favor."], ["大家请坐。", "Dàjiā qǐng zuò.", "Siéntense todos, por favor."], ["请你明天来。", "Qǐng nǐ míngtiān lái.", "Ven mañana, por favor."]]},
+{"t": "wrong", "good": ["请坐。", "Qǐng zuò.", "Siéntese, por favor."], "bad": ["坐请。", "请 va delante del verbo, no al final como «por favor»"]},
+{"t": "warn", "x": "请 marca respeto y cierta distancia: se dice a invitados, clientes y desconocidos, y se lee en los carteles. Entre amigos y en casa se oye poco; allí una petición se suaviza con 一下 y con 吧, que verás más abajo."}
+]},
+{"id": "2", "h": "Dar y preguntar: 给 gěi y 问 wèn", "b": [
+{"t": "note", "x": "**给 gěi** es «dar» y **问 wèn**, «preguntar». Los dos pueden llevar detrás dos cosas seguidas: **primero a quién y luego qué**, sin ninguna preposición. Y con 请 delante, 问 da **请问**, la fórmula para preguntar con educación."},
+{"t": "vocab", "items": [["给", "gěi", "dar"], ["问", "wèn", "preguntar"], ["请问", "qǐngwèn", "perdone, una pregunta (lit. «por favor, pregunto»)"]]},
+{"t": "note", "x": "El orden es **sujeto + 给 + persona + cosa**. Al entregar algo se dice 给你, «te doy», como nuestro «toma»:"},
+{"t": "ex", "items": [["他给我一本书。", "Tā gěi wǒ yì běn shū.", "Él me da un libro. (lit. «él dar yo un libro»)"], ["我给你我的电话。", "Wǒ gěi nǐ wǒ de diànhuà.", "Te doy mi teléfono."], ["请给我一杯水。", "Qǐng gěi wǒ yì bēi shuǐ.", "Deme un vaso de agua, por favor."], ["你可以给我你的手机号吗？", "Nǐ kěyǐ gěi wǒ nǐ de shǒujī hào ma?", "¿Puedes darme tu número de móvil?"], ["给你！", "Gěi nǐ!", "¡Toma! (lit. «dar tú»)"]]},
+{"t": "wrong", "good": ["他给我一本书。", "Tā gěi wǒ yì běn shū.", "Él me da un libro."], "bad": ["他给一本书我。", "primero a quién y luego qué"]},
+{"t": "note", "x": "Con 问 es igual: primero a quién preguntas y luego qué. Lo que preguntas puede ser una frase entera, que se deja tal cual:"},
+{"t": "ex", "items": [["我问老师。", "Wǒ wèn lǎoshī.", "Le pregunto al profesor."], ["他问我你的名字。", "Tā wèn wǒ nǐ de míngzi.", "Él me pregunta tu nombre. (lit. «él preguntar yo tu nombre»)"], ["她问我厕所在哪儿。", "Tā wèn wǒ cèsuǒ zài nǎr.", "Ella me pregunta dónde está el baño."]]},
+{"t": "note", "x": "**请问** se dice antes de preguntar algo a un desconocido, como «perdone» o «disculpe». Va delante, con una coma, y la pregunta sigue sin cambios:"},
+{"t": "ex", "items": [["请问，厕所在哪儿？", "Qǐngwèn, cèsuǒ zài nǎr?", "Perdone, ¿dónde está el baño?"], ["请问，您是王先生吗？", "Qǐngwèn, nín shì Wáng xiānsheng ma?", "Perdone, ¿es usted el señor Wang?"], ["请问，现在几点？", "Qǐngwèn, xiànzài jǐ diǎn?", "Perdone, ¿qué hora es ahora?"]]},
+{"t": "warn", "x": "Para abrir una pregunta no sirve 对不起: eso es pedir perdón por algo que has hecho. El «perdone, ¿…?» del español es 请问."}
+]},
+{"id": "3", "h": "Solo un momento: verbo + 一下 yíxià", "b": [
+{"t": "note", "x": "**一下 yíxià** detrás de un verbo dice que la acción es corta, «un momento», y sobre todo le quita peso: una petición con 一下 suena menos a orden, y lo que anuncias que vas a hacer parece poca cosa. 下 es 4.º tono, así que 一 se dice **yí**. Con él llega un verbo que lo lleva a menudo: **找 zhǎo**, «buscar»."},
+{"t": "vocab", "items": [["一下", "yíxià", "un momento (detrás del verbo)"], ["找", "zhǎo", "buscar"]]},
+{"t": "note", "x": "一下 va **justo detrás del verbo**, y solo con acciones: no con 是, 有 o 喜欢. Si hay algo más (adónde vas, qué buscas), se pone después de 一下:"},
+{"t": "ex", "items": [["你来一下。", "Nǐ lái yíxià.", "Ven un momento."], ["请坐一下。", "Qǐng zuò yíxià.", "Siéntese un momento, por favor."], ["我问一下。", "Wǒ wèn yíxià.", "Voy a preguntar un momento."], ["我去一下厕所。", "Wǒ qù yíxià cèsuǒ.", "Voy un momento al baño."], ["我找一下我的手机。", "Wǒ zhǎo yíxià wǒ de shǒujī.", "Busco un momento mi móvil."]]},
+{"t": "wrong", "good": ["我问一下。", "Wǒ wèn yíxià.", "Voy a preguntar un momento."], "bad": ["我一下问。", "一下 va detrás del verbo, no delante"]},
+{"t": "note", "x": "Si detrás del verbo hay un pronombre (我, 你, 他…), 一下 suele ir después de él:"},
+{"t": "ex", "items": [["你问他一下。", "Nǐ wèn tā yíxià.", "Pregúntale un momento."]]},
+{"t": "note", "x": "**找** lleva detrás lo que buscas. Con una persona es también preguntar por ella, en una puerta o al teléfono:"},
+{"t": "ex", "items": [["你找什么？", "Nǐ zhǎo shénme?", "¿Qué buscas?"], ["我找厕所。", "Wǒ zhǎo cèsuǒ.", "Busco el baño."], ["你找谁？", "Nǐ zhǎo shéi?", "¿A quién buscas?"], ["我找王老师。", "Wǒ zhǎo Wáng lǎoshī.", "Busco al profesor Wang."]]}
+]},
+{"id": "4", "h": "Proponer: 吧 ba", "b": [
+{"t": "note", "x": "**吧 ba**, sin tono y **al final de la frase**, convierte una orden en una propuesta, un consejo o una invitación: dejas la última palabra al otro. El español lo hace con el tono de voz o con un «venga», «anda» o «mejor». Con 我们 delante propone hacer algo juntos."},
+{"t": "vocab", "items": [["吧", "ba", "partícula final: propone o suaviza"]]},
+{"t": "note", "x": "La frase no cambia; 吧 solo se añade al final:"},
+{"t": "ex", "items": [["我们回家吧。", "Wǒmen huí jiā ba.", "Vámonos a casa."], ["我们吃饭吧。", "Wǒmen chīfàn ba.", "Venga, vamos a comer."], ["你坐吧。", "Nǐ zuò ba.", "Siéntate, anda."], ["你问老师吧。", "Nǐ wèn lǎoshī ba.", "Mejor pregúntale al profesor."], ["你明天去吧。", "Nǐ míngtiān qù ba.", "Mejor ve mañana."]]},
+{"t": "wrong", "good": ["我们回家吧。", "Wǒmen huí jiā ba.", "Vámonos a casa."], "bad": ["我们吧回家。", "吧 va al final de la frase"]},
+{"t": "note", "x": "A una propuesta se contesta con 好, «vale». **好吧** es un «bueno, vale»: aceptas, quizá sin muchas ganas."},
+{"t": "ex", "items": [["我们明天去公园吧。", "Wǒmen míngtiān qù gōngyuán ba.", "Venga, vamos mañana al parque."], ["好！", "Hǎo!", "¡Vale!"], ["好吧。", "Hǎo ba.", "Bueno, vale."]]},
+{"t": "warn", "x": "No confundas 吧 con 吗: con 吗 preguntas y esperas un sí o un no; con 吧 invitas o propones, y esperas que el otro acepte.", "items": [["你喝茶吗？", "Nǐ hē chá ma?", "¿Bebes té?"], ["你喝茶吧。", "Nǐ hē chá ba.", "Toma té, anda."]]}
+]},
+{"id": "5", "h": "Diálogo", "b": [
+{"t": "note", "x": "Una conversación con lo visto en esta lección. Escúchala entera y luego frase a frase."},
+{"t": "dialog", "lines": [["A", "请问，王先生在吗？", "Qǐngwèn, Wáng xiānsheng zài ma?", "Perdone, ¿está el señor Wang?"], ["B", "他现在不在。您请坐，我问一下。", "Tā xiànzài bú zài. Nín qǐng zuò, wǒ wèn yíxià.", "Ahora no está. Siéntese, por favor; voy a preguntar un momento."], ["A", "好，谢谢。", "Hǎo, xièxie.", "Vale, gracias."], ["B", "王先生下午三点来。您下午来吧。", "Wáng xiānsheng xiàwǔ sān diǎn lái. Nín xiàwǔ lái ba.", "El señor Wang viene a las tres de la tarde. Mejor venga usted por la tarde."], ["A", "好吧。您可以给我他的电话吗？", "Hǎo ba. Nín kěyǐ gěi wǒ tā de diànhuà ma?", "Bueno, vale. ¿Puede darme su teléfono (de él)?"], ["B", "可以，我找一下。给您。", "Kěyǐ, wǒ zhǎo yíxià. Gěi nín.", "Sí, lo busco un momento. Tome."], ["A", "谢谢！再见！", "Xièxie! Zàijiàn!", "¡Gracias! ¡Adiós!"], ["B", "不客气，再见！", "Bú kèqi, zàijiàn!", "De nada, ¡adiós!"]]}
+]}
+],
+"practice": [
+{"k": "build", "from": "Ven mañana, por favor.", "to": "请你明天来。", "reading": "Qǐng nǐ míngtiān lái.", "tiles": [["请", "qǐng"], ["你", "nǐ"], ["明天", "míngtiān"], ["来", "lái"]], "extra": [["吗", "ma"]], "alt": ["明天请你来"]},
+{"k": "build", "from": "Deme un vaso de agua, por favor.", "to": "请给我一杯水。", "reading": "Qǐng gěi wǒ yì bēi shuǐ.", "tiles": [["请", "qǐng"], ["给", "gěi"], ["我", "wǒ"], ["一", "yī"], ["杯", "bēi"], ["水", "shuǐ"]], "extra": [["个", "ge"]]},
+{"k": "build", "from": "Él me pregunta tu nombre.", "to": "他问我你的名字。", "reading": "Tā wèn wǒ nǐ de míngzi.", "tiles": [["他", "tā"], ["问", "wèn"], ["我", "wǒ"], ["你", "nǐ"], ["的", "de"], ["名字", "míngzi"]], "extra": [["给", "gěi"]]},
+{"k": "build", "from": "Voy un momento al baño.", "to": "我去一下厕所。", "reading": "Wǒ qù yíxià cèsuǒ.", "tiles": [["我", "wǒ"], ["去", "qù"], ["一下", "yíxià"], ["厕所", "cèsuǒ"]], "extra": [["在", "zài"]]},
+{"k": "build", "from": "Vámonos a casa.", "to": "我们回家吧。", "reading": "Wǒmen huí jiā ba.", "tiles": [["我们", "wǒmen"], ["回", "huí"], ["家", "jiā"], ["吧", "ba"]], "extra": [["吗", "ma"]]},
+{"k": "build", "from": "Busco al profesor Wang.", "to": "我找王老师。", "reading": "Wǒ zhǎo Wáng lǎoshī.", "tiles": [["我", "wǒ"], ["找", "zhǎo"], ["王", "Wáng"], ["老师", "lǎoshī"]], "extra": [["问", "wèn"]]},
+{"k": "pick", "q": "Paras a alguien por la calle para preguntarle dónde está el banco. Empiezas con…", "opts": [["请问", "qǐngwèn"], ["对不起", "duìbuqǐ"], ["不客气", "bú kèqi"]], "why": "请问 abre una pregunta a un desconocido. 对不起 pide perdón por algo que has hecho."},
+{"k": "pick", "q": "«Él me da un libro»", "opts": [["他给我一本书。", "Tā gěi wǒ yì běn shū."], ["他给一本书我。", "Tā gěi yì běn shū wǒ."], ["他我给一本书。", "Tā wǒ gěi yì běn shū."]], "why": "给 + a quién + qué, y los dos detrás del verbo."},
+{"k": "pick", "q": "Le propones a un amigo ir al parque:", "opts": [["我们去公园吧。", "Wǒmen qù gōngyuán ba."], ["我们去公园吗？", "Wǒmen qù gōngyuán ma?"], ["我们吧去公园。", "Wǒmen ba qù gōngyuán."]], "why": "吧 al final propone hacerlo. Con 吗 solo preguntas si es eso lo que vais a hacer."},
+{"k": "pick", "q": "«Voy a preguntar un momento»", "opts": [["我问一下。", "Wǒ wèn yíxià."], ["我一下问。", "Wǒ yíxià wèn."], ["一下我问。", "Yíxià wǒ wèn."]], "why": "一下 va justo detrás del verbo."},
+{"k": "pick", "q": "一下 se pronuncia…", "say": "一下", "opts": ["yíxià", "yīxià", "yìxià"], "why": "下 es 4.º tono, así que 一 se dice yí."},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "请给我一杯水。", "opts": ["Deme un vaso de agua, por favor.", "Te doy mi teléfono.", "Quiero un vaso de agua.", "Tome té, por favor."]},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "你找谁？", "opts": ["¿A quién buscas?", "¿Qué buscas?", "¿Quién eres?", "¿A quién le preguntas?"]},
+{"k": "pick", "q": "¿Qué frase oyes?", "say": "你坐吧。", "opts": ["Siéntate, anda.", "Siéntese, por favor.", "Siéntate aquí.", "Ven un momento."], "why": "吧 al final: una invitación. «Por favor» sería 请坐."}
+]
+}
