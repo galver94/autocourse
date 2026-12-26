@@ -96,6 +96,20 @@ Checked on 2026-12-19: `node tools/check.mjs` ends with `all good`; the course
 home, a unit, a lesson and a round were opened at 393 px, and the front page at
 393 and 360 px, none wider than the screen.
 
+### Levels (26 December 2026)
+
+The owner could only see a course as its trail of units and asked to walk it by level. A course now may say its
+levels in `course.json` `"tree"`: the Mandarin course is A1, then HSK 1, then its units; the Spanish course is A1,
+then its units; the financial markets course has none and is drawn as before. Every page of a course with levels
+opens with one line of links (course, level, group, unit, lesson), and a levels page lists each level with its
+lessons done.
+
+Checked on 2026-12-26 in a browser 393 px wide: in the Mandarin course a round was started and left, then the line
+of links was followed from a lesson to its unit, to the map of HSK 1, to the levels page and back through its card;
+the menu shows the levels; no page error. The Spanish course showed its line and its levels page; the financial
+markets course showed neither and its unit page led back to the map. At 320 px no page was wider than the screen.
+`node tools/check.mjs` ends with `all good`.
+
 ## The three parts, and how the split was checked
 
 The two courses were two copies of one page, each with its own `course.js`.

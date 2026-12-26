@@ -103,6 +103,27 @@ for (const course of folders('courses')) {
       seen.add(id);
     }
   }
+  // the optional levels: a level holds groups ("sub") or units, a group holds units; every unit is in one of them, once
+  if (c.tree !== undefined) {
+    const placed = new Set(), ids = new Set();
+    if (!(Array.isArray(c.tree) && c.tree.length)) bad(file, '"tree" needs one level or more');
+    for (const level of Array.isArray(c.tree) ? c.tree : []) {
+      if (!text(level.title)) bad(file, 'every level of "tree" needs a "title"');
+      if ((level.sub === undefined) === (level.units === undefined)) bad(file, `level "${level.title}" of "tree" holds either "sub" or "units"`);
+      for (const g of level.sub || [level]) {
+        if (!ID.test(g.id || '') || !text(g.title)) bad(file, 'every level or group of "tree" that holds units needs an "id" and a "title"');
+        if (ids.has(g.id)) bad(file, `"${g.id}" is there twice in "tree"`);
+        ids.add(g.id);
+        if (!(Array.isArray(g.units) && g.units.length)) bad(file, `"${g.id}" of "tree" needs one unit or more`);
+        for (const u of g.units || []) {
+          if (!units.has(u)) bad(file, `"tree" names the unit "${u}", which the course does not have`);
+          if (placed.has(u)) bad(file, `unit "${u}" is there twice in "tree"`);
+          placed.add(u);
+        }
+      }
+    }
+    for (const u of units) if (!placed.has(u)) bad(file, `unit "${u}" is in no level of "tree"`);
+  }
   console.log(`courses/${course}: ${units.size} units, ${seen.size} lessons from knowledge/${c.knowledge}`);
 }
 

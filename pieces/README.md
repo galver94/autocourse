@@ -14,7 +14,9 @@ it.
 | --- | --- | --- |
 | Top bar | The wordmark (a link to the list of courses), the round flag of the language learnt, the account's place, and the list button that opens the menu. During a round its place is taken by the bar of the round: a cross to leave, the progress and the Slow button | the markup at the top, `FLAGS`, ids `nav`, `acct`, `quit`, `rprog` |
 | Menu | Drops from the top bar over the whole width, the rest of the page dimmed: lessons (the map), general review, courses (the front page), and leave when signed in. Closes on a choice, outside it and on Escape | `menu`, id `menu`, styles `.mlist`, `.mback` |
-| Course home (the map) | One panel: the course's title and the lessons done, then the units as round stations, left and right in turn, joined by a dashed trail, each with its title and its lessons done of total. The unit to go on with glows amber; a finished unit carries a tick. Under the map: the general review, the week's days practised and the skills panel | `renderHome`, `drawTrail`, `goOn`, `isDone`, styles `.trailbox`, `.un`, `.disc`, `.wk` |
+| Where the reader is | Only in a course with levels (`course.json` `"tree"`). One line of links at the top of the map, of a unit and of a lesson: the course and the level (both open the levels page), the group (its map), the unit, the lesson. The last one is where the reader is and is no link. On a narrow screen the line slides sideways and shows its end | `crumbs`, `G`, `GB`, `TREE`, style `.crumbs` |
+| Levels page | Only in a course with levels. Own link `#n`, also in the menu. Each level as an amber pill and, under it, one card per group (or the level itself when it holds the units): its name, its units and its lessons done of total; the group to go on with has its circle in amber. A card opens that group's map, `#n/<group id>` | `renderLevels`, styles `.pill`, `.lc` |
+| Course home (the map) | In a course with levels it is the map of one group: the one to go on with, or the one its link names; its heading is the level and the group, and its count is the group's. One panel: the course's title and the lessons done, then the units as round stations, left and right in turn, joined by a dashed trail, each with its title and its lessons done of total. The unit to go on with glows amber; a finished unit carries a tick. Under the map: the general review, the week's days practised and the skills panel | `renderHome`, `drawTrail`, `goOn`, `isDone`, styles `.trailbox`, `.un`, `.disc`, `.wk` |
 | Unit page | Own link `#u/<unit id>`. The way back to the map, the unit's title, an amber pill and one card per lesson (its key word, or its number in a Latin set; "lesson n" with its best round; title; the first words it teaches; an arrow, or the sign to repeat once done; the lesson to go on with has its circle in amber), then a teal pill and the card of the unit's review. No lesson is locked | `renderUnit`, `revCard`, styles `.uhd`, `.pill`, `.lc` |
 | Lesson page | The way back to its unit, the Slow button, the lesson's `sum` in an amber banner, the lesson's `key` in a bubble beside its speaker (tap either to hear it), the best round, the sections numbered, and a bar fixed at the bottom with the button to practise | `renderLearn`, styles `.banner`, `.kw`, `#card`, `.footbar`, `.pillb` |
 | Skills panel | On the course home, under the map, once a first answer is given: the share of right answers in listening, reading and writing, and the words practised and known (three right answers, and more right than wrong). Speaking is named and empty | `skillsHTML`, `learn`, `count`, `wordsIn`, `skillOf`, `textOf`, styles `.sk`, `.skr` |
@@ -22,7 +24,7 @@ it.
 | Round | Fills the screen. A grey heading says what to do; a heard question has its speaker and a bubble (the question's words, or the sound drawn as bars when the heading says it all; both replay). Options are four square cards when all are short and a list when one is long; a sentence is built from tiles with the reading over the word. The learner chooses, presses the check button in the bottom bar, and the answer rises as a sheet, green or red: the right form, the reason if any, and one button to go on | `renderQ`, `short`, `optHtml`, `renderBuild`, `answer`, `fbItem`, styles `.qh`, `.stim`, `.bub`, `.opts`, `.tile`, `#fb .fb` |
 | Result | A disc with a star (or the sign to repeat) and one line of advice; three figures: right answers, accuracy and time; the actions one under the other, the one to take first in amber (the mistakes again, another round, the next lesson); the words met in the round, the missed ones in red; the missed questions to tap and hear; and the button to finish, which leads to the unit page (to the map after the general review) | `renderEnd`, styles `.hero`, `.stats`, `.sumg` |
 | Remembered place | A lesson opens at the section where the reader was; the map marks the unit to go on with and the unit page the lesson | `savePos`, `goOn`, `route` |
-| Links | `#u/<unit id>`, `#<lesson id>`, `#<lesson id>/practica`, `#repaso`, `#repaso/<unit id>`; no link is the map | `viewHash`, `parseHash` |
+| Links | `#n` (the levels), `#n/<group id>` (the map of a group), `#u/<unit id>`, `#<lesson id>`, `#<lesson id>/practica`, `#repaso`, `#repaso/<unit id>`; no link is the map | `viewHash`, `parseHash` |
 | Colours and type | Dark only. Nunito for the interface, M PLUS Rounded 1c for the readings (Nunito lacks six pinyin vowels), Noto Sans SC for characters | the variables and the two `@import` lines at the top of `engine.css` |
 
 ## Blocks (`secs[].b[].t` in a lesson)
@@ -124,6 +126,21 @@ and no password and no email. GitHub Pages has no `/api`, so there the course
 has guests only.
 
 ## Changes (newest first)
+
+### 2026-12-26: levels, and a line that says where the reader is
+
+- The owner could only see a course as its trail of units and asked to move through it by level: level, group,
+  unit, lesson (in the Mandarin course A1, HSK 1, unit, lesson).
+- A course may now say its levels in `course.json` `"tree"`: a level holds groups (`"sub"`) or units, a group holds
+  units. The engine reads it into `G` (the groups in order, each with its level, units and lessons), `GB` and `TREE`.
+- Every page of such a course opens with one line of links (`crumbs`, style `.crumbs`): course, level, group, unit,
+  lesson. Course and level open the new levels page (`renderLevels`, `#n`, also in the menu); the group opens its
+  map (`#n/<group id>`); the unit opens its page.
+- The map (`renderHome`) draws the units of one group and counts that group's lessons; the way back from a unit
+  leads to the map of its group.
+- Interface texts added in `es` and `zh`: `levels`, `unitN`, `unitsN`, `crumbAria`.
+- A course with no `"tree"` is drawn as before, with no line of links and no levels page.
+- Works with every set. `tools/check.mjs` checks the tree: every unit in one level, once.
 
 ### 2026-12-18: the whole interface rebuilt after one language app
 

@@ -8,5 +8,8 @@
 {"id": "primer-contacto", "title": "初次见面", "lessons": ["saludos", "ser-pronombres", "presentarse", "tu-usted"]},
 {"id": "nombres", "title": "名词和冠词", "lessons": ["genero", "plural", "articulos"]},
 {"id": "paises", "title": "国家和国籍", "lessons": ["paises-nacionalidades"]}
+],
+"tree": [
+{"id": "a1", "title": "A1", "units": ["sonidos-y-letras", "primer-contacto", "nombres", "paises"]}
 ]
 }

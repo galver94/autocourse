@@ -21,7 +21,7 @@ es:{lang:'es',menu:'Lecciones',menuAria:'Menú',slow:'Audio lento',cardAria:'Esc
   best:(a,b)=>`Mejor ronda: ${a} / ${b}`,noRounds:'Aún sin rondas',lesson:n=>`Lección ${n}`,unitReview:'Repaso de la unidad',
   kickLesson:(n,t,i,all)=>`Unidad ${n} · ${t} · Lección ${i} de ${all}`,reviewSum:n=>`Ejercicios mezclados de las ${n} lecciones de esta unidad.`,
   slowShort:'Lento',quit:'Salir de la ronda',close:'Cerrar',saveK:'Entra para guardar tu progreso y seguirlo en cualquier dispositivo',hello:n=>`Hola, ${n}. Tu progreso se guarda en tu cuenta.`,logout:'Salir',skillsH:'Tus destrezas',skill:{oir:'Escuchar',leer:'Leer',escribir:'Escribir',hablar:'Hablar'},soon:'todavía no',
-  wordsLine:(a,b,c)=>`Palabras: ${a} practicadas de ${b}, ${c} dominadas`,allCourses:'Cursos',
+  wordsLine:(a,b,c)=>`Palabras: ${a} practicadas de ${b}, ${c} dominadas`,allCourses:'Cursos',levels:'Niveles',unitN:n=>`Unidad ${n}`,unitsN:n=>`${n} unidades`,crumbAria:'Dónde estás',
   doneOf:(a,b)=>`${a} de ${b} lecciones`,streak:n=>n===1?'1 día seguido':`${n} días seguidos`,streakNone:'Haz hoy una ronda',days:['L','M','X','J','V','S','D']},
 zh:{lang:'zh-Hans',menu:'课程',menuAria:'菜单',slow:'慢速',cardAria:'听关键词',signIn:'登录',
   loading:'正在加载声音…',loadFail:'声音加载失败。',retry:'重试',stillLoading:'声音还在加载…',noVoice:'这个浏览器不能朗读。',
@@ -35,7 +35,7 @@ zh:{lang:'zh-Hans',menu:'课程',menuAria:'菜单',slow:'慢速',cardAria:'听�
   best:(a,b)=>`最好成绩：${a} / ${b}`,noRounds:'还没有练习',lesson:n=>`第 ${n} 课`,unitReview:'单元复习',
   kickLesson:(n,t,i,all)=>`第 ${n} 单元 · ${t} · 第 ${i} 课（共 ${all} 课）`,reviewSum:n=>`本单元 ${n} 课的混合练习。`,
   slowShort:'慢速',quit:'退出练习',close:'关闭',saveK:'登录后保存进度，换设备也能接着学',hello:n=>`${n}，你好。进度已保存到你的账号。`,logout:'退出',skillsH:'你的技能',skill:{oir:'听',leer:'读',escribir:'写',hablar:'说'},soon:'暂时没有',
-  wordsLine:(a,b,c)=>`单词：练过 ${a} / ${b}，已掌握 ${c}`,allCourses:'全部课程',
+  wordsLine:(a,b,c)=>`单词：练过 ${a} / ${b}，已掌握 ${c}`,allCourses:'全部课程',levels:'级别',unitN:n=>`第 ${n} 单元`,unitsN:n=>`${n} 个单元`,crumbAria:'当前位置',
   doneOf:(a,b)=>`已完成 ${a} / ${b} 课`,streak:n=>`连续 ${n} 天`,streakNone:'今天做一轮练习',days:['一','二','三','四','五','六','日']}
 };
 
@@ -83,6 +83,7 @@ document.body.insertAdjacentHTML('afterbegin',`<header class="top">
 <div id="signbox" hidden><button class="mback" aria-label="${T.close}"></button><div class="sbox"><p>${T.saveK}</p><div id="gbtn"></div></div></div>
 <main>
 <section id="home" hidden></section>
+<section id="levels" hidden></section>
 <section id="unit" hidden></section>
 <section id="learn" hidden></section>
 <section id="practice" hidden></section>
@@ -93,6 +94,17 @@ document.body.insertAdjacentHTML('afterbegin',`<header class="top">
 const U=C.units,L=[];
 U.forEach((u,i)=>{u.n=i+1;for(const l of u.lessons){l.u=u;l.n=L.length+1;L.push(l)}});
 const LB=Object.fromEntries(L.map(l=>[l.id,l])),UB=Object.fromEntries(U.map(u=>[u.id,u]));
+/* the levels of a course (course.json "tree"): a level holds groups ("sub") or units, and a group holds units. G is the list of
+   those that hold units, in order, each with the level above it. A course with no tree is one group with every unit;
+   a unit the tree forgets joins the last group */
+const G=[];
+for(const n of C.tree||[])for(const g of n.sub||[n]){const us=(g.units||[]).map(id=>UB[id]).filter(Boolean);if(us.length)G.push({id:g.id,title:g.title,up:g===n?null:n,units:us})}
+const TREE=G.length>0;
+if(!TREE)G.push({id:'',title:C.title,up:null,units:[...U]});
+for(const g of G)for(const u of g.units)u.g=g;
+for(const u of U)if(!u.g){u.g=G[G.length-1];u.g.units.push(u)}
+for(const g of G)g.lessons=g.units.flatMap(u=>u.lessons);
+const GB=Object.fromEntries(G.map(g=>[g.id,g]));
 const fmt=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
@@ -368,7 +380,7 @@ const nextBtn=l=>L[l.n]?`<button class="btn" data-lesson="${L[l.n].id}">${T.next
 /* a lesson's page: the way back to its unit, the summary in a banner, the key word to hear, the sections numbered, and a bar to practise */
 function renderLearn(l){
   const [zh,p,es]=l.key;
-  $('#learn').innerHTML=`<div class="col"><div class="uhd"><button class="chev" data-unit="${l.u.id}" aria-label="${T.backAria}: ${esc(l.u.title)}">${CHEV}</button><h1>${esc(l.title)}</h1><button class="slow" aria-pressed="${slow}" aria-label="${T.slow}">${T.slowShort}</button></div>
+  $('#learn').innerHTML=`<div class="col">${crumbs(l.u.g,l.u,l)}<div class="uhd"><button class="chev" data-unit="${l.u.id}" aria-label="${T.backAria}: ${esc(l.u.title)}">${CHEV}</button><h1>${esc(l.title)}</h1><button class="slow" aria-pressed="${slow}" aria-label="${T.slow}">${T.slowShort}</button></div>
 <div class="banner"><small>${esc(T.kickLesson(l.u.n,l.u.title,l.n,L.length))}</small><p>${esc(l.sum)}</p></div>
 <div class="kwbox"><div class="kw"><button class="big" data-play="${esc(zh)}" aria-label="${T.cardAria}">${ICON}</button><button class="bub snd" id="card" data-k="${esc(zh)}">${py(p)}<span class="hz"${CJK?'':` lang="${S.teaches}"`}>${esc(zh)}</span><span class="es">${esc(es)}</span></button></div>
 <p class="best">${bestTxt(l.id)}</p>${S.reading==='pinyin'?`<p class="legend">Color del tono: <b class="t1">1.º alto</b><b class="t2">2.º sube</b><b class="t3">3.º baja-sube</b><b class="t4">4.º cae</b><b class="t5">neutro</b></p>`:''}</div>
@@ -469,9 +481,9 @@ ${qs.length?`<div class="sumg m"><p class="sumh"><b>${T.toReview}</b><span>${qs.
 let cur={v:''};
 const lessonsOf=v=>v.v==='lesson'?[v.l]:v.u?v.u.lessons:L;
 const keyOf=v=>v.v==='lesson'?v.l.id:v.u?'r:'+v.u.id:'r';
-const modeOf=v=>v.v==='home'||v.v==='unit'?v.v:v.v==='review'?'practice':v.mode;
-const viewHash=v=>!v.v||v.v==='home'?'':v.v==='unit'?'u/'+v.u.id:v.v==='review'?(v.u?'repaso/'+v.u.id:'repaso'):v.l.id+(v.mode==='practice'?'/practica':'');
-const parseHash=h=>{const [a,b]=String(h||'').split('/');return a==='u'&&UB[b]?{v:'unit',u:UB[b]}:a==='repaso'&&(!b||UB[b])?{v:'review',u:b?UB[b]:null}:LB[a]&&(!b||b==='practica')?{v:'lesson',l:LB[a],mode:b?'practice':'learn'}:null};
+const modeOf=v=>v.v==='home'||v.v==='unit'||v.v==='levels'?v.v:v.v==='review'?'practice':v.mode;
+const viewHash=v=>!v.v||v.v==='home'?(TREE&&v.g?'n/'+v.g.id:''):v.v==='levels'?'n':v.v==='unit'?'u/'+v.u.id:v.v==='review'?(v.u?'repaso/'+v.u.id:'repaso'):v.l.id+(v.mode==='practice'?'/practica':'');
+const parseHash=h=>{const [a,b]=String(h||'').split('/');return TREE&&a==='n'&&(!b||GB[b])?(b?{v:'home',g:GB[b]}:{v:'levels'}):a==='u'&&UB[b]?{v:'unit',u:UB[b]}:a==='repaso'&&(!b||UB[b])?{v:'review',u:b?UB[b]:null}:LB[a]&&(!b||b==='practica')?{v:'lesson',l:LB[a],mode:b?'practice':'learn'}:null};
 const bestOf=k=>store.get(K+'-best',{})[k];
 const bestTxt=k=>{const b=bestOf(k);return b?T.best(b[0],b[1]):T.noRounds};
 const headH=()=>$('.top').offsetHeight;
@@ -486,13 +498,23 @@ const goOn=()=>{const pos=store.get(K+'-pos',null),v=parseHash(pos&&pos.h),l=v&&
 const bestNum=k=>{const x=bestOf(k);return x?`${x[0]} / ${x[1]}`:''};
 const nodeOf=l=>CJK&&l.key[0].length<=2?esc(l.key[0]):l.n;
 const revCard=(u,cls='')=>{const k=u?'r:'+u.id:'r',b=bestOf(k);return `<button class="lc rev${cls}" data-review="${u?u.id:''}"><span class="lci">${REDO}</span><span class="lct"><b>${u?T.unitReview:T.reviewAll}</b><span class="lw">${b?T.best(b[0],b[1]):esc(u?T.reviewSum(u.lessons.length):C.review.sum)}</span></span><span class="lca">${ARROW}</span></button>`};
-function renderHome(){
-  const done=L.filter(l=>isDone(l.id)).length,at=goOn().u;
+/* where the reader is, as one line of links: the course and the level (both open the levels page), the group (its map),
+   the unit and the lesson. The last one is where the reader is and is no link. A course with no tree has no such line */
+const crumbs=(g,u,l)=>{if(!TREE)return '';
+  const it=[`<button data-levels="">${esc(C.title)}</button>`];
+  if(g.up)it.push(`<button data-levels="">${esc(g.up.title)}</button>`);
+  it.push(u?`<button data-group="${g.id}">${esc(g.title)}</button>`:`<b aria-current="page">${esc(g.title)}</b>`);
+  if(u)it.push(l?`<button data-unit="${u.id}">${T.unitN(u.n)}</button>`:`<b aria-current="page">${T.unitN(u.n)}</b>`);
+  if(l)it.push(`<b aria-current="page">${T.lesson(l.n)}</b>`);
+  return `<nav class="crumbs" aria-label="${T.crumbAria}">${it.join('<i aria-hidden="true">›</i>')}</nav>`};
+function renderHome(g){
+  g=g||goOn().u.g;
+  const done=g.lessons.filter(l=>isDone(l.id)).length,at=goOn().u;
   const days=new Set(store.get(K+'-days',[])),now=new Date(),mon=new Date(now);mon.setDate(now.getDate()-(now.getDay()+6)%7);
   let streak=0;for(const t=new Date(now);streak<1000;t.setDate(t.getDate()-1)){if(days.has(day(t)))streak++;else if(day(t)!==day(now))break}
   const week=T.days.map((n,i)=>{const t=new Date(mon);t.setDate(mon.getDate()+i);const k=day(t);return `<span class="wd${days.has(k)?' on':''}${k===day(now)?' today':''}"><i>${days.has(k)?'✓':''}</i>${n}</span>`}).join('');
-  $('#home').innerHTML=`<div class="col"><div class="panel map"><div class="chead"><h1>${esc(C.title)}</h1><div class="hprog"><div class="prog"><i style="width:${done/L.length*100}%"></i></div><span>${T.doneOf(done,L.length)}</span></div></div>
-<div class="trailbox"><svg class="trail" aria-hidden="true"><path/></svg><ol aria-label="${T.mapAria}">${U.map((u,i)=>{const d=u.lessons.filter(l=>isDone(l.id)).length;return `<li class="${i%2?'r':'l'}"><button class="un${u===at?' cur':''}${d===u.lessons.length?' done':''}" data-unit="${u.id}"><span class="disc">${u.n}</span><span class="ut"><b>${esc(u.title)}</b><i>${d}/${u.lessons.length}</i></span></button></li>`}).join('')}</ol></div></div>
+  $('#home').innerHTML=`<div class="col">${crumbs(g)}<div class="panel map"><div class="chead"><h1>${esc(TREE?(g.up?g.up.title+' · ':'')+g.title:C.title)}</h1><div class="hprog"><div class="prog"><i style="width:${done/g.lessons.length*100}%"></i></div><span>${T.doneOf(done,g.lessons.length)}</span></div></div>
+<div class="trailbox"><svg class="trail" aria-hidden="true"><path/></svg><ol aria-label="${T.mapAria}">${g.units.map((u,i)=>{const d=u.lessons.filter(l=>isDone(l.id)).length;return `<li class="${i%2?'r':'l'}"><button class="un${u===at?' cur':''}${d===u.lessons.length?' done':''}" data-unit="${u.id}"><span class="disc">${u.n}</span><span class="ut"><b>${esc(u.title)}</b><i>${d}/${u.lessons.length}</i></span></button></li>`}).join('')}</ol></div></div>
 ${revCard(null)}
 <div class="panel wk"><h2>${streak?T.streak(streak):T.streakNone}</h2><div class="week">${week}</div></div>
 ${skillsHTML()}</div>`;
@@ -509,11 +531,20 @@ function drawTrail(){
 }
 addEventListener('resize',drawTrail);
 if(document.fonts)document.fonts.ready.then(drawTrail);
+/* the levels page: every level of the course as a pill and, under it, one card per group (or the level itself when it holds
+   the units): its units and lessons, and how many lessons are done. The group to go on with has its circle in amber */
+function renderLevels(){
+  const at=goOn().u.g;let h='',up=null;
+  G.forEach((g,i)=>{if(g.up&&g.up!==up)h+=`<p class="pill amber">${esc(g.up.title)}</p>`;up=g.up;
+    const d=g.lessons.filter(l=>isDone(l.id)).length;
+    h+=`<button class="lc${d===g.lessons.length?' done':''}${g===at?' next':''}" data-group="${g.id}"><span class="lci">${i+1}</span><span class="lct"><b>${esc(g.title)}</b><span class="lw">${T.unitsN(g.units.length)} · ${T.doneOf(d,g.lessons.length)}</span></span><span class="lca">${ARROW}</span></button>`});
+  $('#levels').innerHTML=`<div class="col"><div class="uhd"><button class="chev" data-home="" aria-label="${T.backAria}: ${T.menu}">${CHEV}</button><h1>${esc(C.title)}</h1></div>${h}</div>`;
+}
 /* a unit's page: its lessons as cards (the one to go on with in amber, a done one with the sign to repeat), then its review */
 function renderUnit(u){
   const g=goOn(),next=g.u===u?g:u.lessons.find(l=>!isDone(l.id));
   const words=l=>vocabOf(l).slice(0,5).map(x=>esc(x[0])).join(CJK?' ':' · ');
-  $('#unit').innerHTML=`<div class="col"><div class="uhd"><button class="chev" data-home="" aria-label="${T.backAria}: ${T.menu}">${CHEV}</button><h1>${esc(u.title)}</h1></div>
+  $('#unit').innerHTML=`<div class="col">${crumbs(u.g,u)}<div class="uhd"><button class="chev" data-group="${u.g.id}" aria-label="${T.backAria}: ${T.menu}">${CHEV}</button><h1>${esc(u.title)}</h1></div>
 <p class="pill amber">${T.lessonsPill}</p>
 ${u.lessons.map(l=>{const w=words(l);return `<button class="lc${isDone(l.id)?' done':''}${l===next?' next':''}" data-lesson="${l.id}"><span class="lci hz">${nodeOf(l)}</span><span class="lct"><small>${T.lesson(l.n)}${bestNum(l.id)?` · ${bestNum(l.id)}`:''}</small><b>${esc(l.title)}</b><span class="lw${w?' hz':''}">${w||esc(l.sum)}</span></span><span class="lca">${isDone(l.id)?REDO:ARROW}</span></button>`}).join('')}
 <p class="pill teal">${T.reviewPill}</p>
@@ -523,7 +554,7 @@ ${revCard(u)}</div>`;
 function menu(open){
   const m=$('#menu');if(m.hidden===!open)return;
   if(open){signbox(false);
-    m.querySelector('.mlist').innerHTML=`${ME?`<p class="mhello">${esc(T.hello(ME.name||''))}</p>`:''}<button data-home=""${cur.v!=='review'?' class="on"':''}>${T.menu}</button><button data-review=""${cur.v==='review'?' class="on"':''}>${T.reviewAll}</button><a href="../../">${T.allCourses}</a>${ME?`<button id="logout">${T.logout}</button>`:''}`}
+    m.querySelector('.mlist').innerHTML=`${ME?`<p class="mhello">${esc(T.hello(ME.name||''))}</p>`:''}<button data-home=""${cur.v!=='review'&&cur.v!=='levels'?' class="on"':''}>${T.menu}</button>${TREE?`<button data-levels=""${cur.v==='levels'?' class="on"':''}>${T.levels}</button>`:''}<button data-review=""${cur.v==='review'?' class="on"':''}>${T.reviewAll}</button><a href="../../">${T.allCourses}</a>${ME?`<button id="logout">${T.logout}</button>`:''}`}
   m.hidden=!open;$('#nav').setAttribute('aria-expanded',open);document.body.classList.toggle('drawn',open);
   if(open)m.querySelector('.mlist button').focus({preventScroll:true});
 }
@@ -537,7 +568,7 @@ function signbox(open){
 }
 /* where the reader is: the view and the last section whose heading has passed under the bar (-1: above the first) */
 function savePos(){
-  if(!cur.v||cur.v==='home'||cur.v==='unit')return;let s=-1;
+  if(!cur.v||cur.v==='home'||cur.v==='unit'||cur.v==='levels')return;let s=-1;
   if(modeOf(cur)==='learn'){const y=headH()+40;document.querySelectorAll('#learn .sec[id]').forEach((el,i)=>{if(el.getBoundingClientRect().top<=y)s=i})}
   store.set(K+'-pos',{h:viewHash(cur),s});
 }
@@ -548,10 +579,12 @@ function setView(v,gesture){
   cur=v;dlgTok++;if(stopPrev)stopPrev();stopNum();menu(false);signbox(false);
   const mode=modeOf(v);
   document.body.classList.toggle('practicing',mode==='practice');document.body.classList.toggle('learning',mode==='learn');document.body.classList.remove('ended');
-  for(const k of ['home','unit','learn','practice'])$('#'+k).hidden=k!==mode;
-  if(mode==='home'||mode==='unit'){st.textContent='';if(mode==='home')renderHome();else renderUnit(v.u);if(gesture)window.scrollTo({top:0});return}
+  for(const k of ['home','levels','unit','learn','practice'])$('#'+k).hidden=k!==mode;
+  /* on a narrow screen the line of links shows its end: where the reader is */
+  const tail=()=>{const c=$('#'+mode+' .crumbs');if(c)c.scrollLeft=c.scrollWidth};
+  if(mode==='home'||mode==='unit'||mode==='levels'){st.textContent='';if(mode==='home')renderHome(v.g);else if(mode==='levels')renderLevels();else renderUnit(v.u);tail();if(gesture)window.scrollTo({top:0});return}
   const ready=need(lessonsOf(v).map(l=>l.id));
-  if(mode==='learn'){renderLearn(v.l);if(v.l.secs.some(s=>s.b.some(b=>b.t==='nums')))loadNums().catch(()=>{})}
+  if(mode==='learn'){renderLearn(v.l);tail();if(v.l.secs.some(s=>s.b.some(b=>b.t==='nums')))loadNums().catch(()=>{})}
   else{startRound(null,gesture);ready.then(ok=>{if(ok&&!gesture&&round&&round.i===0&&!round.done&&round.q.audio)play(round.q.audio,$('.big'))})}
   if(gesture)window.scrollTo({top:0});
   savePos();
@@ -571,6 +604,8 @@ document.addEventListener('click',e=>{
   if(t.id==='signin')return signbox($('#signbox').hidden);
   if(t.classList.contains('mback')){menu(false);return signbox(false)}
   if(t.id==='logout')return logout();
+  if(d.levels!==undefined)return setView({v:'levels'},true);
+  if(d.group!==undefined)return setView({v:'home',g:GB[d.group]},true);
   if(d.home!==undefined)return setView({v:'home'},true);
   if(d.unit)return setView({v:'unit',u:UB[d.unit]},true);
   if(t.id==='quit')return setView(cur.v==='lesson'?{...cur,mode:'learn'}:cur.u?{v:'unit',u:cur.u}:{v:'home'},true);

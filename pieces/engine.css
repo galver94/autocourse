@@ -107,6 +107,13 @@ li.r .un{flex-direction:row-reverse;text-align:right}
 .uhd h1:last-child{padding-right:40px}
 .chev{flex:none;width:44px;height:44px;margin-left:-10px;display:grid;place-items:center;color:#cfcfcf}
 .chev svg{width:20px;height:20px}
+/* the line of links that says where the reader is: one line, slid sideways on a narrow screen */
+.crumbs{display:flex;align-items:center;margin:-14px -6px 4px;overflow-x:auto;white-space:nowrap;font-size:14px;font-weight:700;color:var(--mute);scrollbar-width:none}
+.crumbs::-webkit-scrollbar{display:none}
+.crumbs button{flex:none;min-height:44px;padding:0 6px;color:#cfcfcf;text-decoration:underline;text-decoration-color:#6a6a6c;text-underline-offset:4px}
+.crumbs button:hover{color:var(--ink)}
+.crumbs b{flex:none;padding:0 6px;font-weight:800;color:var(--ink)}
+.crumbs i{flex:none;font-style:normal;color:#7a7a7c}
 .pill{display:table;margin:0 0 16px;padding:5px 18px 5px 16px;border-radius:4px 999px 999px 4px;font-size:15px;font-weight:700;color:#fff}
 .pill.amber{background:var(--pill)}
 .pill.teal{background:var(--teal);color:#10302a}

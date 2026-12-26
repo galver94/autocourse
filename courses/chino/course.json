@@ -15,5 +15,10 @@
 {"id": "fechas-y-telefono", "title": "Fechas y teléfono", "lessons": ["fechas", "telefono"]},
 {"id": "las-cosas", "title": "Las cosas", "lessons": ["cosas", "como-es"]},
 {"id": "lugar-y-clima", "title": "Lugar y clima", "lessons": ["posicion", "clima"]}
+],
+"tree": [
+{"id": "a1", "title": "A1", "sub": [
+{"id": "hsk-1", "title": "HSK 1", "units": ["primeros-pasos", "los-numeros", "presentarse", "la-familia", "comer-y-beber", "lugares", "el-tiempo", "gente-y-gustos", "fechas-y-telefono", "las-cosas", "lugar-y-clima"]}
+]}
 ]
 }

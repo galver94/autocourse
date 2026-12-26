@@ -157,4 +157,7 @@ block and exercise, with the fields it reads, is in `pieces/README.md`.
 - `knowledge`  the folder of its knowledge set;
 - `store`  the prefix of its saved progress;
 - `review`  the general review: `key`, `title`, `sum`;
-- `units`  each `{"id", "title", "lessons": [ids]}`, in the order to follow.
+- `units`  each `{"id", "title", "lessons": [ids]}`, in the order to follow;
+- `tree`  optional, the levels of the course: each level is `{"id", "title"}` with either `"units": [unit ids]` or
+  `"sub"`, a list of groups `{"id", "title", "units": [unit ids]}`. Every unit is in one of them, once. With it the
+  course has a levels page and every page says where the reader is (level, group, unit, lesson).
